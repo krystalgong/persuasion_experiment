@@ -1,0 +1,98 @@
+{
+  "enabled": true,
+  "lexicon": "expanded",
+  "doctor_returncode": 0,
+  "resources": {
+    "complete": false,
+    "missing": [
+      "single_word_concreteness",
+      "multiword_concreteness",
+      "liwc",
+      "nrc_vad"
+    ],
+    "resources": {
+      "liwc": {
+        "available": false,
+        "configured_by": null,
+        "detail": "File not found: /Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/helper_features/en_liwc.txt",
+        "features": [
+          "Specificity.interactional_immediacy",
+          "Sentiment.anger",
+          "Sentiment.sadness",
+          "Sentiment.fear_threat",
+          "Sentiment.joy_gain",
+          "Engagement.identification",
+          "Engagement.self_reference",
+          "Engagement.past",
+          "Engagement.imagery",
+          "Engagement.characters"
+        ],
+        "license_note": "A valid LIWC license is required. Do not redistribute the dictionary. PI supports legacy .dic, not LIWC-22 .dicx.",
+        "path": "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/helper_features/en_liwc.txt",
+        "sha256": null,
+        "source_url": "https://www.liwc.app/download",
+        "version": null
+      },
+      "multiword_concreteness": {
+        "available": false,
+        "configured_by": null,
+        "detail": "File not found: /Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/helper_features/MultiwordExpression_Concreteness_Ratings.csv",
+        "features": [
+          "Specificity.lexical_concreteness"
+        ],
+        "license_note": "Obtain from the authors' source; not redistributed by PI.",
+        "path": "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/helper_features/MultiwordExpression_Concreteness_Ratings.csv",
+        "sha256": null,
+        "source_url": "https://osf.io/ksypa/",
+        "version": null
+      },
+      "nrc_vad": {
+        "available": false,
+        "configured_by": null,
+        "detail": "File not found: /Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/helper_features/NRC-VAD-Lexicon-v2.1/Unigrams/unigrams-NRC-VAD-Lexicon-v2.1.txt",
+        "features": [
+          "Sentiment.valence",
+          "Sentiment.arousal",
+          "Sentiment.dominance"
+        ],
+        "license_note": "Non-commercial research/educational use; citation required; redistribution prohibited by the provider.",
+        "path": "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/helper_features/NRC-VAD-Lexicon-v2.1/Unigrams/unigrams-NRC-VAD-Lexicon-v2.1.txt",
+        "sha256": null,
+        "source_url": "https://saifmohammad.com/WebPages/nrc-vad.html",
+        "version": null
+      },
+      "single_word_concreteness": {
+        "available": false,
+        "configured_by": null,
+        "detail": "File not found: /Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/helper_features/Brysbaert_concretness_dataset.xlsx",
+        "features": [
+          "Specificity.lexical_concreteness"
+        ],
+        "license_note": "Obtain from the official source; not redistributed by PI.",
+        "path": "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/helper_features/Brysbaert_concretness_dataset.xlsx",
+        "sha256": null,
+        "source_url": "https://biblio.ugent.be/publication/5774089",
+        "version": null
+      },
+      "spacy_model": {
+        "available": true,
+        "configured_by": null,
+        "detail": "spaCy and en_core_web_sm are installed.",
+        "features": [
+          "Evidence.named_entities",
+          "Authority/Credibility.organizations"
+        ],
+        "license_note": "Installed separately as versioned Python packages.",
+        "path": null,
+        "sha256": null,
+        "source_url": "https://spacy.io/usage/models",
+        "version": {
+          "en_core_web_sm": "3.8.0",
+          "spacy": "3.8.11"
+        }
+      }
+    }
+  },
+  "doctor_stderr": "",
+  "package_version": "0.3.0rc1"
+}

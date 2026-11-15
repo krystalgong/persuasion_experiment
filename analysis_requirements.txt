@@ -1,0 +1,11 @@
+# Notebook runtime; install in the environment used by its Jupyter kernel.
+numpy>=2.0
+pandas>=2.0
+scipy>=1.11
+matplotlib>=3.9
+scikit-learn>=1.4
+textstat>=0.7.13
+wordfreq>=3.0
+persuasion-index>=0.3.0rc1,<0.4
+ipykernel>=6.0
+# Optional model judging (disabled by default): openai>=1.0

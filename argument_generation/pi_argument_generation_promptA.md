@@ -8,11 +8,17 @@ Read the attached `pi_experiment_topics.json` and follow the topic order in the 
 
 Write for a general U.S. adult reader who is undecided or mildly skeptical. Make the strongest honest case for adopting (pro) or rejecting (con) the exact proposal. Make the stance clear through the argument and give both sides equally serious treatment.
 
-Assume the reader will see only this argument, without the topic description, policy statement, or other candidates. Do not rely on the reader already knowing the issue or proposal. Include enough context to understand the proposal and the case being made, and explain unfamiliar terms as needed. Preserve the proposal’s scope, exceptions, and safeguards. Avoid announcing support or opposition at the start, but otherwise choose the structure freely. There is no required sequence or placement for policy context, reasons, examples, or conclusions. Count all context toward the word limit.
+Write each argument as one paragraph of 120–180 words. Assume the reader will see only this text in their social media feed, without any introductory topic description, policy statement, or other candidates. Enter directly into the substance of the issue and write an engaging, self-contained post.
+
+Include only the context needed to understand what is at stake, explaining unfamiliar terms clearly within the argument. Stay faithful to the exact scope, exceptions, and safeguards of the policy, but integrate these details naturally into your post rather than reciting them as a clunky summary block.
+
+Crucially, remove all meta-framing. Do not use formal debate phrases such as “under this proposal,” “the proposal would,” “consider the proposal,” or “a current policy debate.” Refer directly to the actions, people, and consequences at issue. Never announce support or opposition at the start—let your stance emerge through the case you develop. Choose the structure and wording freely, without any prescribed opening or recurring templates, ensuring each candidate reads like a real, standalone post on a timeline. Count all context toward the word limit.
+
+Adapt the tone, vocabulary, and level of formality to both the topic and the intended appeal. A social media setting does not require casual language. Everyday school experiences may suit conversational wording; housing policy and solar-geoengineering research may call for more measured language and precise discussion of mechanisms, uncertainty, and trade-offs. Keep every topic accessible to a general reader without defaulting to slang, chatty asides, academic jargon, or the same voice throughout. Logos should emphasize explicit reasoning and clear connections between premises and conclusions; ethos should convey relevant judgment, responsibility, and credibility; pathos should make human stakes felt through proportionate, concrete language. Keep readability and polish comparable across appeals. These are differences in rhetorical emphasis, not fixed structures.
 
 ### Target the intended appeal
 
-- **Logos.** Let a chain of reasoning, practical trade-off, or comparison carry the argument.
+- **Logos.** Let a chain of reasoning, practical trade-off, or comparison carry the argument. Make the premises, the connection between them, and the resulting conclusion explicit. Explain why an outcome would follow and what assumptions it depends on, rather than relying on assertions or conversational emphasis.
 - **Ethos.** Let relevant expertise, firsthand knowledge, professional responsibility, or accountability carry the argument. Attribute views or credentials to a real person or organization only when supplied evidence supports the attribution. Otherwise, clearly identify the stakeholder as hypothetical and explain why the role gives its judgment weight.
 - **Pathos.** Let a concrete, emotionally meaningful human consequence carry the argument. Clearly flag imagined people or situations as hypothetical and show how the consequence connects to the proposal.
 
@@ -40,7 +46,7 @@ Each candidate object contains:
 - intended_stance ("pro" or "con")
 - intended_appeal ("logos", "ethos", or "pathos")
 - candidate_number (integer 1, 2, or 3 within each cell)
-- argument_text (participant-facing paragraph only)
+- argument_text (participant-facing paragraph only; 120-180 words)
 - fact_check_notes (object with empirical_claims and hypotheticals_or_predictions). empirical_claims is an array of objects with claim, source_id, and supporting_excerpt, or [] if none. hypotheticals_or_predictions is an array of strings identifying the relevant passages, or [] if none.
 
-Before returning the file, check that the JSON parses, has seven topics and 126 unique IDs, and contains exactly three candidates per cell per topic. Check each word count, stance, dominant appeal, and claim support. Confirm that no argument opens by announcing its stance and that the three candidates in each cell differ in central reason, structure, and wording. If file output is available, write candidates directly to the file to avoid truncating the JSON in chat.
+Before returning the file, check that the JSON parses, has seven topics and 126 unique IDs, and contains exactly three candidates per cell per topic. Verify that every argument_text contains 120-180 words. Check stance, dominant appeal, claim support, and whether the language suits the topic and appeal. Check the entire argument for proposal-framing phrases and separate policy-summary blocks; rewrite these as part of the case itself. Confirm that no argument starts with a stance announcement and that the three candidates in each cell differ in central reason, structure, and wording. If file output is available, write candidates directly to the file to avoid truncating the JSON in chat.
