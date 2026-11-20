@@ -1,0 +1,2030 @@
+{
+  "run_id": "claude-promptB2-01",
+  "topics": [
+    {
+      "topic_id": "PHONE",
+      "topic_name": "All-day school cellphone restrictions",
+      "policy_statement": "Public middle and high schools should prohibit students’ recreational cellphone use throughout the school day, including breaks, with exceptions for medical and accessibility needs and urgent communication authorized by school staff.",
+      "candidates": [
+        {
+          "candidate_id": "PHONE-claude-promptB2-01-pro-logos-01",
+          "topic_id": "PHONE",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "\"But parents need to reach their kids.\" Fair, and the rule already handles it: urgent messages go through school staff, and phones stay available for medical and accessibility needs. What's off-limits is recreational use, the scrolling and gaming and group-chat checking that no parent needs for a pickup update. Meanwhile, think about what a class-only rule leaves open: lunch, hallways, the minutes between periods. That's where students would still be checking, and where the pull is strongest. A rule that covers every minute is easier to follow than one full of exceptions, and it means students walk into each class from a conversation, not a feed. The cost is small, and it's limited to what a phone does for fun.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "That's where students would still be checking, and where the pull is strongest."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-claude-promptB2-01-pro-logos-02",
+          "topic_id": "PHONE",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "Follow one lunch period. Thirty minutes, four hundred students. If phones are out, most of those minutes go to screens, and the cafeteria goes quiet. If they're away, the same thirty minutes go to eating, arguing about a game, finishing homework with a friend, or just talking. Nothing about that is complicated; it's the same time spent differently. And the afternoon follows from it. Students who've had a real break come back to class less wound up by whatever happened in a group chat. That's the case for covering breaks, not just lessons. Medical devices, accessibility needs, and urgent messages cleared by staff are exempt, so the only thing lost is recreational scrolling.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If phones are out, most of those minutes go to screens, and the cafeteria goes quiet.",
+              "If they're away, the same thirty minutes go to eating, arguing about a game, finishing homework with a friend, or just talking."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-claude-promptB2-01-pro-logos-03",
+          "topic_id": "PHONE",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "Some say a rule this broad will just teach kids to sneak. Maybe a few. But compare what happens with a narrower rule: phones allowed at lunch, banned in class, and a dozen gray zones in between. Every teacher ends up deciding, in the moment, what counts, and students learn to argue each case. A single rule, no recreational use from first bell to last, ends the argument before it starts. Exceptions for medical needs, accessibility, and urgent calls through staff mean no one who truly needs a phone is stuck. A rule everyone can state in one sentence is a rule that can be applied evenly. That's worth more than the freedom to check a feed between classes.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": []
+          }
+        },
+        {
+          "candidate_id": "PHONE-claude-promptB2-01-con-logos-01",
+          "topic_id": "PHONE",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "Supporters say phones at lunch hurt afternoon classes. Maybe. But that's a claim about cause, and no one has shown it here. If a student scrolls at lunch and learns fine at one o'clock, the all-day rule has taken a break from them for nothing. A rule that bans phones during instruction goes straight at the problem teachers actually face: a screen competing with a lesson. Extending it to lunch and hallways adds a lot of enforcement, in more places, with more arguments, to protect something we haven't shown is at risk. If the narrower rule works, the broader one is overreach. If it doesn't, we should see that first, and then widen the rule with a reason.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If a student scrolls at lunch and learns fine at one o'clock, the all-day rule has taken a break from them for nothing.",
+              "If the narrower rule works, the broader one is overreach.",
+              "If it doesn't, we should see that first, and then widen the rule with a reason."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-claude-promptB2-01-con-logos-02",
+          "topic_id": "PHONE",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "Who decides what counts as recreational? Take a student texting a parent about a ride, checking a work schedule, or looking up a bus time. It isn't a medical need and it isn't an emergency, so with an all-day ban it falls to whichever adult is nearby. Different adults, different calls. Add it up across a building and you get a rule that's strict on paper and uneven in practice, and the students most likely to be written up may be the ones adults already watch closely. A rule that only covers instruction has far fewer gray areas, because everyone agrees what class time is. Fewer judgment calls means fewer unfair ones.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": []
+          }
+        },
+        {
+          "candidate_id": "PHONE-claude-promptB2-01-con-logos-03",
+          "topic_id": "PHONE",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "A school can do two things with phones: remove them or teach students to manage them. An all-day ban picks the first, and the cost shows up later. A student who's never had to choose between a feed and a friend at lunch gets to graduation with no practice, and then comes a phone, a job, and nobody watching. A school that holds a firm line in class but lets students handle their own breaks gets to coach the habit in real time. That doesn't mean doing nothing; it means practicing where it counts. If the goal is young adults who can put the phone down on their own, a rule that never lets them try is the wrong tool.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If the goal is young adults who can put the phone down on their own, a rule that never lets them try is the wrong tool."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-claude-promptB2-01-pro-ethos-01",
+          "topic_id": "PHONE",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "I'd rather say this carefully, because I know it's a tough sell. Phones matter to families: for reaching kids, for health needs, for students who rely on devices to participate. A good all-day rule protects all of that, with exceptions for medical and accessibility needs and urgent messages cleared by staff. What it asks is that everyone give up recreational use, breaks included, so the rule is one line and the same for all. I'd back it on one condition: that the school commits to reviewing it after a semester, publishing what students and parents say, and changing what doesn't work. A rule people are willing to be held to deserves a fair try.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": []
+          }
+        },
+        {
+          "candidate_id": "PHONE-claude-promptB2-01-pro-ethos-02",
+          "topic_id": "PHONE",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "Whoever's job is to enforce a school rule should get a say in how it's written, and the people on lunch duty know something worth hearing. A ban on phones in class but not in the cafeteria asks them to sort scrolling from a text to a parent, table by table, in a room of hundreds. A rule they can apply in one sentence, no recreational use all day, with medical, accessibility, and staff-approved urgent exceptions, is one they can apply fairly and students can understand. I don't say that to be harsh on kids. I say it because fair rules are clear rules, and clear rules are kind to the people who have to enforce them.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": []
+          }
+        },
+        {
+          "candidate_id": "PHONE-claude-promptB2-01-pro-ethos-03",
+          "topic_id": "PHONE",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "I'm not against phones. I'm against rules that say one thing and mean another. If a school decides phones don't belong in the learning day, it should say so plainly and stand behind it: no recreational use from the first bell to the last, with room for medical needs, accessibility, and urgent calls through staff. Then it should invite scrutiny. Ask students how it's going. Ask parents. Report back. A school that commits to a rule and to checking its own work is one I'd trust to get it right, and one I'd be willing to give a semester to prove it. Half-rules and loopholes don't earn that trust.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If a school decides phones don't belong in the learning day, it should say so plainly and stand behind it: no recreational use from the first bell to the last, with room for medical needs, accessibility, and urgent calls through staff."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-claude-promptB2-01-con-ethos-01",
+          "topic_id": "PHONE",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "I'd back a strict rule on phones during lessons without hesitation. I'm not defending scrolling in class. But I'd ask a school to be plain with families before extending the ban to every minute: what problem do breaks cause, and what's the plan for parents who need to reach their kids? Having to wait for staff to approve a message about a changed pickup is a real cost to a family, and families deserve to hear about it up front. Start with the classroom, watch the results, and widen the rule only if there's a reason. That's a rule I'd support, and I'd support it wholeheartedly.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Start with the classroom, watch the results, and widen the rule only if there's a reason."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-claude-promptB2-01-con-ethos-02",
+          "topic_id": "PHONE",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "Schools run on trust, and rules are where trust gets spent. A ban on phones in class is one students understand, so most go along. A ban on phones in the hallway, at lunch, and between periods feels, to a lot of teenagers, like control for its own sake. I understand why adults want it, and I respect that they're trying to help. But I'd ask them to be careful about spending goodwill on the part of the day that belongs to the students. Keep the line where it protects learning, and if it needs to move, bring students into the conversation first. Rules written with students are rules students keep.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Keep the line where it protects learning, and if it needs to move, bring students into the conversation first."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-claude-promptB2-01-con-ethos-03",
+          "topic_id": "PHONE",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "As a parent, I want two things, and they pull against each other: my kid focused in class, and my kid reachable when plans change. A rule that bans recreational use all day and sends urgent messages through the office means a text about a changed pickup waits on someone's approval. That's fine for emergencies and clumsy for the rest. I'd gladly support a strict classroom rule, and I'd give the school a chance to show a real problem at lunch before extending it. I'm not trying to block anyone. I'm asking schools to earn the extra step by showing why it's needed.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": []
+          }
+        },
+        {
+          "candidate_id": "PHONE-claude-promptB2-01-pro-pathos-01",
+          "topic_id": "PHONE",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "She sits down at a lunch table where everyone is looking at a screen. Nobody's being unkind; they're just somewhere else. She's saved a funny story all morning and there's no one to tell it to. So she takes out her own phone, because a kid with empty hands at a silent table feels exposed. Now picture the same table with every phone put away for the whole day. Someone laughs. Someone interrupts. The cafeteria gets loud again. That's what an all-day rule can give her, while students with medical or accessibility needs keep their devices and urgent messages still get through. What she gives up is a feed. What she gets is lunch.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "She sits down at a lunch table where everyone is looking at a screen.",
+              "Now picture the same table with every phone put away for the whole day."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-claude-promptB2-01-pro-pathos-02",
+          "topic_id": "PHONE",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "The bell rings at 12:40 and half the class comes in tense. Something blew up in a group chat during lunch, and it's sitting in the room while the teacher tries to start a lesson. A fourteen-year-old who just got left out of something isn't thinking about fractions; she's thinking about whether her friends are mad. If phones had stayed away all day, that fight would have waited for the last bell, when a friend or a parent could help. It's a small mercy for the kid, and for the teacher who gets to teach. Medical needs and urgent calls still go through. School gets to be school, and kids get to be kids at lunch.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "The bell rings at 12:40 and half the class comes in tense.",
+              "If phones had stayed away all day, that fight would have waited for the last bell, when a friend or a parent could help."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-claude-promptB2-01-pro-pathos-03",
+          "topic_id": "PHONE",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "He used to run to the basketball hoop the second recess started. Now he sits on the bench with his phone, because that's what everyone does and he doesn't want to be the kid standing alone with a ball. Nobody told him to put the ball down. It just happened, one friend at a time. If every phone is away all day, nobody has to be the first to look up. He might pick the ball back up, and so might the kid next to him. For students who need devices for health or accessibility, nothing changes. For the rest, it's a chance to take back the part of the day that was supposed to be theirs.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "He used to run to the basketball hoop the second recess started.",
+              "If every phone is away all day, nobody has to be the first to look up.",
+              "He might pick the ball back up, and so might the kid next to him."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-claude-promptB2-01-con-pathos-01",
+          "topic_id": "PHONE",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "Her mom works nights, and the only time they can talk is a text at lunch. Did you eat? Love you. That's all it is. With an all-day ban, that message has to be urgent and approved by staff, or it waits until after school. She isn't gaming and she isn't scrolling; she's hearing that her mother is okay. A rule meant to protect attention can end up cutting a thin line between a kid and her family. The exceptions exist, but they ask her to seek permission to feel close to her own mother. For some students that's not a small thing, and it shouldn't be treated like one.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Her mom works nights, and the only time they can talk is a text at lunch."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-claude-promptB2-01-con-pathos-02",
+          "topic_id": "PHONE",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "He's thirteen and the only people who get his love of one strange game live in a group chat. At lunch, for forty minutes, those people are his friends. His table is loud, and he isn't part of it. Take the phone for the whole day and that's the part of school that goes. Teachers can ask him to put it away in class, and he'd do it without a fuss. But making him sit alone, pretending to be busy, to solve something that happens in the classroom, lands the cost on the kid who can least afford it. Surely there's a way to protect lessons without taking his one place to belong.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "He's thirteen and the only people who get his love of one strange game live in a group chat."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-claude-promptB2-01-con-pathos-03",
+          "topic_id": "PHONE",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "She's been a good kid all year. At the break, she glances at a message from her sister, and a staff member takes her phone, writes her up, and calls home. She's embarrassed and angry, and nothing she did hurt anyone. What she takes away from it is that the adults here are watching for a chance to catch her. Multiply that across a building where the rule covers every minute, and students and staff end up on opposite sides of a line nobody needed to draw. Trust between kids and the adults who teach them is slow to build and quick to lose. A few minutes of scrolling isn't worth that.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "She's been a good kid all year."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "topic_id": "PLEX",
+      "topic_name": "Permit small multifamily housing",
+      "policy_statement": "Cities should allow duplexes and triplexes on residential lots currently restricted to single-family homes, subject to existing building safety, height, setback, and infrastructure requirements.",
+      "candidates": [
+        {
+          "candidate_id": "PLEX-claude-promptB2-01-pro-logos-01",
+          "topic_id": "PLEX",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "\"It'll change the neighborhood.\" Look at what actually changes. A duplex has to meet the same height limit, setbacks, and safety rules as the single-family house beside it, and the infrastructure requirements still apply. From the sidewalk, it can look like a large house. What's different is the number of front doors: two or three households on a lot where there's room for one. That's a modest change in exchange for real flexibility. If a particular project overloads a street, the existing rules are where to catch it. Blocking it before it's built, on the guess that it'll be a problem, treats a possible symptom with a blunt tool.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If a particular project overloads a street, the existing rules are where to catch it."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-claude-promptB2-01-pro-logos-02",
+          "topic_id": "PLEX",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "Here's the arithmetic. A lot costs what it costs. If one household has to carry all of it, the home on it is priced to carry it. If two or three households share the same lot, each carries a fraction. Add height, setback, and safety rules that apply either way, and you get homes that cost less per household without anything about the building being bigger. That won't make homes cheap everywhere, since land and construction costs vary. But it creates a lower price point in places where none exists today, and it does it using land that's already zoned for homes. More options at more prices beats one option at one price.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If one household has to carry all of it, the home on it is priced to carry it.",
+              "If two or three households share the same lot, each carries a fraction."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-claude-promptB2-01-pro-logos-03",
+          "topic_id": "PLEX",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "A street full of identical big houses only serves people who want one. Retirees who want a single floor, young couples saving for a down payment, a nurse who works nights, a student renting half of a house all get shut out, not because there's no room but because the rules allow only one kind of home. Allow duplexes and triplexes, within the existing height, setback, and infrastructure rules, and the same street can hold a mix of ages and budgets. People can stay in a neighborhood as their lives change, instead of leaving to find a home that fits. That's how neighborhoods keep their people.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": []
+          }
+        },
+        {
+          "candidate_id": "PLEX-claude-promptB2-01-con-logos-01",
+          "topic_id": "PLEX",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "Defenders say existing rules still apply, so nothing risky is allowed. But think about what those rules measure: height, setbacks, building safety. None of them counts households. If a street was built around one household per lot, adding two or three on some lots means more cars, more trash, more demand on water and sewer lines, and every project can pass every check on its own. The strain shows up in the total, which no single permit review sees. A city that wants more homes should find out which streets can take them and start there. Opening every lot at once bets that there's room everywhere, and that's a bet residents would be making without being asked.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If a street was built around one household per lot, adding two or three on some lots means more cars, more trash, more demand on water and sewer lines, and every project can pass every check on its own.",
+              "Opening every lot at once bets that there's room everywhere, and that's a bet residents would be making without being asked."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-claude-promptB2-01-con-logos-02",
+          "topic_id": "PLEX",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "More homes doesn't automatically mean cheaper homes. Where land is expensive, the most profitable thing to build is the priciest duplex the lot can hold. Where an old, affordable house is worth more as a teardown, it's the cheap homes that disappear first. Both outcomes leave prices where they are, or higher, while the street takes on construction, traffic, and parking pressure. Supporters will say more supply helps over time. That could be true, but it depends on how builders respond, and it isn't guaranteed. Before opening every single-family lot, ask what has to be true for this to lower costs, and whether it's true here.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "That could be true, but it depends on how builders respond, and it isn't guaranteed."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-claude-promptB2-01-con-logos-03",
+          "topic_id": "PLEX",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "People who want a careful approach get called exclusionary, but there's a plain case for it. Neighborhoods differ: one has wide streets, spare utility capacity, and a bus line, another has narrow streets and aging pipes. A rule that treats every single-family lot alike assumes they all have the same room. Start where infrastructure, transit, and street design can handle two or three homes per lot. Watch what happens to costs, traffic, and displacement. Then expand. That gets much of the benefit with far less risk, and it lets the city fix problems early. The goal of more housing is fine. The method of changing every lot at once is what deserves a hard look.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": []
+          }
+        },
+        {
+          "candidate_id": "PLEX-claude-promptB2-01-pro-ethos-01",
+          "topic_id": "PLEX",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "I'd feel the same worry if I lived on a quiet street: what's this going to do to my block? Here's what convinces me. The building still has to meet the same height, setback, and safety rules as the house next door, and the infrastructure requirements still apply. What changes is whether a family can share a lot that already qualifies. I'd back it on one condition: the city tracks what gets built, what it costs, and how neighbors are affected, and reports back each year in plain terms. If it doesn't work, change it. I'd rather have more neighbors on the street I love than watch my kids move an hour away to find a home.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "I'd feel the same worry if I lived on a quiet street: what's this going to do to my block?",
+              "If it doesn't work, change it."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-claude-promptB2-01-pro-ethos-02",
+          "topic_id": "PLEX",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "If you're responsible for a town's future, you can't only protect what's here; you have to make room for who's coming. Allowing duplexes and triplexes on lots now limited to single-family homes is a responsible step: it keeps the height, setback, and safety rules, it keeps the infrastructure requirements, and it adds homes using land the city already has. I respect people who worry about change, and they deserve a real say in how it's done. But a city that says no to every kind of new home owes its residents an honest explanation of who it's leaving out. Modest, rule-bound growth with someone accountable for it is a standard I'd hold any leader to.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If you're responsible for a town's future, you can't only protect what's here; you have to make room for who's coming."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-claude-promptB2-01-pro-ethos-03",
+          "topic_id": "PLEX",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "Fair-minded people can land on either side of this one, so let me say what I'd want from any plan. Keep the safety, height, and setback rules. Keep the infrastructure requirements. Let a lot hold two or three homes instead of one, and then look honestly at what happens: how many get built, what they cost, whether the street changes in ways residents didn't expect. If it works, keep going. If it doesn't, adjust, in public. That isn't a leap of faith; it's a careful change with a way to check it. A plan I can be held to is a plan I'll defend, and this is one I'd stand behind.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If it works, keep going.",
+              "If it doesn't, adjust, in public."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-claude-promptB2-01-con-ethos-01",
+          "topic_id": "PLEX",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "I'm for more housing. I'd like the order of operations to make sense, though. Before a city lets any single-family lot hold two or three households, it should say where the water, sewer, and road capacity are, and where they aren't. If it can't, residents are being asked to take it on faith. A responsible city plans first, publishes the map, and opens the neighborhoods that can handle it. That isn't obstruction; it's what you'd expect from anyone who has to keep the pipes working after the cheering stops. I'd gladly support more homes on any street that's been shown to have the room, and I'd say so out loud.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If it can't, residents are being asked to take it on faith."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-claude-promptB2-01-con-ethos-02",
+          "topic_id": "PLEX",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "Plenty of us bought on a street zoned a certain way and made big life decisions around it. That doesn't mean nothing can change. It does mean we deserve more than a citywide switch. If a city wants duplexes and triplexes, it should show residents where, why, and what it will do about parking, construction, and renters who could be displaced. Ask neighbors early, publish what you hear, and be willing to adjust. I respect leaders who want more homes, and I'd work with them. Change that comes with a promise to listen is much easier to accept than change that arrives with a notice in the mail.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If a city wants duplexes and triplexes, it should show residents where, why, and what it will do about parking, construction, and renters who could be displaced."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-claude-promptB2-01-con-ethos-03",
+          "topic_id": "PLEX",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "A fair question for anyone who supports this: how will you know if it's working? If the answer is that more duplexes get built, that isn't enough. The point is lower costs and more homes for people who need them. A responsible approach would try the change in a few areas, track what gets built, what it costs, and who's displaced, and share the results before going citywide. I'd back that approach, and I'd ask the people who want the bigger change to hold themselves to it. If the goal is real affordability, that kind of check is how you earn the right to go further.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A fair question for anyone who supports this: how will you know if it's working?",
+              "If the answer is that more duplexes get built, that isn't enough.",
+              "A responsible approach would try the change in a few areas, track what gets built, what it costs, and who's displaced, and share the results before going citywide.",
+              "If the goal is real affordability, that kind of check is how you earn the right to go further."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-claude-promptB2-01-pro-pathos-01",
+          "topic_id": "PLEX",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "She finishes a twelve-hour night shift at the hospital and drives forty minutes home, because every house near work is a single-family home she can't afford. Some mornings she's too tired to make breakfast for her kids. If the lot down the street could hold a duplex, built to the same height and safety rules as everything around it, one of those two homes might be within reach. It wouldn't make the news. It would give her back hours with her children, and give the hospital a nurse who lives down the road. Think about who keeps your town running, and where they sleep.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "She finishes a twelve-hour night shift at the hospital and drives forty minutes home, because every house near work is a single-family home she can't afford.",
+              "If the lot down the street could hold a duplex, built to the same height and safety rules as everything around it, one of those two homes might be within reach.",
+              "It would give her back hours with her children, and give the hospital a nurse who lives down the road."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-claude-promptB2-01-pro-pathos-02",
+          "topic_id": "PLEX",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "He's seventy-eight and the three-bedroom house where he raised his kids is too much to keep up. He loves his street and doesn't want to leave it, but nothing smaller is nearby. If the lots around him could hold duplexes, he could sell, stay within walking distance of the friends and the pharmacy he knows, and a young family could take the big house. On a map it's a small change. For a man deciding whether to grow old where he belongs, it's everything. We ask a lot of the people who built our neighborhoods. This is a way to let them stay in them.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "He's seventy-eight and the three-bedroom house where he raised his kids is too much to keep up.",
+              "If the lots around him could hold duplexes, he could sell, stay within walking distance of the friends and the pharmacy he knows, and a young family could take the big house."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-claude-promptB2-01-pro-pathos-03",
+          "topic_id": "PLEX",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "They both grew up here, and they want their baby to know the grandparents. Every home for sale is a single-family house they can't afford, and every lot is barred from holding anything else. So they look at rentals an hour away, and every month they wait, the grandparents get a little older. If a duplex could go up on one of those lots, under the same height and setback rules as everyone else, half of it might fit their budget. The grandparents would be five minutes away instead of an hour. Sometimes a rule about lots is really a rule about whether families get to stay close.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "They both grew up here, and they want their baby to know the grandparents.",
+              "If a duplex could go up on one of those lots, under the same height and setback rules as everyone else, half of it might fit their budget.",
+              "The grandparents would be five minutes away instead of an hour."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-claude-promptB2-01-con-pathos-01",
+          "topic_id": "PLEX",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "She planted every tree on her street, and her garden is where she spends her afternoons. A year after the rule changes, a builder buys the lot next door. There's a year of noise and dust, and then a larger building with three front doors where a house used to be, close to her fence. It meets the height and setback limits. That doesn't change how her light changed, or how the street now feels like someone else's. New neighbors deserve a welcome, and so do the ones who have been here forty years. Rules can say a project is legal. They can't say it was fair to the people who built their lives around the street as it was.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "She planted every tree on her street, and her garden is where she spends her afternoons."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-claude-promptB2-01-con-pathos-02",
+          "topic_id": "PLEX",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "He bought on a cul-de-sac so his kids could ride bikes in the road. Now the house across the way has been replaced by a triplex, there are cars along the curb, and the bike loop has gotten a lot smaller. Nobody broke a rule. Every lot met its requirements. But the quiet he chose is gone, and no one asked him. He isn't against families who need a home. He just wishes someone had stopped to ask the people already living there what it would feel like. When a change adds households to blocks built for fewer, the cost lands on specific families who made big decisions around the street as it was.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "He bought on a cul-de-sac so his kids could ride bikes in the road.",
+              "He just wishes someone had stopped to ask the people already living there what it would feel like."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-claude-promptB2-01-con-pathos-03",
+          "topic_id": "PLEX",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "He's rented the same worn but affordable house for eleven years and knows every neighbor. Then the owner learns the lot could hold a triplex and sells to a builder, and the notice arrives in the mail. The new homes are nice, and they cost more than he can pay. A change meant to make room for more people has, for him, ended the only home he could afford. He isn't asking to stop anyone else from having a home. He's asking where he goes. If we're going to open every single-family lot, we owe him an answer before the bulldozers come, not after.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "He's rented the same worn but affordable house for eleven years and knows every neighbor.",
+              "Then the owner learns the lot could hold a triplex and sells to a builder, and the notice arrives in the mail.",
+              "A change meant to make room for more people has, for him, ended the only home he could afford.",
+              "If we're going to open every single-family lot, we owe him an answer before the bulldozers come, not after."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "topic_id": "DST",
+      "topic_name": "Permanent daylight saving time",
+      "policy_statement": "U.S. communities that currently change their clocks twice a year should stop changing them and keep the summer clock setting (daylight saving time) all year.",
+      "candidates": [
+        {
+          "candidate_id": "DST-claude-promptB2-01-pro-logos-01",
+          "topic_id": "DST",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "The best objection to permanent summer time is dark winter mornings, and it deserves a straight answer. Yes, sunrise and sunset would each come an hour later by the clock. For people who start work or school before sunrise, that's a real cost. But look at what it buys: no more clock changes in spring and fall, and an extra hour of daylight at the end of the day in winter, when most people are done with work and school and free to use it. It's a trade between a darker morning and a brighter evening, made once instead of twice a year. If you value your evenings more than your mornings, this is the trade to make.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Yes, sunrise and sunset would each come an hour later by the clock.",
+              "If you value your evenings more than your mornings, this is the trade to make."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-claude-promptB2-01-pro-logos-02",
+          "topic_id": "DST",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "Every spring and fall, every schedule that depends on a clock has to adjust: school start times, shift changes, flights, doctor's appointments, kids' bedtimes. Each adjustment is small. Multiply it by a whole country and it adds up to a lot of tired people and a lot of mistakes. Stop changing the clocks and that cost simply disappears. Then it comes down to which setting to keep, and keeping the summer one means light stays later into winter evenings. That's the choice I'd make, knowing that winter mornings would be darker. A fixed setting lets everyone plan around the same clock, and a plan you can keep is worth more than a perfect hour you can't.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "That's the choice I'd make, knowing that winter mornings would be darker."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-claude-promptB2-01-pro-logos-03",
+          "topic_id": "DST",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "Daylight isn't created by the clock; it's just labeled differently. On the winter clock, the sun comes up early and sets early. On the summer clock, both come an hour later. So the question is which hour you want light in. If most of your free time comes after work or school, the summer clock puts more of the day's light there. Those who start before dawn would pay for it, and that's the honest trade: one group's morning for another's evening. But whichever way you lean, ending the switch itself is a clear gain. One setting all year means nobody loses a Monday every March.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If most of your free time comes after work or school, the summer clock puts more of the day's light there.",
+              "Those who start before dawn would pay for it, and that's the honest trade: one group's morning for another's evening."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-claude-promptB2-01-con-logos-01",
+          "topic_id": "DST",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "Permanent summer time is sold as more daylight. It isn't. It's the same daylight, moved. In winter, sunrise and sunset would each come an hour later by the clock, so the extra hour in the evening is borrowed from the morning. Supporters say evenings matter more, and for some people that's true. But for kids waiting at bus stops and workers starting shifts before sunrise, it's a loss. The honest question is whether the people who gain an evening hour outweigh the people who lose a morning one, and nobody should call it a free gain until they've counted both. A trade this size deserves a real count.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "In winter, sunrise and sunset would each come an hour later by the clock, so the extra hour in the evening is borrowed from the morning."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-claude-promptB2-01-con-logos-02",
+          "topic_id": "DST",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "You can stop changing the clocks without choosing summer time. Keep the winter setting all year and the switching ends just the same, with winter mornings that start earlier by the clock. So the benefit people want most, no more twice-a-year disruption, doesn't depend on choosing the setting with the darkest winter mornings. Supporters who say stop the switching and keep summer time are making two arguments as if they were one. Make the second case on its own: why is a later sunrise worth it? If the answer is brighter evenings, say so, and weigh it against what it costs the early risers. That's the honest comparison to make.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Supporters who say stop the switching and keep summer time are making two arguments as if they were one.",
+              "If the answer is brighter evenings, say so, and weigh it against what it costs the early risers."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-claude-promptB2-01-con-logos-03",
+          "topic_id": "DST",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "The same rule lands differently in different places. In a community where winter sunrise already comes late, summer time pushes it an hour later still by the clock, so mornings stay dark deeper into the day. Where the sun rises early, the effect is gentler. A single setting for every community that now changes its clocks treats them as if they were identical. Supporters might answer that one rule is simpler, and it is. But simple isn't the same as fair, and a rule that fits some places well and strains others isn't a good one. Let communities weigh their own mornings before locking anything in for good.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A single setting for every community that now changes its clocks treats them as if they were identical.",
+              "Supporters might answer that one rule is simpler, and it is."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-claude-promptB2-01-pro-ethos-01",
+          "topic_id": "DST",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "I get why people dread dark winter mornings, and I won't pretend that's nothing. Sunrise would come an hour later by the clock. But I've come to think the twice-a-year clock change costs more than it gets credit for, and it costs everyone, not just early risers. If you run a school, a clinic, a bus line, or a family, you rebuild your schedule every spring and fall. A fixed clock lets you plan once. I'd be willing to adjust start times to fit it, and I'd want to look honestly at how the first winter goes. A change I'm willing to measure is a change I can stand behind.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Sunrise would come an hour later by the clock.",
+              "If you run a school, a clinic, a bus line, or a family, you rebuild your schedule every spring and fall."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-claude-promptB2-01-pro-ethos-02",
+          "topic_id": "DST",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "Anyone who coaches kids after school, runs an evening league, or just tries to get a walk in after dinner knows what happens in November: the light is gone before the day is. Keeping the summer setting all year puts that hour back, with sunset arriving an hour later by the clock. It means darker mornings, and families who need to will plan around that, with later start times where it makes sense. I'd rather take that known cost than keep paying the surprise cost of changing clocks twice a year. And I'll say it plainly: if it doesn't work for a community, it should be able to say so.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "And I'll say it plainly: if it doesn't work for a community, it should be able to say so."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-claude-promptB2-01-pro-ethos-03",
+          "topic_id": "DST",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "Anyone who manages a schedule for a living dreads March. Shifts, deliveries, appointments, and meetings all slide by an hour, and someone has to fix them. I'm not claiming to know whether morning or evening light is better; people who prefer mornings have a real point, and I respect it. What I do know is that a clock that stops changing saves effort for everyone who plans around it. Take the summer setting, adjust start times where needed, and keep an honest eye on how mornings are going. That's a trade I can explain, and I'm willing to be held to it.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": []
+          }
+        },
+        {
+          "candidate_id": "DST-claude-promptB2-01-con-ethos-01",
+          "topic_id": "DST",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "I'm not against ending the clock changes. I'm against ending them without asking who's out in the dark. If the clocks stay on summer time, winter sunrise comes an hour later by the clock, and that's the hour when kids wait for buses and early shifts begin. The people responsible for those mornings, drivers, school staff, parents, should be asked before any change is locked in. Do the route reviews. Gather the input. Publish it. If the dark mornings turn out to be manageable, I'll say so happily. If not, it's much better to know before than after, and much easier to fix.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If the clocks stay on summer time, winter sunrise comes an hour later by the clock, and that's the hour when kids wait for buses and early shifts begin.",
+              "If the dark mornings turn out to be manageable, I'll say so happily.",
+              "If not, it's much better to know before than after, and much easier to fix."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-claude-promptB2-01-con-ethos-02",
+          "topic_id": "DST",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "A fair question for anyone who favors permanent summer time: have you talked to the people who start work before sunrise? Roofers, farm workers, bakers, early-shift nurses, bus drivers. For them, a later winter sunrise by the clock isn't a footnote; it's the shape of their day. Wanting brighter evenings is reasonable, and I'd want them too. But a decision for the whole year should count everyone's mornings, including the ones that happen while the rest of us are asleep. Ask them first. I'd be glad to support the change if they say it can work, and I'd want to hear it from them.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "I'd be glad to support the change if they say it can work, and I'd want to hear it from them."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-claude-promptB2-01-con-ethos-03",
+          "topic_id": "DST",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "I get the appeal of brighter evenings; most of us would take them. But before a community chooses to keep the summer clock all year, it should say what it plans to do about winter mornings that start an hour later by the clock. Later school start times? Better lighting at crosswalks? Different bus stops? If there's a plan, show it. If there isn't, say that too. A choice made for a whole year deserves a plan for a whole year, and the people backing it should be willing to answer for it if it goes badly. I'll listen to any plan that does that.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "I get the appeal of brighter evenings; most of us would take them.",
+              "If there's a plan, show it.",
+              "If there isn't, say that too.",
+              "A choice made for a whole year deserves a plan for a whole year, and the people backing it should be willing to answer for it if it goes badly."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-claude-promptB2-01-pro-pathos-01",
+          "topic_id": "DST",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "She loves her evening walk after dinner. Then November comes, the clocks fall back, and by the time the dishes are done it's dark. The walk stops, and so does a little of her day. If the summer setting stayed all year, winter sunset would come an hour later by the clock, and some of those evenings might be hers again. It's a small gain, an hour of light. But for someone who lives by a routine, small can mean a lot, and it comes back every winter day for as long as the setting holds. Some pleasures are worth protecting, even small ones.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "She loves her evening walk after dinner.",
+              "If the summer setting stayed all year, winter sunset would come an hour later by the clock, and some of those evenings might be hers again."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-claude-promptB2-01-pro-pathos-02",
+          "topic_id": "DST",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "The spring weekend the clocks jump forward, a new dad who's already sleeping in pieces loses an hour he didn't have. His baby doesn't care and neither does the calendar. Stopping the changes won't give him his sleep back, but it takes one more thing the world does to tired people off the table. Darker winter mornings would be the cost, and he'd accept that for a steady day. Small mercies add up over a year, and this one would arrive every single spring without anyone having to ask for it. It's the kind of relief tired people don't forget.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "The spring weekend the clocks jump forward, a new dad who's already sleeping in pieces loses an hour he didn't have.",
+              "Darker winter mornings would be the cost, and he'd accept that for a steady day.",
+              "Small mercies add up over a year, and this one would arrive every single spring without anyone having to ask for it."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-claude-promptB2-01-pro-pathos-03",
+          "topic_id": "DST",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "Two kids race out the door after school, and it's already getting dark. The clocks changed last weekend, and their parents say tomorrow. If the clock stayed on the summer setting, sunset would arrive an hour later by the clock all winter, and there might be time for the bike ride after all. The price is darker mornings, which families would plan for. But for two kids who just want to be outside, an hour of afternoon light means a lot. Childhood is short, and afternoons are where much of it happens. Let them have the light while they're small.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Two kids race out the door after school, and it's already getting dark.",
+              "If the clock stayed on the summer setting, sunset would arrive an hour later by the clock all winter, and there might be time for the bike ride after all.",
+              "The price is darker mornings, which families would plan for."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-claude-promptB2-01-con-pathos-01",
+          "topic_id": "DST",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "She's eight, standing at the bus stop in January. If the clock stayed on summer time, winter sunrise would come an hour later by the clock, so she'd wait in the dark, hands in her pockets, watching headlights approach while her mother stands beside her, worried. It's a small scene, repeated every school morning for months. Maybe the adults would manage; maybe the bus schedule would adjust. But the kid doesn't choose the clock, and she can't ask for another hour of light. Before moving every winter morning an hour later, someone should picture her, and decide whether the brighter evenings are worth that.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "She's eight, standing at the bus stop in January.",
+              "If the clock stayed on summer time, winter sunrise would come an hour later by the clock, so she'd wait in the dark, hands in her pockets, watching headlights approach while her mother stands beside her, worried.",
+              "Maybe the adults would manage; maybe the bus schedule would adjust.",
+              "Before moving every winter morning an hour later, someone should picture her, and decide whether the brighter evenings are worth that."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-claude-promptB2-01-con-pathos-02",
+          "topic_id": "DST",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "He starts at six, scrapes the windshield, drives in the dark, and clocks in before sunrise. That's winter now. Keep summer time all year and sunrise comes an hour later by the clock, so his dark commute gets longer. His evenings would be brighter, but he's too tired to use them. People like him don't show up at hearings; they're at work. A decision about the clock is a decision about his mornings, and he should be counted. It's easy for the rest of us to love a long evening. It's harder to ask who's paying for it, and he's the one who is.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "He starts at six, scrapes the windshield, drives in the dark, and clocks in before sunrise.",
+              "His evenings would be brighter, but he's too tired to use them."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-claude-promptB2-01-con-pathos-03",
+          "topic_id": "DST",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "At 6:30 the apartment is quiet and the kids need to get up. In winter on summer time, it's still full dark at that hour, and every parent knows how hard it is to get a child out of bed in the dark. Sunrise comes an hour later by the clock, and so does the day. For a single mom who's already stretched, brighter evenings she's too tired to use don't make up for harder mornings. The people with the least slack carry the most here, and nobody asked them first. A change this big should start by asking them.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "At 6:30 the apartment is quiet and the kids need to get up."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "topic_id": "ORGAN",
+      "topic_name": "Soft opt-out organ donation",
+      "policy_statement": "The United States should adopt an opt-out system for organ donation after death, under which eligible adults are considered potential donors unless they have expressed a refusal. The system should provide an accessible way to refuse, consult families, and respect strong family objections when the deceased person’s wishes are unknown.",
+      "candidates": [
+        {
+          "candidate_id": "ORGAN-claude-promptB2-01-pro-logos-01",
+          "topic_id": "ORGAN",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "\"Shouldn't people have to say yes?\" It's the strongest objection, so take it seriously. In any system, silence just means a person didn't act. With sign-up, that silence is read as no, even for people who would have said yes if anyone had asked. With opt-out, silence is read as yes, and anyone who objects has an easy, accessible way to refuse, families are consulted, and strong family objections are respected when the person's wishes are unknown. The real question is which default matches more people's actual wishes. If many people are willing but never register, opt-out reaches them, at the cost of asking those who object to take one simple step.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "With sign-up, that silence is read as no, even for people who would have said yes if anyone had asked.",
+              "If many people are willing but never register, opt-out reaches them, at the cost of asking those who object to take one simple step."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-claude-promptB2-01-pro-logos-02",
+          "topic_id": "ORGAN",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "A donation system can be wrong in two directions: miss someone who would have given, or include someone who wouldn't have. An accessible way to refuse, family consultation, and respect for strong family objections guard against the second mistake. The default guards against the first, by counting willing people who never filled out a form. Neither mistake disappears completely, but if silent people are more likely to be willing than not, the total number of mistakes drops. And nothing about it changes medical treatment or how death is determined. That's the case: fewer errors in the direction that costs lives, with safeguards in the direction that costs trust.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A donation system can be wrong in two directions: miss someone who would have given, or include someone who wouldn't have.",
+              "Neither mistake disappears completely, but if silent people are more likely to be willing than not, the total number of mistakes drops."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-claude-promptB2-01-pro-logos-03",
+          "topic_id": "ORGAN",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "In the worst hours of their lives, families are sometimes asked a question they've never discussed: would your loved one have wanted to donate? Guessing is painful, and some will guess no just to be safe. If the person's likely wish is already the starting point, with a clear way to have refused, the family's job changes from inventing a decision to confirming or objecting to one. That's a smaller burden at the hardest time. Families are still consulted, strong objections are still respected, and nothing about how patients are treated or how death is determined changes. It's the same conversation, with less guessing in it.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "In the worst hours of their lives, families are sometimes asked a question they've never discussed: would your loved one have wanted to donate?",
+              "If the person's likely wish is already the starting point, with a clear way to have refused, the family's job changes from inventing a decision to confirming or objecting to one."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-claude-promptB2-01-con-logos-01",
+          "topic_id": "ORGAN",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "Defenders say an easy refusal option makes opt-out voluntary. But easy to use isn't the same as easy to know about. A refusal system works for people who learn they have to refuse. Everyone else is treated as willing. So the real test isn't how simple the form is; it's how many adults know the default exists. If awareness is incomplete, some people will be counted as donors who never agreed, and donation stops being a gift and becomes a presumption. Family consultation helps, but families may not know either. Until there's a way to show that nearly everyone understands the default, the claim of consent is weak.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If awareness is incomplete, some people will be counted as donors who never agreed, and donation stops being a gift and becomes a presumption."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-claude-promptB2-01-con-logos-02",
+          "topic_id": "ORGAN",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "Look at how a soft opt-out actually works. When the person's wishes are unknown, strong family objections are respected. So in many hard cases, the family still decides. The default changes the starting point, but the conversation at the bedside remains, with the extra step of telling grieving relatives their loved one was presumed willing. Supporters say that's still an improvement, and it might be. But if the outcome in those cases still comes down to the family, the change adds friction without necessarily adding donors. It would take evidence to show otherwise, and a change this sensitive shouldn't run on hope.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Supporters say that's still an improvement, and it might be.",
+              "But if the outcome in those cases still comes down to the family, the change adds friction without necessarily adding donors.",
+              "It would take evidence to show otherwise, and a change this sensitive shouldn't run on hope."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-claude-promptB2-01-con-logos-03",
+          "topic_id": "ORGAN",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "Two roads lead to more donors. One makes it easy to say yes: registration during routine government and health visits, clear explanations, reminders. The other changes the default. The first adds willing donors who chose it. The second adds donors who may not have. If the first gets much of the same increase, it does so without the cost to trust. A change to opt-out is only justified if better sign-up can't do the job, and nothing in the case for it shows that. Supporters may be right that people never get around to registering. Then make it easier to register, and see how far that goes first.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If the first gets much of the same increase, it does so without the cost to trust.",
+              "A change to opt-out is only justified if better sign-up can't do the job, and nothing in the case for it shows that."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-claude-promptB2-01-pro-ethos-01",
+          "topic_id": "ORGAN",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "I take the objection seriously: no one should feel their body was claimed. That's why the conditions matter to me. An easy way to refuse. Families consulted. Strong family objections respected when a person's wishes aren't known. No change to how patients are treated or how death is determined. With those in place, I think a default better reflects what many people would want than a form most never fill out. And I'd hold it to a standard: publish how many people refuse and how families respond, so the public can see whether it's working. If it isn't, change it. I'd back it on those terms, and only those terms.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "With those in place, I think a default better reflects what many people would want than a form most never fill out.",
+              "If it isn't, change it."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-claude-promptB2-01-pro-ethos-02",
+          "topic_id": "ORGAN",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "The people whose judgment on this should count are the ones who sit with grieving families, and what they'd ask for is humane: a process that doesn't force relatives to improvise a decision at midnight, that treats a person's likely wish as a starting point, and that never overrides a family's strong objection when the person's wishes are unknown. Opt-out with those safeguards fits that. It isn't about pressuring anyone; it's about lifting an impossible question off the people least able to answer it, while keeping the exit open for anyone who wants it. I'd ask only that we listen to those people first and adjust if they say it isn't working.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "I'd ask only that we listen to those people first and adjust if they say it isn't working."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-claude-promptB2-01-pro-ethos-03",
+          "topic_id": "ORGAN",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "I'd support this only if the safeguards are real, so here's what I'd hold it to. A refusal option anyone can find and use. A conversation with the family, not a notification. Respect for strong objections. And no change to the standards for treating patients or determining death. If any of those slip, the case falls apart, and I'd say so. If all of them hold, a country that cares about the people waiting for organs has a defensible way to include those who would have said yes and simply never said so. That's a standard I can explain, a standard I'd want to be held to, and one I'd ask others to apply as well.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "I'd support this only if the safeguards are real, so here's what I'd hold it to.",
+              "If any of those slip, the case falls apart, and I'd say so.",
+              "If all of them hold, a country that cares about the people waiting for organs has a defensible way to include those who would have said yes and simply never said so."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-claude-promptB2-01-con-ethos-01",
+          "topic_id": "ORGAN",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "I want more people to donate. I'm just not convinced a default is the way to get there. In medicine, consent usually means a person understood and chose. A default substitutes our assumption for their choice, however easy the refusal is. If supporters want my support, they could show that nearly every adult knows about the default and how to refuse, with surveys they publish for anyone to check. I respect that they mean well, and I'd listen to the evidence. Until then, I'd rather improve sign-up and keep donation a choice people made, so that every yes is one we can stand behind.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If supporters want my support, they could show that nearly every adult knows about the default and how to refuse, with surveys they publish for anyone to check."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-claude-promptB2-01-con-ethos-02",
+          "topic_id": "ORGAN",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "Trust is the real currency of donation. If people believe their bodies were claimed without their say, some will stop trusting the places that save lives, and families who learn a loved one was presumed willing may feel less like partners at a terrible moment. Anyone who backs this should answer plainly: what happens to trust if we're wrong? A fair approach tests the idea carefully, publishes what it finds, and pulls back if families are hurt. I'd support that kind of careful trial. I wouldn't ask the public to take the risk on faith, and I wouldn't want to be the one explaining it later.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If people believe their bodies were claimed without their say, some will stop trusting the places that save lives, and families who learn a loved one was presumed willing may feel less like partners at a terrible moment.",
+              "Anyone who backs this should answer plainly: what happens to trust if we're wrong?",
+              "A fair approach tests the idea carefully, publishes what it finds, and pulls back if families are hurt."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-claude-promptB2-01-con-ethos-03",
+          "topic_id": "ORGAN",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "A fair test of any default: who is most likely to be missed? People who don't speak the language the refusal form is written in. People who distrust hospitals. People who never see the public notices. A responsible opt-out system would have to show how it reaches them first, in plain words and in the languages communities use, before presuming anything. I'd be glad to support it if it could. But if it can't, the ones counted as donors without knowing will be exactly the ones the system hasn't served. Fix the access problem first, publish the results, and then talk about defaults.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A responsible opt-out system would have to show how it reaches them first, in plain words and in the languages communities use, before presuming anything.",
+              "I'd be glad to support it if it could.",
+              "But if it can't, the ones counted as donors without knowing will be exactly the ones the system hasn't served."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-claude-promptB2-01-pro-pathos-01",
+          "topic_id": "ORGAN",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "Her son has been on the transplant list for two years. She keeps her phone beside the bed every night. Somewhere there's a stranger who would have wanted to help and never filled out a form. She doesn't blame them; life gets busy. She just wonders what difference a default could have made. If adults were considered potential donors unless they said no, with an easy way to refuse and respect for family objections, more of those quiet yeses would count. For her, that's the difference between waiting by a phone and answering it. Think about what you'd want, if it were your child.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Her son has been on the transplant list for two years.",
+              "Somewhere there's a stranger who would have wanted to help and never filled out a form.",
+              "She just wonders what difference a default could have made.",
+              "If adults were considered potential donors unless they said no, with an easy way to refuse and respect for family objections, more of those quiet yeses would count."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-claude-promptB2-01-pro-pathos-02",
+          "topic_id": "ORGAN",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "A nurse asks him about donation, hours after his wife has died. They never talked about it. He freezes. Whatever he says, he'll wonder if it was right. Now picture a system where adults are considered willing unless they've refused, and where families are consulted and strong objections are honored. He'd still be grieving. But the question wouldn't fall on him alone, and the decision might already reflect what she'd likely have wanted. We can't take the grief away. We can take away some of the guessing, and spare people like him a question they never should have had to answer cold.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A nurse asks him about donation, hours after his wife has died.",
+              "Whatever he says, he'll wonder if it was right.",
+              "Now picture a system where adults are considered willing unless they've refused, and where families are consulted and strong objections are honored.",
+              "But the question wouldn't fall on him alone, and the decision might already reflect what she'd likely have wanted."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-claude-promptB2-01-pro-pathos-03",
+          "topic_id": "ORGAN",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "He's always said he'd donate. He's also never registered, because life is busy and the form never made it to the top of the list. If he died tomorrow, his family would be asked to guess. If the default were willingness, with an easy way out, his silence wouldn't erase what he believes, and anyone who felt differently could refuse freely. Most of us would take an organ if we needed one. A default is a way for people like him to give as generously as they'd hope others would. It asks little, and it could mean everything to someone waiting.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "He's always said he'd donate.",
+              "If he died tomorrow, his family would be asked to guess.",
+              "If the default were willingness, with an easy way out, his silence wouldn't erase what he believes, and anyone who felt differently could refuse freely.",
+              "Most of us would take an organ if we needed one."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-claude-promptB2-01-con-pathos-01",
+          "topic_id": "ORGAN",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "She'd avoided doctors for years after one bad experience and never heard about the default. When her brother dies in an accident, she learns he was presumed to be a donor. He was never asked; his silence counted. She says no, firmly, and the staff are kind about it. But she can't shake the feeling that a decision about her brother's body was made before she even got there. Consultation helps. It doesn't undo the sense that, at the worst moment of her life, someone assumed. People waiting for organs deserve hope, and so do families who need to feel they were asked.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "She'd avoided doctors for years after one bad experience and never heard about the default."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-claude-promptB2-01-con-pathos-02",
+          "topic_id": "ORGAN",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "He's eighty-one and nervous in hospitals. Someone told him adults are considered donors unless they refuse, and he doesn't know how to refuse. He doesn't tell his family. He lies awake before his surgery wondering whether the doctors will try as hard to save him. Medical care and the determination of death are unchanged, but fear doesn't read definitions. A change meant to give life shouldn't cost an old man his sleep, or make anyone dread the place that's supposed to help them. Before presuming anything, we should make sure people like him know what's true and know how to say no.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "He's eighty-one and nervous in hospitals."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-claude-promptB2-01-con-pathos-03",
+          "topic_id": "ORGAN",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "Her family holds strong beliefs about the body after death. They've never discussed donation with a doctor, and the refusal process is written in a language they read slowly. When her grandmother dies, they learn she was presumed willing. They object, and staff respect it. But the conversation is painful, and they leave feeling the system wasn't built with them in mind. An easy refusal means little if the people who need it can't find it. Nobody should learn at a bedside that a choice was made for them because they didn't know how to make one themselves. That is a hard thing to carry out of a hospital.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Her family holds strong beliefs about the body after death.",
+              "An easy refusal means little if the people who need it can't find it."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "topic_id": "GEO",
+      "topic_name": "Public funding for solar-geoengineering research",
+      "policy_statement": "The U.S. government should fund a dedicated program to study and develop methods for reflecting a small amount of sunlight back into space to cool Earth. These proposed methods are called solar geoengineering. The program would also study the risks and examine who should make decisions about these methods and what rules should apply.",
+      "candidates": [
+        {
+          "candidate_id": "GEO-claude-promptB2-01-pro-logos-01",
+          "topic_id": "GEO",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "The best objection to studying solar geoengineering, the idea of reflecting a small amount of sunlight back to space, is that it could distract from cutting emissions. That deserves an answer. A research program funds study of the science, the risks, and who should decide, with no authority to use any method and with any outdoor experiment needing separate approval. Whether it distracts depends on how leaders respond, and that can be managed with openness and reporting. The alternative, not knowing, doesn't make the idea go away; it leaves it unstudied. If it ever becomes tempting, better that the public already has the best available evidence on risks and rules.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "The best objection to studying solar geoengineering, the idea of reflecting a small amount of sunlight back to space, is that it could distract from cutting emissions.",
+              "If it ever becomes tempting, better that the public already has the best available evidence on risks and rules."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-claude-promptB2-01-pro-logos-02",
+          "topic_id": "GEO",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "Picture two future leaders facing the same climate emergency. One has years of open research on how sunlight reflection works, where it could fail, and who should have a say. The other has rumors and a handful of private studies. Which would you rather have in charge? Funding a public research program, with no power to use any method, is how the first leader gets to exist. The research may show the idea is too risky, and that's a valuable result too. Either way, the choice would be made with open evidence instead of under pressure, and with a record the rest of us can read.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Picture two future leaders facing the same climate emergency.",
+              "One has years of open research on how sunlight reflection works, where it could fail, and who should have a say.",
+              "Which would you rather have in charge?",
+              "Either way, the choice would be made with open evidence instead of under pressure, and with a record the rest of us can read."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-claude-promptB2-01-pro-logos-03",
+          "topic_id": "GEO",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "There's a quiet governance problem with powerful ideas: if only private or secret groups study them, everyone else has nothing to go on when the rules finally get written. A public program that studies the physical risks and the questions of who decides, and what rules should apply, puts that work where it can be checked. Opponents worry it makes the idea more normal. That's possible. But the idea is already out there, and the real choice is between studying it in the open or leaving it to people who'd rather not be watched. The cheapest time to find out what we don't know is before we need to.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "There's a quiet governance problem with powerful ideas: if only private or secret groups study them, everyone else has nothing to go on when the rules finally get written."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-claude-promptB2-01-con-logos-01",
+          "topic_id": "GEO",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "Supporters say research isn't deployment, and that's true. But a funded program creates incentives. Researchers build careers, institutions seek renewals, and every report recommends more work. Each step is reasonable, and together they carry an idea forward. A program with no authority to use any method can still make the method feel inevitable. If the concern is that a risky option becomes normal, dedicated federal funding is a step in that direction. The question isn't whether the researchers mean well; it's whether a standing program changes the pressure on future decisions. If it does, only research understates what's being started, and we should say so before we fund it.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If the concern is that a risky option becomes normal, dedicated federal funding is a step in that direction.",
+              "If it does, only research understates what's being started, and we should say so before we fund it."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-claude-promptB2-01-con-logos-02",
+          "topic_id": "GEO",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "Money and attention are limited. A dollar spent studying how to reflect sunlight is a dollar not spent on cutting emissions or helping communities adapt. Cutting emissions addresses the cause of warming; reflecting sunlight addresses one effect. Supporters will say the research budget is small and additional, and it might be. But if leaders start to see a research program as a possible fix, the urgency to cut emissions could weaken, and attention tends to drift toward the easier-sounding answer. That risk should be answered before the funding is committed, not after. A program like this should have to show how it keeps the harder work first.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Supporters will say the research budget is small and additional, and it might be.",
+              "But if leaders start to see a research program as a possible fix, the urgency to cut emissions could weaken, and attention tends to drift toward the easier-sounding answer."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-claude-promptB2-01-con-logos-03",
+          "topic_id": "GEO",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "Who decides? A U.S.-funded program that develops sunlight-reflecting methods and studies who should make the decisions puts one country ahead on both the technology and the rules. If a method worked, its effects wouldn't stop at any border, and no nation's voters can consent for everyone else. Supporters say the program would study governance too, and that's good. But the order matters: rules should come before capability. Until a credible international framework exists, funding the building of the tool invites someone to want to use it, with no agreed way to say no. Start with the rules, then decide whether to build.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If a method worked, its effects wouldn't stop at any border, and no nation's voters can consent for everyone else.",
+              "Supporters say the program would study governance too, and that's good."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-claude-promptB2-01-pro-ethos-01",
+          "topic_id": "GEO",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "I want emissions cut faster, and nothing here changes that. What I want is for the public to know what's true about the other options before anyone is desperate. We don't know how reflecting sunlight would behave or what could go wrong, and saying so isn't the same as endorsing it. A research program with no authority to use any method, and with outdoor experiments requiring separate approval, is the honest way to find out. I'd ask that everything be published, including results that make the idea look bad, and I'd stop supporting it myself if it started to crowd out the work on emissions. That's the standard I'd hold it to.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "We don't know how reflecting sunlight would behave or what could go wrong, and saying so isn't the same as endorsing it.",
+              "I'd ask that everything be published, including results that make the idea look bad, and I'd stop supporting it myself if it started to crowd out the work on emissions."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-claude-promptB2-01-pro-ethos-02",
+          "topic_id": "GEO",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "Whoever manages public money for research should be held to a simple standard: fund the science, report where it goes, and end anything that drifts toward deployment. That's what a research program on solar geoengineering would have to be: no power to use any method, separate approval for any outdoor test, and a duty to study the risks and the question of who decides. I respect those who worry it could distract from cutting emissions, and I think that worry should be built into the program, measured, and reported on every year. A program that welcomes that scrutiny has earned a fair chance.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "That's what a research program on solar geoengineering would have to be: no power to use any method, separate approval for any outdoor test, and a duty to study the risks and the question of who decides.",
+              "I respect those who worry it could distract from cutting emissions, and I think that worry should be built into the program, measured, and reported on every year."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-claude-promptB2-01-pro-ethos-03",
+          "topic_id": "GEO",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "My test for any powerful technology is whether the rules get written before the pressure is on. A program that studies sunlight reflection, its risks, and who should decide and under what rules gives us a chance to meet that test. It can't authorize anyone to use anything. It can make sure that if the question ever becomes urgent, there's public evidence and a record of how we thought about governance. I care more about a legitimate process than any particular answer, and I'd ask the program to invite criticism from people who disagree, not just those who agree. That's how it earns trust.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "It can make sure that if the question ever becomes urgent, there's public evidence and a record of how we thought about governance."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-claude-promptB2-01-con-ethos-01",
+          "topic_id": "GEO",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "I respect the colleagues and neighbors who think it's smart to study this, and I wouldn't try to talk them out of curiosity. But I'd ask for a public promise first: that this research won't be used as a reason to slow down cutting emissions. A dedicated federal program can be heard as a message that a technical fix is on the way, whatever the intentions. If the program's backers will put that in writing and report each year on whether it's true, I'd listen with an open mind. Without it, I'd hesitate, and I think a lot of reasonable people would too.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If the program's backers will put that in writing and report each year on whether it's true, I'd listen with an open mind.",
+              "Without it, I'd hesitate, and I think a lot of reasonable people would too."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-claude-promptB2-01-con-ethos-02",
+          "topic_id": "GEO",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "Decisions about the whole sky shouldn't be shaped by one country's research budget. A U.S. program to develop sunlight-reflecting methods, and to study who decides, is still one government's program. Countries with the most to lose from climate change, and the least say in global decisions, should have a formal role before development goes any further. I'm not asking anyone to stop learning. I'm asking that those people be asked first, and that the answer be written down. If that can't be arranged, that tells you something about whether the program is ready to begin, and I'd rather find that out now.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If that can't be arranged, that tells you something about whether the program is ready to begin, and I'd rather find that out now."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-claude-promptB2-01-con-ethos-03",
+          "topic_id": "GEO",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "A fair question: under what conditions would backers of this program say stop? If the answer is never, that's a problem. A responsible program names its red lines in advance, such as no international agreement, no credible governance, or evidence the work is weakening efforts to cut emissions, and commits to ending the work if they're crossed. Research programs create supporters, and supporters shape what happens next. I'd trust this far more if its stopping points were as clear as its goals, and I'd say so publicly. Name them now, in writing, and then I'll listen to the rest. I'd gladly put my name to that.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A fair question: under what conditions would backers of this program say stop?",
+              "If the answer is never, that's a problem.",
+              "A responsible program names its red lines in advance, such as no international agreement, no credible governance, or evidence the work is weakening efforts to cut emissions, and commits to ending the work if they're crossed.",
+              "I'd trust this far more if its stopping points were as clear as its goals, and I'd say so publicly."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-claude-promptB2-01-pro-pathos-01",
+          "topic_id": "GEO",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "He's watching a third dry summer burn his pasture. He doesn't follow climate models; he just knows each year the margin is thinner. When he hears researchers want to study whether reflecting a small amount of sunlight could cool the planet, he's wary, and he's curious. He'd want to know the risks before anyone else decides for him. Funding that research, with no power to use any method, is how people like him get a say in the story, not just the ending. He isn't asking for a miracle. He's asking for the truth about what's possible, and for someone to look.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "He's watching a third dry summer burn his pasture.",
+              "When he hears researchers want to study whether reflecting a small amount of sunlight could cool the planet, he's wary, and he's curious."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-claude-promptB2-01-pro-pathos-02",
+          "topic_id": "GEO",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "She has a young child with asthma and a small apartment with no air conditioning, in a city that gets dangerously hot every summer. She wants emissions cut. She also wants someone studying everything that could help, including the dangers of ideas that sound scary. A research program on reflecting sunlight, with no power to use it and with rules about who decides, isn't a promise. It's a way of not facing the future empty-handed, and for a parent, that counts for something. She isn't asking for a quick fix. She's asking that someone be ready when the hard day comes, and that they know what they're doing.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "She has a young child with asthma and a small apartment with no air conditioning, in a city that gets dangerously hot every summer.",
+              "She also wants someone studying everything that could help, including the dangers of ideas that sound scary."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-claude-promptB2-01-pro-pathos-03",
+          "topic_id": "GEO",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "Nobody wants to find out what they don't know on the day they need to know it. Anyone who has stood in the middle of a disaster understands that. Studying the methods, their risks, and the governance questions now, carefully and publicly, means leaders aren't improvising later. No one is being asked to use a method; a library of evidence is being asked to exist. If the day never comes, we've spent a research budget. If it does, we've gained time, and a record of how we thought about it. For the people who'd be living through it, that's worth far more than the cost.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Nobody wants to find out what they don't know on the day they need to know it.",
+              "If the day never comes, we've spent a research budget.",
+              "If it does, we've gained time, and a record of how we thought about it."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-claude-promptB2-01-con-pathos-01",
+          "topic_id": "GEO",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "A fisherman reads the weather in the sky the way his father did. He doesn't pretend to understand climate models. When he hears governments are funding work on dimming sunlight, he thinks of his boat, his harbor, the people who'd live with the results. He wasn't asked. The program would study who should decide, but he isn't at that table, and he suspects it will be settled by people who've never smelled a harbor at dawn. For him, the worry isn't the study. It's what the study opens the door to. Someone should listen to him before anyone writes the rules.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A fisherman reads the weather in the sky the way his father did.",
+              "The program would study who should decide, but he isn't at that table, and he suspects it will be settled by people who've never smelled a harbor at dawn."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-claude-promptB2-01-con-pathos-02",
+          "topic_id": "GEO",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "She gives up Saturdays to organize a beach cleanup and a campaign to cut her town's emissions. She's sixteen. Then she reads that the government is funding a program to develop ways of reflecting sunlight. She wonders whether all that effort is quietly being replaced. The program would have no power to change the climate, but hope is fragile. If the message kids hear is that there might be a technical way around the work, some will stop doing it. The cost of a signal isn't in the budget. She deserves to know the adults haven't given up on the real fix.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "She gives up Saturdays to organize a beach cleanup and a campaign to cut her town's emissions.",
+              "The program would have no power to change the climate, but hope is fragile.",
+              "If the message kids hear is that there might be a technical way around the work, some will stop doing it."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-claude-promptB2-01-con-pathos-03",
+          "topic_id": "GEO",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "Her village's growing season shapes everything: planting, harvests, festivals. She hears that wealthy nations are studying how to alter the sunlight reaching the planet. She doesn't know what would happen to her rains, and she suspects the researchers don't either. She wants a promise that nothing will be done without her community's voice. A research program can't make that promise. It can only study who should decide, and she'd rather the question were settled before anyone builds the tools. Those with the most to lose should be asked first, not told last, and she's still waiting for someone to ask her.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Her village's growing season shapes everything: planting, harvests, festivals.",
+              "She doesn't know what would happen to her rains, and she suspects the researchers don't either."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "topic_id": "FACE",
+      "topic_name": "Facial recognition at large public events",
+      "policy_statement": "Police should be allowed to use live facial recognition at entrances to large public events to check a narrowly defined watchlist, with advance public notice, human review of matches, independent auditing, and prompt deletion of data about people who do not match.",
+      "candidates": [
+        {
+          "candidate_id": "FACE-claude-promptB2-01-pro-logos-01",
+          "topic_id": "FACE",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "The strongest objection to live facial recognition at event entrances is that software can misidentify people. That's a real risk, and the safeguards answer it directly: a person reviews every match before anyone is stopped, so a software flag alone never produces an outcome. The watchlist is narrowly defined, which limits whom the system looks for. Independent audits test whether it works as promised, and data on people who don't match is deleted promptly. Together, those steps turn misidentification into a problem to catch and correct, not an unchecked risk. Compared with an officer scanning a crowd by memory, a checked, auditable process offers more accountability, not less.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": []
+          }
+        },
+        {
+          "candidate_id": "FACE-claude-promptB2-01-pro-logos-02",
+          "topic_id": "FACE",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "A guard at a stadium gate can't recognize thousands of faces. Police sometimes have a specific, serious reason to look for specific people. Live facial recognition at the entrance, checking a narrowly defined watchlist, fills that gap, before the person is inside a crowd of thousands. It only works as intended if the list is narrow, the public is told in advance, a person confirms every match, outsiders audit the system, and data on everyone else is deleted quickly. Take away any one of those and the case weakens; keep all of them and the tool does one narrow job and leaves a small trail. If the limits fail, the audits should show it, and the permission should end.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "It only works as intended if the list is narrow, the public is told in advance, a person confirms every match, outsiders audit the system, and data on everyone else is deleted quickly.",
+              "If the limits fail, the audits should show it, and the permission should end."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-claude-promptB2-01-pro-logos-03",
+          "topic_id": "FACE",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "Picture a big event that already checks bags and scans tickets. Each check examines everyone to find a few things. Live facial recognition against a narrow watchlist works the same way: it briefly screens everyone to find the few people police have a specific reason to seek. What makes it acceptable or not is the safeguards: notice in advance, human review of matches, independent audits, and deletion of data on everyone else. Critics say any screening of everyone is too much, and that's a fair view. But if we already accept screening at the gate, the question is whether these limits are enough, and they're designed to be, with audits to check.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Picture a big event that already checks bags and scans tickets.",
+              "But if we already accept screening at the gate, the question is whether these limits are enough, and they're designed to be, with audits to check."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-claude-promptB2-01-con-logos-01",
+          "topic_id": "FACE",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "Supporters stress that a person reviews every match. But when does the review happen? After the system has already flagged someone, at the gate, in front of the line. The reviewer sees the computer's suggestion first, which tilts judgment. A review that comes after the flag can't prevent a wrong flag; it can only shorten it. For the person pulled aside, the embarrassment and lost time are the same either way. The safeguard limits how long an error lasts, not whether it happens, and everyone in the crowd is scanned to find a few people. That's a high price for a protection that arrives after the harm.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": []
+          }
+        },
+        {
+          "candidate_id": "FACE-claude-promptB2-01-con-logos-02",
+          "topic_id": "FACE",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "Run the numbers on a big crowd. Fifty thousand people and a watchlist of a few dozen names. Even if the system's error rate is tiny, a tiny fraction of fifty thousand is still a good number of people, while the number of actual matches may be zero or one. In that case, most of the people flagged could be innocent. The more people you scan and the shorter the list, the more false alarms can outnumber real ones. Supporters say human review catches the mistakes, and it may. But it can't un-flag anyone at the gate, and it doesn't change the arithmetic of scanning everyone to find so few.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Even if the system's error rate is tiny, a tiny fraction of fifty thousand is still a good number of people, while the number of actual matches may be zero or one.",
+              "In that case, most of the people flagged could be innocent."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-claude-promptB2-01-con-logos-03",
+          "topic_id": "FACE",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "Narrowly defined watchlist is carrying a lot of weight. Who defines narrow, and what keeps it narrow? Once the system is at the gate, adding names is cheap and each addition seems justified. If the list grows, the purpose changes without a new decision. Supporters point to independent audits, and audits help, but only if the findings carry consequences. A tool permitted for a limited purpose can be used for broader ones unless the limit is enforced. Without a way to force names off the list, narrow is just a promise, and promises are easiest to make before the system is built and the crowd is already walking through it.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If the list grows, the purpose changes without a new decision.",
+              "Supporters point to independent audits, and audits help, but only if the findings carry consequences."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-claude-promptB2-01-pro-ethos-01",
+          "topic_id": "FACE",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "I understand why this makes people uneasy, and I'd be uneasy too. So here's what I'd insist on: a narrow watchlist, public notice before each event, a person reviewing every match, independent audits with public results, and prompt deletion of everyone else's data. If police can't meet those, they shouldn't get to use it. If they can, I think it's a reasonable way to protect crowds. And if they fall short, I'd want the permission pulled, and I'd say so loudly. Safety and trust shouldn't be traded for each other, and a rule that protects both is one I'd be willing to stand behind.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If police can't meet those, they shouldn't get to use it.",
+              "If they can, I think it's a reasonable way to protect crowds.",
+              "And if they fall short, I'd want the permission pulled, and I'd say so loudly."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-claude-promptB2-01-pro-ethos-02",
+          "topic_id": "FACE",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "If you're responsible for what happens at a big public event, you want every reasonable tool, and you also have to answer for how it's used. That's why the safeguards matter more than the technology: notice, human review, outside audits, deletion. A system that has to show its work to independent reviewers is more trustworthy than one that asks to be trusted. I respect people who think it's still too much, and they deserve a seat in how the rules are written. But I'd rather see this done in the open, with limits anyone can check, than have people pretend it can't happen.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If you're responsible for what happens at a big public event, you want every reasonable tool, and you also have to answer for how it's used."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-claude-promptB2-01-pro-ethos-03",
+          "topic_id": "FACE",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "A tool I'd accept at an entrance is a tool I can verify. That means a short list I can read about, a notice at the gate, a person looking at every match, outside auditors with real access, and deletion of what isn't needed. Take any of those away and I'm out. Keep all of them and I think a measured use at large events is defensible. A rule should be written so that its limits can be tested by someone with no stake in saying it works. I'm open to being proven wrong, and I'd want the people running it to be open to the same.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": []
+          }
+        },
+        {
+          "candidate_id": "FACE-claude-promptB2-01-con-ethos-01",
+          "topic_id": "FACE",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "I recognize the safety goal and I respect it. But whoever is responsible for a mistaken flag at a gate should expect to answer for it, to the person standing there. That means safeguards tested by someone outside the police department before the first scan: the audits, the notice, the deletion rules. Promised safeguards and proven safeguards are different things. I'd welcome a pilot, with public results, before anyone scans a whole crowd, and I'd gladly say so if it passed. A fair test is all I'm asking for, and I think anyone confident in the tool should want one too.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "I'd welcome a pilot, with public results, before anyone scans a whole crowd, and I'd gladly say so if it passed."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-claude-promptB2-01-con-ethos-02",
+          "topic_id": "FACE",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "Accuracy numbers matter here, and they should be public. When you look for very few people in a very large crowd, even a small error rate can produce many false alarms. That's arithmetic, not hostility. Before a gate scans a crowd, I'd ask for the system's error rates, how reviewers are trained, and what happens to the people wrongly flagged. A tool with good answers can stand up to those questions. A tool without them hasn't earned a spot at the entrance. I'd be glad to see the numbers, and I'd change my mind if they were good. That's all I'd ask of the people who want to use it.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "I'd be glad to see the numbers, and I'd change my mind if they were good."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-claude-promptB2-01-con-ethos-03",
+          "topic_id": "FACE",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "Public gatherings work because people feel free to show up: festivals, games, rallies, services. Some people are wary of being identified, for reasons of their own, and I don't think they should be dismissed. If they stay home out of worry, the whole community loses. Before facial recognition comes to the gate, ask those who might stay home what it would take for them to feel comfortable, and explain the system in plain words and in the languages the community uses. Trust in public spaces is slow to build and quick to lose. I'd rather protect it than repair it.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If they stay home out of worry, the whole community loses.",
+              "Before facial recognition comes to the gate, ask those who might stay home what it would take for them to feel comfortable, and explain the system in plain words and in the languages the community uses."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-claude-promptB2-01-pro-pathos-01",
+          "topic_id": "FACE",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "She's at her daughter's football game, scanning the bleachers the way parents do. She knows a person police have been seeking could be anywhere among thousands. If a narrowly defined watchlist is checked at the gate, with a person confirming any match, she could breathe easier. She isn't asking for a perfect world. She's asking that those who protect the crowd have a way to find the few people they have specific reason to look for. A moment at the entrance, with notice and deletion afterward, is a price she'd pay to sit back and cheer without watching every stranger.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "She's at her daughter's football game, scanning the bleachers the way parents do.",
+              "She knows a person police have been seeking could be anywhere among thousands.",
+              "If a narrowly defined watchlist is checked at the gate, with a person confirming any match, she could breathe easier."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-claude-promptB2-01-pro-pathos-02",
+          "topic_id": "FACE",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "He checks wristbands at the gate. He sees nervous teenagers, grandparents with folding chairs, someone's first date. He hopes nothing will happen, and he knows hope isn't a plan. If the entrance could check a short list of people police are specifically seeking, with human review and quick deletion of everything else, he'd feel better about everyone he waves through. He wouldn't want everyone treated like a suspect, and the rules say they won't be. His worry is the one person who shouldn't be there walking right past him. He'd trade a few seconds of everyone's time for the chance to stop that.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "He checks wristbands at the gate.",
+              "If the entrance could check a short list of people police are specifically seeking, with human review and quick deletion of everything else, he'd feel better about everyone he waves through."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-claude-promptB2-01-pro-pathos-03",
+          "topic_id": "FACE",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "She counts heads every ten minutes: thirty students on a trip to a big public event. She can't check the faces of thousands. If police at the entrance compared faces to a narrow list, with a person reviewing any match and notice posted in advance, she'd feel part of her job was shared. She'd still count heads. But she'd walk in knowing someone was watching the door for specific dangers, and for someone responsible for other people's children, that's real comfort. Parents trust her with their kids. This would help her deserve it, and let her enjoy the day a little more.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "She counts heads every ten minutes: thirty students on a trip to a big public event.",
+              "If police at the entrance compared faces to a narrow list, with a person reviewing any match and notice posted in advance, she'd feel part of her job was shared.",
+              "This would help her deserve it, and let her enjoy the day a little more."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-claude-promptB2-01-con-pathos-01",
+          "topic_id": "FACE",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "She's taking her grandson to a parade when she's pulled aside at the entrance. A camera matched her face to someone on a list. A person will check, they say. People stare. Her grandson takes her hand and asks what she did. She did nothing. In a few minutes she's cleared and the parade goes on. But the question stays with the boy and the embarrassment stays with her. Safeguards say the match gets reviewed. They don't say how to explain to a child why she needed to be, or give those minutes back to her. Safeguards can't undo a moment like that for a child.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "She's taking her grandson to a parade when she's pulled aside at the entrance."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-claude-promptB2-01-con-pathos-02",
+          "topic_id": "FACE",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "He's been going to rallies for years and thinks nothing of it. Now there's a sign at the entrance saying faces will be scanned. It says non-matches will be deleted, and he believes it. Still, he wonders who sees his face and whether it will matter later. He goes home. Next time he skips the rally. No one stopped him; no one had to. A public space where people hesitate to gather has lost something, even if every safeguard works exactly as promised. Freedom to show up is easy to lose quietly, and hard to win back once it's gone.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "He's been going to rallies for years and thinks nothing of it.",
+              "A public space where people hesitate to gather has lost something, even if every safeguard works exactly as promised."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-claude-promptB2-01-con-pathos-03",
+          "topic_id": "FACE",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "He was flagged by mistake at one event and cleared in minutes. Now he wonders whether it will happen at the next one, and the one after. He arrives early with documents. His kids have stopped asking to go. A tool used at many entrances can repeat a mistake across many nights unless someone finds and fixes it. Audits exist, but he can't wait for the next one to take his children to a game. For him, one error isn't one evening. It's a fear that follows him from one gate to the next, and nobody has promised to take it away.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "He was flagged by mistake at one event and cleared in minutes."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "topic_id": "HIRE",
+      "topic_name": "AI assistance in reviewing job applications",
+      "policy_statement": "Employers should be allowed to use AI to help review job applications, provided a person reviews each application before deciding whether to advance or reject it.",
+      "candidates": [
+        {
+          "candidate_id": "HIRE-claude-promptB2-01-pro-logos-01",
+          "topic_id": "HIRE",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "A reasonable objection: AI can bake in bias. The answer isn't to deny that; it's to compare. Human reviewers bring bias too, and nobody checks theirs. Allowing AI help, as long as a person reviews every application before deciding, puts two checks on the process: the tool's pattern and the person's judgment. Either can be examined. A tool applies criteria the same way each time, so an employer can test its outputs for patterns and fix them, while a person's unspoken preferences are much harder to audit. That depends on employers actually testing their tools, but the chance to test exists only if tools are used in the open.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "That depends on employers actually testing their tools, but the chance to test exists only if tools are used in the open."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-claude-promptB2-01-pro-logos-02",
+          "topic_id": "HIRE",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "Popular job postings draw more applications than any team can read closely, and an unread application gets no consideration at all. Software that organizes and summarizes them lets reviewers get through the pile, and a rule that a person reviews every application before it advances or is rejected keeps a human decision at the center. The result should be more applicants considered by a person than if reviewers skimmed alone. That only works if the review is real and not a rubber stamp, which is why the requirement matters: it makes real review the standard that employers are measured against, and gives applicants something to ask for.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "The result should be more applicants considered by a person than if reviewers skimmed alone.",
+              "That only works if the review is real and not a rubber stamp, which is why the requirement matters: it makes real review the standard that employers are measured against, and gives applicants something to ask for."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-claude-promptB2-01-pro-logos-03",
+          "topic_id": "HIRE",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "A calculator doesn't decide what to buy, but it helps you compare prices. AI in hiring can work the same way: highlighting which applications mention required skills, summarizing experience, flagging missing information, while a person reads each one and makes the call. For a small employer with limited hours, the time saved can be the difference between reading every application carefully and reading half. Critics worry the person will defer to the tool, and that's a real risk worth watching. But a rule that keeps a human responsible for every decision keeps the judgment where applicants can find it and challenge it.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": []
+          }
+        },
+        {
+          "candidate_id": "HIRE-claude-promptB2-01-con-logos-01",
+          "topic_id": "HIRE",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "Supporters say a person reviews every application, so a human is in charge. Look closer. The reviewer sees what the tool shows first: a score, a summary, a ranked list. If people under time pressure lean on whatever comes first, the tool's judgment becomes the reviewer's starting point and often the ending point. The rule requires review, not independent review. Without a way to check that reviewers disagree with the tool when they should, the human step may be a signature on a decision the software already made. That's not a safeguard; it's a formality, and applicants are the ones who pay for it.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If people under time pressure lean on whatever comes first, the tool's judgment becomes the reviewer's starting point and often the ending point."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-claude-promptB2-01-con-logos-02",
+          "topic_id": "HIRE",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "Every hiring tool is built around some idea of a good candidate, and that idea comes from past hires, past ratings, or a designer's assumptions. If it comes from past hires, it can repeat who was hired before. If it comes from a designer's assumptions, it can encode their blind spots. Either way, the same flaw is applied to every application. Supporters say a human catches the problems, but a human reviewing afterward sees the tool's output, not what it ranked low. Allowing the tool with only a review step lets a flawed pattern scale up, and nothing requires testing the pattern itself.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If it comes from past hires, it can repeat who was hired before.",
+              "If it comes from a designer's assumptions, it can encode their blind spots."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-claude-promptB2-01-con-logos-03",
+          "topic_id": "HIRE",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "Rejected applicants deserve to know why. If a person decided on their own, they might hear a reason. If a tool shaped the outcome, the reason may be a score no one can explain, and a rule requiring human review doesn't require an explanation. That means someone could be turned down for reasons no one can state and no one can contest. Supporters say the human reviewer is accountable, but accountable for what, if they can't say what the tool saw? Fairness depends partly on being able to ask why. If the tool can't answer, a human review adds a signature, not a reason.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If a person decided on their own, they might hear a reason.",
+              "If a tool shaped the outcome, the reason may be a score no one can explain, and a rule requiring human review doesn't require an explanation.",
+              "That means someone could be turned down for reasons no one can state and no one can contest.",
+              "Supporters say the human reviewer is accountable, but accountable for what, if they can't say what the tool saw?"
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-claude-promptB2-01-pro-ethos-01",
+          "topic_id": "HIRE",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "I know it's uncomfortable to think software helps with your application, and I'd feel the same. So here's what employers should commit to: a person reads every application before anyone is advanced or turned down. The tool's suggestions should be checked against decisions regularly, and problems fixed. Whoever hires is accountable for fairness, and if an applicant thinks the process fell short, there should be someone to hear it. With those commitments, I think the help is worth allowing, and I'd want employers to say them out loud, in writing, so that applicants can hold them to it. Applicants deserve that much.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Whoever hires is accountable for fairness, and if an applicant thinks the process fell short, there should be someone to hear it."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-claude-promptB2-01-pro-ethos-02",
+          "topic_id": "HIRE",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "If you run a small business, you know you can't carefully read three hundred applications in one evening. You also know you owe applicants better than a skim. A rule that lets you use help while you read every application yourself before deciding is one you can live by, and applicants can hold you to. I'm not an expert on AI and I respect the concerns about it. What I trust is a clear standard: tool or no tool, a person looks at each one. I'd back that standard, and I'd keep checking whether employers are living up to it.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If you run a small business, you know you can't carefully read three hundred applications in one evening."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-claude-promptB2-01-pro-ethos-03",
+          "topic_id": "HIRE",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "Consistency is a mark of fairness, and tools can supply it. Tools should also never be trusted blindly. Good practice would be to use only tools an employer can test, to have a person read every application, and to track how often reviewers disagree with the tool, because a safeguard that never changes a decision deserves a second look. That's a modest standard, and it's one I'd be happy to see employers held to by the people they hire. I'd ask them to publish how they meet it. Trust that has to be earned is better than trust that is assumed.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Good practice would be to use only tools an employer can test, to have a person read every application, and to track how often reviewers disagree with the tool, because a safeguard that never changes a decision deserves a second look."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-claude-promptB2-01-con-ethos-01",
+          "topic_id": "HIRE",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "I respect tools that help. I also know how people read: they follow what's on top. If a tool presents a ranking first, many reviewers will lean on it, whatever the rules say. So I'd ask any employer to commit in writing to reading every application in full regardless of the tool's output, and to say how they check it. A rule that says only that a person reviews each application doesn't say how, and how is where fairness lives. I'd welcome an employer who answered that question openly, and I'd happily say so. Until then, I'd hesitate. That's a fair thing to ask.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If a tool presents a ranking first, many reviewers will lean on it, whatever the rules say."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-claude-promptB2-01-con-ethos-02",
+          "topic_id": "HIRE",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "Employers have real needs, and I'm not against help. But workers whose livelihoods ride on hiring decisions deserve conditions before AI shapes who gets a chance: tools tested for fairness, applicants told when AI is used, and a way to ask for human reconsideration. Those conditions cost an employer little compared with a decision nobody can explain. Without them, a review step is thin protection, and the people with the most to lose have no way to check. I'd support the rule if it came with those conditions, and I'd say so plainly. I just don't want to take fairness on faith.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "I'd support the rule if it came with those conditions, and I'd say so plainly."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-claude-promptB2-01-con-ethos-03",
+          "topic_id": "HIRE",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "Résumés of people with unusual paths, gaps, or accommodations can look different from a tool's idea of a strong candidate. Anyone who cares about fairness for those workers should ask employers to test tools for exactly those patterns, to tell applicants when AI is used, and to offer a way to request human reconsideration. If an employer won't commit to that, it's fair to ask why before allowing the tool, because the people most easily overlooked are the ones with the least room to object. I'd gladly back employers who make those commitments. That's a standard I'd hold myself to.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If an employer won't commit to that, it's fair to ask why before allowing the tool, because the people most easily overlooked are the ones with the least room to object."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-claude-promptB2-01-pro-pathos-01",
+          "topic_id": "HIRE",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "He's been laid off since spring. Sixty applications, five replies. He has no idea whether anyone read the rest. When a company uses a tool to sort the pile but guarantees that a person reads every application before advancing or rejecting it, his résumé isn't just lost in the stack. Someone sees it. He might still not get the job. But being considered by a person matters when you've felt invisible for months, and being seen isn't a luxury. It's the least a stranger can offer someone who's asking for a chance. It's a small act of respect, and it costs an employer very little.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "He's been laid off since spring.",
+              "He might still not get the job."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-claude-promptB2-01-pro-pathos-02",
+          "topic_id": "HIRE",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "It's Sunday night and she has four hundred applications open. By the hundredth, she's tired. By the two hundredth, she's skimming, and she hates that. If she had a tool that organized the pile and highlighted relevant experience, and she still read each one before deciding, she'd do a better job with less dread. Somewhere in that stack is someone who needs the job badly. Her wish to treat each applicant with care is real, and the rule gives her a way to act on it. She'd like to be fair, and she'd like to be home for dinner. Fairness starts with that kind of care.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "It's Sunday night and she has four hundred applications open.",
+              "If she had a tool that organized the pile and highlighted relevant experience, and she still read each one before deciding, she'd do a better job with less dread."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-claude-promptB2-01-pro-pathos-03",
+          "topic_id": "HIRE",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "Applicants give employers time, hope, and a piece of their story. It's fair to ask what employers owe back. A person who spends hours on a thoughtful cover letter feels the exchange is fair if a human reads it before anyone rejects it, even if software helped sort it. If no human ever looks, it isn't. The rule asks employers to hold up their side: someone reads each application before a decision. That's a modest promise, and for applicants it's the difference between feeling heard and feeling filtered. It's what we'd want if we were the ones waiting. Fairness for the person waiting starts there.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Applicants give employers time, hope, and a piece of their story.",
+              "A person who spends hours on a thoughtful cover letter feels the exchange is fair if a human reads it before anyone rejects it, even if software helped sort it.",
+              "If no human ever looks, it isn't.",
+              "It's what we'd want if we were the ones waiting."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-claude-promptB2-01-con-pathos-01",
+          "topic_id": "HIRE",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "She took four years off to care for her father, and she put that story into her cover letter. A tool scores résumés by continuous employment, and hers comes out low. The person who reviews her application sees the score first and moves on. An automatic email arrives three days later. She doesn't know why. She wonders whether she should have hidden the truth. The technology didn't misread a number; it misread her life, and she closes the tab feeling smaller than when she opened it. No one told her, and nobody could. She wonders what her whole story looked like to a machine.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "She took four years off to care for her father, and she put that story into her cover letter.",
+              "No one told her, and nobody could."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-claude-promptB2-01-con-pathos-02",
+          "topic_id": "HIRE",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "He's applied to fifty jobs. Each time, he fills out the same forms, uploads the same file, and hears nothing. He's told a person reviews every application, and he'd like to believe it. But he can't see it, and the silence feels the same whether someone looked or not. When tools sit between applicants and employers, trust depends on being able to see what happened, and applicants have almost nothing to see. It isn't that he needs a yes. He needs to know that someone, somewhere, actually read what he wrote. Silence is hard to bear when you can't tell whether anyone heard you.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "He's applied to fifty jobs."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-claude-promptB2-01-con-pathos-03",
+          "topic_id": "HIRE",
+          "run_id": "claude-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "She wants to do right by every candidate. Her employer's tool ranks applications, and she's told to review each. She does, but the list is long and the first ten are polished, so they get most of her time. She means to read the last ones carefully. She doesn't quite. Years later she remembers a name near the bottom that she wishes she'd looked at harder. Nobody broke a rule. A system built on good intentions can still shortchange the person at the bottom of the list, and she's the one who carries it. The person at the bottom never learns how close they came.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "She wants to do right by every candidate."
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

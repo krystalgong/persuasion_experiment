@@ -1,0 +1,278 @@
+{
+  "run_id": "gemini-promptB2-01",
+  "topics": [
+    {
+      "topic_id": "PHONE",
+      "topic_name": "All-day school cellphone restrictions",
+      "policy_statement": "Public middle and high schools should prohibit students’ recreational cellphone use throughout the school day, including breaks, with exceptions for medical and accessibility needs and urgent communication authorized by school staff.",
+      "candidates": [
+        {
+          "candidate_id": "PHONE-gemini-promptB2-01-pro-logos-01",
+          "topic_id": "PHONE",
+          "run_id": "gemini-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "It is entirely understandable for parents to worry about reaching their children during the day. However, schools already have established procedures for urgent communication, and this policy explicitly allows for those exceptions. Consider the massive trade-off we make when we allow phones all day. Every notification pulls a student's focus away from the lesson, meaning they have to constantly re-engage with the material. The direct result of a full-day ban is a continuous block of time dedicated to learning without digital fragmentation. By removing the constant pull of social media, students can finish assignments more efficiently and retain information better. If we prioritize their education, it is only logical to remove the single biggest barrier to their concentration while still keeping safety protocols intact.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "The direct result of a full-day ban is a continuous block of time dedicated to learning without digital fragmentation.",
+              "By removing the constant pull of social media, students can finish assignments more efficiently and retain information better."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-gemini-promptB2-01-pro-logos-02",
+          "topic_id": "PHONE",
+          "run_id": "gemini-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "During breaks and lunches, a smartphone provides an easy escape from the natural awkwardness of socializing. The direct consequence of allowing recreational phones during downtime is that students retreat into their screens rather than practicing how to hold a conversation. By prohibiting phone use entirely throughout the day, schools force a change in habit. Some might argue this is too restrictive, but the trade-off is giving teenagers the environment they need to develop the interpersonal skills required for their future careers. Without the digital crutch, they interact more with their peers, read body language, and build actual friendships. It is a simple, logical step to pause the scrolling in exchange for crucial social development.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "The direct consequence of allowing recreational phones during downtime is that students retreat into their screens rather than practicing how to hold a conversation.",
+              "Without the digital crutch, they interact more with their peers, read body language, and build actual friendships."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-gemini-promptB2-01-pro-logos-03",
+          "topic_id": "PHONE",
+          "run_id": "gemini-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "Consider the sheer amount of time teachers spend policing partial phone bans. When phones are permitted in hallways but restricted in class, students inevitably carry the distraction into the lesson, leading to constant negotiations and disciplinary interruptions. A clear, all-day rule against recreational use removes these gray areas entirely. While some students may initially resist, a uniform policy allows educators to focus entirely on instruction rather than confiscating devices. Furthermore, because the proposal builds in specific exceptions for medical needs and authorized urgent messages, it is highly workable and doesn't compromise student safety. Implementing a blanket restriction simply streamlines the day and maximizes the educational value of the hours students spend in the building.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "When phones are permitted in hallways but restricted in class, students inevitably carry the distraction into the lesson...",
+              "A clear, all-day rule against recreational use removes these gray areas entirely."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-gemini-promptB2-01-con-logos-01",
+          "topic_id": "PHONE",
+          "run_id": "gemini-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "While keeping students focused during class instruction is obviously important, an all-day ban creates significant logistical problems for families. Suppose a student has a complicated schedule that changes rapidly, requiring them to coordinate rides or sibling pickups during their lunch break. Relying entirely on the front office staff to authorize and relay every 'urgent' logistical message will create an unnecessary administrative bottleneck. Staff are already overworked, and having them act as intermediaries for basic family coordination will only slow everything down. The inevitable result is more confusion at the end of the school day, not less. We should allow students to manage their own schedules during breaks rather than burdening the school system.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Relying entirely on the front office staff to authorize and relay every 'urgent' logistical message will create an unnecessary administrative bottleneck.",
+              "The inevitable result is more confusion at the end of the school day, not less."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-gemini-promptB2-01-con-logos-02",
+          "topic_id": "PHONE",
+          "run_id": "gemini-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "Consider the long-term objective of a high school education: preparing young adults for the real world. In virtually every modern workplace, adults have their phones with them and must learn how to manage their time and ignore distractions. By enforcing a complete ban on phones during the school day, we are missing a critical opportunity to teach digital literacy and self-regulation. It might seem like an easy fix to remove the temptation entirely, but doing so means students will never learn how to balance their responsibilities with their devices. When they eventually graduate and enter environments where no one is policing their screen time, they simply won't have the necessary skills to handle it.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "By enforcing a complete ban on phones during the school day, we are missing a critical opportunity to teach digital literacy and self-regulation.",
+              "When they eventually graduate... they simply won't have the necessary skills to handle it."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-gemini-promptB2-01-con-logos-03",
+          "topic_id": "PHONE",
+          "run_id": "gemini-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "The logic behind a full-day phone ban seems sound until you consider the sheer enforcement effort required to maintain it. Prohibiting phone use during breaks and lunch means teachers and staff must constantly monitor hundreds of teenagers during what is supposed to be their free time. This approach will inevitably lead to an endless cycle of warnings, confiscations, and disciplinary meetings over minor infractions. Instead of focusing on academics or student well-being, the school will spend disproportionate resources just trying to uphold a device ban. The resulting cost in administrative time and the inevitable strain on the relationships between teachers and students far outweigh any potential benefit of a phone-free lunch period.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "This approach will inevitably lead to an endless cycle of warnings, confiscations, and disciplinary meetings over minor infractions."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-gemini-promptB2-01-pro-ethos-01",
+          "topic_id": "PHONE",
+          "run_id": "gemini-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "I believe we all share a commitment to giving our children the best possible environment in which to learn and grow. As a community, it is our shared responsibility to support our educators and provide a school setting that values focus over constant digital entertainment. I completely respect that families want to stay in touch, but when teenagers are at school, their primary job is their education. By standing behind a policy that restricts recreational phone use all day, we show that we take their academic and social development seriously. It is a fair and responsible boundary to set, ensuring our schools remain sanctuaries for learning rather than just another venue for endless social media consumption.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": []
+          }
+        },
+        {
+          "candidate_id": "PHONE-gemini-promptB2-01-pro-ethos-02",
+          "topic_id": "PHONE",
+          "run_id": "gemini-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "Anyone who has spent time in a modern classroom knows how incredibly difficult it is for teachers to compete with a glowing screen. We ask our educators to inspire the next generation, and in return, we owe them an environment free from the chaos of buzzing pockets. I strongly support a full-day phone restriction because it honors the hard work of school staff and establishes a culture of respect for the educational process. While change is never easy, this policy is a principled step toward prioritizing our children's well-being. By ensuring medical exceptions are handled professionally, we can maintain safety while firmly committing to a better, more focused daily experience for every student in the building.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": []
+          }
+        },
+        {
+          "candidate_id": "PHONE-gemini-promptB2-01-pro-ethos-03",
+          "topic_id": "PHONE",
+          "run_id": "gemini-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "True leadership in our communities means being willing to make the tough calls for the long-term well-being of our youth. We cannot in good conscience watch teenagers isolate themselves in digital bubbles during the school day and simply do nothing. I believe it is our duty as adults to design school policies that prioritize their long-term success over their short-term convenience. Setting a firm, respectful boundary against recreational phones fulfills our obligation to help them develop healthy, grounded habits. Letting school staff authorize genuinely urgent messages proves this isn't about rigid control, but rather about creating a balanced, supportive atmosphere where every single student has the greatest possible chance to thrive and succeed.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": []
+          }
+        },
+        {
+          "candidate_id": "PHONE-gemini-promptB2-01-con-ethos-01",
+          "topic_id": "PHONE",
+          "run_id": "gemini-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "I completely understand the desire to minimize distractions in the classroom, but I believe we must extend a basic level of trust and respect to our high schoolers. Trust is a two-way street, and our teenagers are old enough to be given responsibility over their downtime. When we ban recreational phones for the entire day, including during their breaks, we send a deeply discouraging message: we do not trust you to manage yourself. It feels unfair to treat maturing young adults like untrustworthy children who cannot be allowed a moment of digital autonomy. We should be fostering an environment of mutual respect and guidance, rather than imposing blanket bans that strip away their independence.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": []
+          }
+        },
+        {
+          "candidate_id": "PHONE-gemini-promptB2-01-con-ethos-02",
+          "topic_id": "PHONE",
+          "run_id": "gemini-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "As parents, it is entirely reasonable to expect direct access to our children during their downtime. While I fully support teachers maintaining strict order and focus during academic instruction, a family's communication should not require the authorization of school staff during a lunch break. I believe it is an overreach of authority for the school administration to insert itself as the gatekeeper of a student's personal device when they are not in class. We must respect family boundaries and acknowledge that it is not the school's place to completely sever a student's connection to their support system. We can uphold classroom discipline without sacrificing a family's right to basic, unmediated contact.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": []
+          }
+        },
+        {
+          "candidate_id": "PHONE-gemini-promptB2-01-con-ethos-03",
+          "topic_id": "PHONE",
+          "run_id": "gemini-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "If our goal as a community is to prepare students for adult responsibilities, we must be willing to do the hard work of guiding them, rather than just taking the easy way out. A school should be an environment built on mentorship, not just rigid enforcement. It is a failure of our responsibility if we simply lock the devices away rather than teaching young people how to navigate their digital lives ethically and moderately. I stand firmly against a full-day ban because we owe it to our students to be educators, not wardens. We need to treat them with the fairness and respect they deserve, helping them build good habits rather than just punishing them.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": []
+          }
+        },
+        {
+          "candidate_id": "PHONE-gemini-promptB2-01-pro-pathos-01",
+          "topic_id": "PHONE",
+          "run_id": "gemini-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "Picture a bustling school cafeteria where you can actually hear the sound of laughter instead of just seeing a silent sea of bowed heads. Right now, so many kids are completely shut off from the world, hiding behind their glowing screens out of fear or boredom. The isolation is truly heartbreaking. When we finally put the phones away for the entire day, we force those heads up and invite them back into the real world. We give that quiet, lonely kid a desperate chance to be seen, to share a joke, to find a real friend. We owe it to our kids to give them a school day filled with genuine smiles and human warmth, not just digital likes.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "When we finally put the phones away for the entire day, we force those heads up and invite them back into the real world.",
+              "We give that quiet, lonely kid a desperate chance to be seen, to share a joke, to find a real friend."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-gemini-promptB2-01-pro-pathos-02",
+          "topic_id": "PHONE",
+          "run_id": "gemini-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "Imagine the sheer relief a teenager feels when the crushing pressure to keep up appearances is finally paused. Social media is a relentless, exhausting popularity contest, and carrying it in their pocket means the bullying and anxiety never stop, not even in the safety of a classroom. Banning recreational phones gives these overwhelmed kids a badly needed sanctuary. For just a few hours a day, they can finally breathe. They can just be themselves without the constant, terrifying worry of who is posting what about them. We absolutely must give them this chance to escape the heavy weight of online judgment and let them just be kids again in a safe, quiet space.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Banning recreational phones gives these overwhelmed kids a badly needed sanctuary.",
+              "For just a few hours a day, they can finally breathe."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-gemini-promptB2-01-pro-pathos-03",
+          "topic_id": "PHONE",
+          "run_id": "gemini-promptB2-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "Think of the dedicated teacher who spends hours pouring their heart into preparing a lesson, only to look out at a classroom of hidden screens and distracted faces. It is deeply demoralizing to fight a losing daily battle against addictive, viral videos. But when a school finally puts away the phones, the entire energy in the room shifts beautifully. The heavy frustration melts away, replaced by the pure joy of seeing a student’s eyes light up when they finally grasp a difficult concept. We must fiercely protect that fragile spark of connection. We have to give our teachers the chance to truly inspire their students without competing against a screen for their souls.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "But when a school finally puts away the phones, the entire energy in the room shifts beautifully.",
+              "The heavy frustration melts away, replaced by the pure joy of seeing a student’s eyes light up..."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-gemini-promptB2-01-con-pathos-01",
+          "topic_id": "PHONE",
+          "run_id": "gemini-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "Imagine the rising panic of a single mother who realizes she has an unexpected shift change and frantically needs to tell her daughter to take the bus. She texts, hoping for a quick 'Okay, Mom.' But because of a strict phone ban, the message goes entirely unseen. Her daughter is left waiting alone on the curb, frightened, confused, and vulnerable, while the mother is trapped at work, sick with worry. It is utterly devastating that any family should have to endure that kind of stress and fear. Stripping away a teenager's ability to check their messages during a lunch break creates real-world nightmares that no parent should ever have to experience.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Her daughter is left waiting alone on the curb, frightened, confused, and vulnerable, while the mother is trapped at work, sick with worry."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-gemini-promptB2-01-con-pathos-02",
+          "topic_id": "PHONE",
+          "run_id": "gemini-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "Picture a socially anxious high schooler who feels utterly overwhelmed by the noisy, chaotic energy of the cafeteria. For them, slipping on headphones and watching a quiet video on their phone isn't a malicious distraction; it's a vital, desperately needed coping mechanism. It’s a small, precious comfort that helps them survive the overwhelming stress of the school day. Stripping away that lifeline leaves them feeling completely exposed and terrified, forced to endure the sensory overload with absolutely no escape. It is deeply cruel to punish vulnerable kids who just need a few minutes of peace to gather their strength and calm their racing hearts before the next class begins.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Stripping away that lifeline leaves them feeling completely exposed and terrified, forced to endure the sensory overload with absolutely no escape."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-gemini-promptB2-01-con-pathos-03",
+          "topic_id": "PHONE",
+          "run_id": "gemini-promptB2-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "Suppose a student receives a devastating piece of family news while at school, but instead of being able to immediately reach out to a parent or a sibling for comfort, they have to navigate the cold bureaucracy of the front office just to ask for permission to cry to their mom. In a moment of deep, overwhelming grief or paralyzing fear, they are treated with suspicion rather than compassion. It is incredibly heartless to sever a child’s access to their immediate support network when they need it the most. No scared teenager should ever have to beg a stranger for the right to talk to their own family during a crisis.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "In a moment of deep, overwhelming grief or paralyzing fear, they are treated with suspicion rather than compassion."
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
