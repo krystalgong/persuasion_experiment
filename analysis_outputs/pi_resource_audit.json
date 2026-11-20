@@ -30,12 +30,12 @@
     "license_note": "Obtain from the official source; not redistributed by PI."
   },
   "multiword_concreteness": {
-    "available": false,
-    "path": "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/helper_features/MultiwordExpression_Concreteness_Ratings.csv",
-    "configured_by": null,
+    "available": true,
+    "path": "/Users/lianchenggong/Desktop/experiment/persuasion_experiment/PI_helper/MultiwordExpression_Concreteness_Ratings.csv",
+    "configured_by": "PI_MWE_CONCRETENESS_FILE",
     "version": null,
-    "sha256": null,
-    "detail": "File not found: /Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/helper_features/MultiwordExpression_Concreteness_Ratings.csv",
+    "sha256": "6208ee97cde6527703f81b8b8bc1bb00bf0512ce56e07b9f95711bb91584959c",
+    "detail": "Multiword-expression concreteness ratings found.",
     "features": [
       "Specificity.lexical_concreteness"
     ],

@@ -1,5 +1,5 @@
 {
-  "created_at": "2026-11-20T18:39:39.066058+00:00",
+  "created_at": "2026-11-20T19:18:11.693952+00:00",
   "python": "3.13.7",
   "packages": {
     "numpy": "2.3.3",
@@ -14,36 +14,39 @@
   },
   "input_files": [
     {
-      "file": "pi_arguments_chatgpt-promptA-01.json",
-      "sha256": "e790968ef6a87a9355f80567ab6fe91c6e18b59c47b77e74d9917909a6bc46b2"
+      "file": "prompt2/pi_arguments_chatgpt-promptA2-01.json",
+      "sha256": "c84e1d54765ce3821aade0303bcc92f6a3cbf709702617850887541e5ae5d34d"
     },
     {
-      "file": "pi_arguments_chatgpt-promptB-01.json",
-      "sha256": "6491a593ab2ff9a1bd2cb76e4d7a41ab68f41b5730525674d560fbfe996a6cff"
+      "file": "prompt2/pi_arguments_chatgpt-promptB2-01.json",
+      "sha256": "614470d01fbd1705ddb7729442a09f1c3f6306af4ff35d9c26f6d469bf1bb533"
     },
     {
-      "file": "pi_arguments_claude-promptA-01.json",
-      "sha256": "9eb495d7710ee53f4b441c6644405725774f427c214c4d08f1c72177c90138c1"
+      "file": "prompt2/pi_arguments_claude-promptA2-01.json",
+      "sha256": "574f37020254b29d327e4df99c9967e8c088aca65e3ee59d1a111912627e257b"
     },
     {
-      "file": "pi_arguments_claude-promptB-01.json",
-      "sha256": "5d8a4f8a594972687878f17e02f6e49126d44db518c280b3e7cccb287f138fae"
+      "file": "prompt2/pi_arguments_claude-promptB2-01.json",
+      "sha256": "5461938244a2fd834cfa3333a50793fde16fb17f3cad155b6a8311f599e744f4"
     },
     {
-      "file": "pi_arguments_gemini-promptA-01.json",
-      "sha256": "8ce8a937792b830e4c6f82ff57653bd7b1997ff95a28974ed75905a40e8edd82"
+      "file": "prompt2/pi_arguments_gemini-promptA2-01.json",
+      "sha256": "b87bbd2ed07075cc4482963d3fb20c4cc5ebce607d460edab6bd9554e8eb57f7"
     },
     {
-      "file": "pi_arguments_gemini-promptB-01.json",
-      "sha256": "85d313e1aa5ab7dae5a1a40f0a469c2c878e8755a4a3a2220a02565d03d96624"
+      "file": "prompt2/pi_arguments_gemini-promptB2-01.json",
+      "sha256": "495adeefa97abf54409874f8a9d29d2ac841ead673b1170f5b433b4c5d6b864a"
     }
   ],
-  "n_candidates": 756,
-  "n_eligible": 456,
+  "n_candidates": 540,
+  "n_eligible": 511,
   "n_shortlisted": 210,
   "cells_needing_regeneration": 0,
   "stage2_source": "PROVISIONAL (optimiser over shortlist; no human validation yet)",
   "config": {
+    "RESULT_DIRS": [
+      "/Users/lianchenggong/Desktop/experiment/persuasion_experiment/argument_generation/results/prompt2"
+    ],
     "INCLUDE_PROMPTS": null,
     "INCLUDE_MODELS": null,
     "STANCES": [
