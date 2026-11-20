@@ -1,0 +1,2063 @@
+{
+  "run_id": "claude-promptB-01",
+  "topics": [
+    {
+      "topic_id": "PHONE",
+      "topic_name": "All-day school cellphone restrictions",
+      "policy_statement": "Public middle and high schools should prohibit students’ recreational cellphone use throughout the school day, including breaks, with exceptions for medical and accessibility needs and urgent communication authorized by school staff.",
+      "candidates": [
+        {
+          "candidate_id": "PHONE-claude-promptB-01-pro-logos-01",
+          "topic_id": "PHONE",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "The strongest objection to an all-day phone rule is that parents need to reach their kids. It is a fair worry, and the rule answers it: urgent communication authorized by school staff still goes through, and medical and accessibility needs are exempt. What remains restricted is recreational use, which is the one thing no parent needs in order to reach a child. Now compare the alternatives. A class-time-only rule leaves lunch and passing periods open, so the habit of checking never really breaks. If the goal is for students to be present with each other and ready for the next class, a rule covering every minute removes the exception that swallows the rule. The cost is narrow; the benefit is a school day without a screen-shaped gap in it.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If the goal is for students to be present with each other and ready for the next class, a rule covering every minute removes the exception that swallows the rule."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-claude-promptB-01-pro-logos-02",
+          "topic_id": "PHONE",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "Here is the chain. A rule is only as strong as its weakest hour. If phones are allowed at lunch, students carry whatever started there into the next class: an argument in a group chat, a video they want to rewatch, a message they are waiting on. Teachers then spend the first minutes of each period resetting attention instead of teaching. Prohibit recreational use throughout the day, including breaks, and the chain is cut at its first link. Exceptions for medical devices, accessibility tools, and urgent messages cleared by staff keep the rule from hurting anyone who truly needs a phone. If you accept the first two steps, and anyone who has watched a hallway after lunch can judge them, the conclusion follows.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If phones are allowed at lunch, students carry whatever started there into the next class: an argument in a group chat, a video they want to rewatch, a message they are waiting on.",
+              "If you accept the first two steps, and anyone who has watched a hallway after lunch can judge them, the conclusion follows."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-claude-promptB-01-pro-logos-03",
+          "topic_id": "PHONE",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "Picture a hypothetical school day with the rule applied everywhere. At 8:00 the phones go away. In passing periods, students talk, stretch, or simply walk. At lunch, thirty minutes of conversation replace thirty minutes of bowed heads. A student with diabetes uses a phone-connected monitor, as the medical exception allows. A parent with a family emergency calls the office, and staff relay the message at once. Every part of that day works. The only thing missing is recreational scrolling, in every hour. The question for a skeptical reader is simple: which of those moments needs a recreational feed? If none does, a rule that covers the whole day costs very little and gives breaks back to students.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If none does, a rule that covers the whole day costs very little and gives breaks back to students."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-claude-promptB-01-con-logos-01",
+          "topic_id": "PHONE",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "Supporters make a reasonable point: phones in class distract. But that argument supports a classroom rule, not an all-day one. The extra hours, lunch and passing periods, are the only time students choose how to spend. Taking them needs its own justification, and the justification offered is that scrolling at lunch hurts later classes. That is an assumption, not a demonstrated effect. If it is wrong, the school has taken free time from every student, added enforcement duties for staff, and gained nothing in class that a classroom rule did not already provide. Exceptions for medical needs and staff-approved urgent messages also require adults to judge each case. A rule should cover the hours where the problem is, and no more.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "That is an assumption, not a demonstrated effect.",
+              "If it is wrong, the school has taken free time from every student, added enforcement duties for staff, and gained nothing in class that a classroom rule did not already provide."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-claude-promptB-01-con-logos-02",
+          "topic_id": "PHONE",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "Every rule has a price, paid in adult attention. An all-day ban means someone must watch hallways, cafeterias, and bathrooms, decide what counts as recreational, and handle the arguments that follow. Each minute spent on that is a minute not spent teaching, counseling, or supervising. Compare the two rules: a classroom rule is enforced by the teacher already in the room, while an all-day rule needs enforcement everywhere. If both produce similar gains in class, the cheaper rule wins. The all-day version is better only if breaks themselves are where the harm occurs, and that is exactly what its supporters must show. Until they do, adults' time is better spent where phones interrupt lessons.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If both produce similar gains in class, the cheaper rule wins."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-claude-promptB-01-con-logos-03",
+          "topic_id": "PHONE",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "Rules that students see as pointless get circumvented. A teenager who understands why phones are off during a lesson will usually go along. A teenager told to hide a phone during a ten-minute break, sitting in a hallway with nothing else to do, may see only arbitrary control. The result is a daily contest: phones in bathrooms, in sleeves, under desks, and staff chasing them. If compliance depends on students believing a rule makes sense, a rule that covers breaks spends credibility it cannot easily rebuy. A narrower rule keeps the clear case, no phones during instruction, and saves students' goodwill for the one rule that matters most. Exceptions for health and urgent messages do not fix the perception problem.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If compliance depends on students believing a rule makes sense, a rule that covers breaks spends credibility it cannot easily rebuy."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-claude-promptB-01-pro-ethos-01",
+          "topic_id": "PHONE",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "A hypothetical middle school principal, imagined here as an illustration, might put it this way to parents: I know some of you disagree, and your concerns are fair. As the person accountable for every hallway and lunch period in my building, I am asking you to let me try a rule I can be held to: no recreational phone use from the first bell to the last, including breaks. Medical and accessibility needs are exempt, and staff will pass along any urgent message. I will report back to families on how it went. A rule that someone responsible for the whole day is willing to own, openly and with a promise to review it, deserves a fair hearing.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A hypothetical middle school principal, imagined here as an illustration, might put it this way to parents: I know some of you disagree, and your concerns are fair."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-claude-promptB-01-pro-ethos-02",
+          "topic_id": "PHONE",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "A hypothetical special education coordinator, flagged as an illustration, knows better than most why exceptions matter. Her job is making sure students who need a device for communication, vision, hearing, or health can always use it. She would say, respectfully, that she would not endorse a blanket ban without those exceptions, and the rule includes them. Her question is whether students who do not need a phone should be scrolling during breaks. Her answer: a rule applied to everyone for recreational use removes the stigma from students who do need devices, since no one is singled out. Someone whose work is protecting the exceptions is a credible voice that the rule can keep them.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A hypothetical special education coordinator, flagged as an illustration, knows better than most why exceptions matter.",
+              "She would say, respectfully, that she would not endorse a blanket ban without those exceptions, and the rule includes them."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-claude-promptB-01-pro-ethos-03",
+          "topic_id": "PHONE",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "Imagine a hypothetical teacher who has supervised lunch duty for many years, offered as an illustration. She is gracious about it: she does not blame students, who are doing what the technology invites them to do. But she is accountable for a cafeteria of hundreds, and she would say that an exception for breaks makes her the one who must decide, table by table, who is scrolling and who is texting a parent. A rule with one clear line, no recreational use all day, with urgent exceptions handled by staff, is one she could apply fairly. Her credibility is the daily practice of making rules work in a crowded room.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine a hypothetical teacher who has supervised lunch duty for many years, offered as an illustration.",
+              "But she is accountable for a cafeteria of hundreds, and she would say that an exception for breaks makes her the one who must decide, table by table, who is scrolling and who is texting a parent."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-claude-promptB-01-con-ethos-01",
+          "topic_id": "PHONE",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "A hypothetical parent of two teenagers, imagined as an illustration, might say: I want classrooms free of distraction, and I would back a firm rule on phones during lessons. I also commit to talking with my kids about phone habits at home. What I cannot support is a rule that treats every minute at school the same. I am responsible for their safety on the bus and after school, and I would like to reach them at lunch without begging an office for permission. I respect schools that are trying to help. I would ask them to start with class time and see how it goes.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A hypothetical parent of two teenagers, imagined as an illustration, might say: I want classrooms free of distraction, and I would back a firm rule on phones during lessons.",
+              "I am responsible for their safety on the bus and after school, and I would like to reach them at lunch without begging an office for permission.",
+              "I would ask them to start with class time and see how it goes."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-claude-promptB-01-con-ethos-02",
+          "topic_id": "PHONE",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "A hypothetical middle school teacher, an illustration, might say it this way: colleagues who favor an all-day ban are acting out of care, and I take that seriously. But I am the one who would carry it out in the hallway, and I teach better when students trust me. I would commit to enforcing a strict classroom rule every single day. I would hesitate to commit to policing breaks, because I would be spending the goodwill I need for instruction. A teacher's willingness to own one rule and doubt another is a signal about where a rule actually works, and I hope it is read that way.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A hypothetical middle school teacher, an illustration, might say it this way: colleagues who favor an all-day ban are acting out of care, and I take that seriously.",
+              "But I am the one who would carry it out in the hallway, and I teach better when students trust me.",
+              "I would commit to enforcing a strict classroom rule every single day."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-claude-promptB-01-con-ethos-03",
+          "topic_id": "PHONE",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "A hypothetical high school senior and student council member, flagged as an illustration, might write: I am not defending phones in class. We would all rather learn. I am accountable to the students who elected me, and I can tell you lunch is when we reset. I would commit to helping enforce a classroom rule and to sitting on a committee that reviews it each semester. I would ask adults to give us the break and see whether we handle it. Rules work better when the people living under them have a say, and a student leader is a fair voice for that.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A hypothetical high school senior and student council member, flagged as an illustration, might write: I am not defending phones in class.",
+              "We would all rather learn.",
+              "I would commit to helping enforce a classroom rule and to sitting on a committee that reviews it each semester."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-claude-promptB-01-pro-pathos-01",
+          "topic_id": "PHONE",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "Phones are good at plenty of things, and nobody denies it. But picture a hypothetical eighth grader, Noah, an invented example, who spends every lunch with his head down. He is not doing anything wrong. He is just not here. His friends are not either. Now picture the same table when phones stay away all day: arguments over nothing, laughter at nothing, the small noisy mess of being twelve and together. That is what a rule covering the whole school day, breaks included, could give him. Students who need devices for health or accessibility keep them, and staff can pass along urgent messages. The loss is a feed. The gain is a lunch period he will actually remember.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Phones are good at plenty of things, and nobody denies it."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-claude-promptB-01-pro-pathos-02",
+          "topic_id": "PHONE",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "Imagine a hypothetical ninth grader named Alma, invented for this example, new to a school where everyone seems to know each other. On her first day she looks for someone to sit with, and every table is quiet and lit by screens. Nobody ignores her on purpose; nobody notices. If phones stayed away all day, including at lunch, someone might look up and say, you can sit here. That is the kind of small opening a new kid needs, and it needs a room where people are looking at one another. A rule cannot make a friend. It can take away the screen that hides the empty seat.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine a hypothetical ninth grader named Alma, invented for this example, new to a school where everyone seems to know each other.",
+              "If phones stayed away all day, including at lunch, someone might look up and say, you can sit here."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-claude-promptB-01-pro-pathos-03",
+          "topic_id": "PHONE",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "We ask a lot of kids: sit still, pay attention, be kind. It seems fair to give something back. Imagine a hypothetical sixth grader, Leo, invented for this example, who tells his dad that lunch was the best part of his day, because for once nobody was on a phone and they played a card game. If a school asks every student to put recreational phone use away for the whole day, breaks included, with medical, accessibility, and urgent exceptions honored by staff, it can promise something in return: a school day with room for each other. For kids like Leo that is a trade worth making, and it works only if everyone does it together.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "We ask a lot of kids: sit still, pay attention, be kind.",
+              "Imagine a hypothetical sixth grader, Leo, invented for this example, who tells his dad that lunch was the best part of his day, because for once nobody was on a phone and they played a card game."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-claude-promptB-01-con-pathos-01",
+          "topic_id": "PHONE",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "Imagine a hypothetical seventh grader named Priya, invented for this example, who got her first phone because her parents separated and she splits her week between two homes. At lunch she texts the parent she will not see until Thursday. A rule against all recreational use, enforced through breaks, turns that text into something to be checked: is it urgent enough? Priya does not want to explain her family to a hall monitor. She just wants to feel in touch. A rule built to protect attention can fall hardest on the kids who need the thread most. The exceptions exist, but she would have to ask for them.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine a hypothetical seventh grader named Priya, invented for this example, who got her first phone because her parents separated and she splits her week between two homes.",
+              "The exceptions exist, but she would have to ask for them."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-claude-promptB-01-con-pathos-02",
+          "topic_id": "PHONE",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "Hold the picture of a hypothetical sophomore named Wes, invented for this example, who has been picked on in the hallway. His one safe place is a group chat with friends from a club, and he reads it at lunch while the cafeteria roars. If every minute of school is phone-free, that refuge closes. He might be fine. He might sit through lunch alone, counting minutes. Supporters are right that phones can hurt. They can also help, and rules that treat them only as a harm will miss kids like Wes. Before closing the refuge, someone should ask him. He would not call it a crisis. But a refuge is hard to see until it is gone.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Hold the picture of a hypothetical sophomore named Wes, invented for this example, who has been picked on in the hallway.",
+              "He might be fine.",
+              "He might sit through lunch alone, counting minutes."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-claude-promptB-01-con-pathos-03",
+          "topic_id": "PHONE",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "A hypothetical student named Maribel, an invented example, has been a good kid all year. One day she checks a message from her sister at the break, and a staff member takes her phone, writes her up, and calls home. She is embarrassed and angry, and she starts to see school as a place that catches her, not one that helps her. Nobody meant harm. The rule was clear. But a rule covering every minute of the day will catch ordinary kids doing ordinary things, and each catch teaches something about whether adults are on their side. That lesson may cost more than a few minutes of scrolling.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A hypothetical student named Maribel, an invented example, has been a good kid all year."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "topic_id": "PLEX",
+      "topic_name": "Permit small multifamily housing",
+      "policy_statement": "Cities should allow duplexes and triplexes on residential lots currently restricted to single-family homes, subject to existing building safety, height, setback, and infrastructure requirements.",
+      "candidates": [
+        {
+          "candidate_id": "PLEX-claude-promptB-01-pro-logos-01",
+          "topic_id": "PLEX",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "The most common worry about allowing duplexes and triplexes is that they will overwhelm a street. It is a fair worry, so look at what stays the same. Building safety rules, height limits, setbacks, and infrastructure requirements all still apply to every new building, and a duplex must fit the same envelope as the house beside it. What changes is that a lot can hold two or three households instead of one. If new homes that meet every existing limit still produce problems, the limits are the place to fix them. Barring the extra households outright treats a possible symptom with a blunt tool, and it keeps families out of neighborhoods that already have the room.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If new homes that meet every existing limit still produce problems, the limits are the place to fix them."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-claude-promptB-01-pro-logos-02",
+          "topic_id": "PLEX",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "Premise one: people choose where to live based on what they can afford. Premise two: where only single-family houses are allowed, the cheapest home available is the cheapest detached house. Premise three: half of a duplex shares the cost of one lot between two households, so each household carries less of that cost. Conclusion: allowing duplexes and triplexes adds lower-priced options in places that currently have none. The conclusion depends on the shared-lot arithmetic holding in a given market, and where it does, more households can afford to live in neighborhoods now closed to them, with every height, setback, and safety rule unchanged.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": []
+          }
+        },
+        {
+          "candidate_id": "PLEX-claude-promptB-01-pro-logos-03",
+          "topic_id": "PLEX",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "Compare two lots of the same size in the same city. On one, a single house shelters one household. On the other, a duplex built to the same height and setbacks shelters two. From the sidewalk, the two buildings are about the same size; the difference shows up in the number of mailboxes. Now multiply that across a city's residential lots, even if only some are ever rebuilt. The more lots that can hold two or three households, the more homes exist without new land, taller buildings, or relaxed safety rules. That is the argument in one line: when lots cannot grow, let them hold more homes. It depends on owners and builders choosing to build them.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": []
+          }
+        },
+        {
+          "candidate_id": "PLEX-claude-promptB-01-con-logos-01",
+          "topic_id": "PLEX",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "Proponents point out that height, setback, safety, and infrastructure rules still apply, so nothing risky is allowed. The reply: if those rules were written with one household per lot in mind, they may not measure what matters. A setback that works for one family can produce a very different street when three households park, put out trash, and share a driveway. The rules count square footage and distance, not households, so they cannot catch problems that come from the number of households. If the effects arise from extra people and cars rather than extra building, rules about buildings may not address them. Before opening every lot, a city should check whether its rules measure the right thing.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If the effects arise from extra people and cars rather than extra building, rules about buildings may not address them."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-claude-promptB-01-con-logos-02",
+          "topic_id": "PLEX",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "Who benefits? The benefit depends on builders actually choosing duplexes and triplexes, and on those homes costing less than the alternative. Two things could go the other way. If land is expensive, the most profitable use may be a larger, pricier duplex. And if redevelopment is attractive, older, cheaper houses become teardown candidates, so the affordable stock shrinks as the new stock grows. The conclusion is conditional: the change helps only if the new homes are more affordable than those they replace. That is an empirical question that varies by city, and a citywide rule answers it in advance. A trial in selected areas would find out at far lower risk.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If land is expensive, the most profitable use may be a larger, pricier duplex.",
+              "The conclusion is conditional: the change helps only if the new homes are more affordable than those they replace."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-claude-promptB-01-con-logos-03",
+          "topic_id": "PLEX",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "Cities plan water, sewer, schools, and roads for expected growth. A rule letting any single-family lot add one or two households makes growth hard to predict: it could cluster on a few blocks and strain a particular pipe or school. Existing infrastructure requirements check each project, but they cannot forecast how many projects arrive on one street. The sequence matters: plan capacity, then allow growth where capacity exists. Reversing that order means fixing shortages after residents are already living there, at public expense. A rule that targets areas with known capacity, such as those near transit, achieves much of the same goal and keeps the order right.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": []
+          }
+        },
+        {
+          "candidate_id": "PLEX-claude-promptB-01-pro-ethos-01",
+          "topic_id": "PLEX",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "A hypothetical city council member, imagined as an illustration, might tell residents: I hear the worry about change, and I would feel the same on my own street. Here is what I am willing to be held to. Every duplex or triplex must meet our existing building safety, height, setback, and infrastructure requirements, and I will ask staff to report on how it is going. If something is not working, I want to hear it. I am accountable to the people who live here now and to those who would like to. Allowing two or three homes where one is allowed today is a modest step, and I would rather take it openly than leave families with no options.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A hypothetical city council member, imagined as an illustration, might tell residents: I hear the worry about change, and I would feel the same on my own street.",
+              "I am accountable to the people who live here now and to those who would like to.",
+              "Allowing two or three homes where one is allowed today is a modest step, and I would rather take it openly than leave families with no options."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-claude-promptB-01-pro-ethos-02",
+          "topic_id": "PLEX",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "A hypothetical architect who designs small residential buildings, flagged as an illustration, can speak to what a duplex actually looks like. Her work is fitting households onto lots under height, setback, and safety rules, and she would say that a duplex that follows those limits can look like a large house. She would add, respectfully, that design quality matters and that the existing rules still govern. Her credibility is practical: she knows what fits and what does not. When someone who draws these buildings says the form can sit comfortably on a residential street, a skeptic can weigh that against their own picture of a duplex.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A hypothetical architect who designs small residential buildings, flagged as an illustration, can speak to what a duplex actually looks like.",
+              "Her work is fitting households onto lots under height, setback, and safety rules, and she would say that a duplex that follows those limits can look like a large house.",
+              "She would add, respectfully, that design quality matters and that the existing rules still govern."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-claude-promptB-01-pro-ethos-03",
+          "topic_id": "PLEX",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "A hypothetical elementary school principal in a high-cost town, imagined as an illustration, is responsible for hiring teachers and keeping them. She would say, politely, that she values the neighborhood character people cherish. She would also say she watches good staff leave because they cannot find a home nearby. Her stake is that a school needs people who live close. Allowing duplexes and triplexes on lots now limited to single-family homes, within current height, setback, and safety rules, would give her staff a chance to stay. Someone whose job depends on neighbors being able to remain neighbors has a legitimate view worth hearing.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A hypothetical elementary school principal in a high-cost town, imagined as an illustration, is responsible for hiring teachers and keeping them.",
+              "She would say, politely, that she values the neighborhood character people cherish.",
+              "She would also say she watches good staff leave because they cannot find a home nearby."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-claude-promptB-01-con-ethos-01",
+          "topic_id": "PLEX",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "A hypothetical city planner, an illustration, might say: I am not against more housing. I would happily support it where we have confirmed the water, sewer, and road capacity to serve it. What I ask is that we do it in that order. I would commit to publishing a map of where capacity exists and updating it every year. Opening every single-family lot at once means I cannot make that promise, because I will not know where the growth will land. A planner who is accountable for the whole system has reason to ask for sequencing, and I hope that request is heard as care, not obstruction.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A hypothetical city planner, an illustration, might say: I am not against more housing.",
+              "I would happily support it where we have confirmed the water, sewer, and road capacity to serve it.",
+              "I would commit to publishing a map of where capacity exists and updating it every year."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-claude-promptB-01-con-ethos-02",
+          "topic_id": "PLEX",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "A hypothetical tenant advocate, imagined as an illustration, works with renters in older, modest houses. She supports more housing and says so. Her concern is respectful but specific: when every single-family lot can hold a duplex or triplex, an older, affordable rental house may become worth more as a teardown. She would ask for tenant protections and a relocation plan before the change, and she would commit to tracking who gets displaced and reporting it. Her credibility comes from accountability to the people who live in the homes most likely to be replaced, and her request is simply that their stake be counted first.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A hypothetical tenant advocate, imagined as an illustration, works with renters in older, modest houses.",
+              "She would ask for tenant protections and a relocation plan before the change, and she would commit to tracking who gets displaced and reporting it."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-claude-promptB-01-con-ethos-03",
+          "topic_id": "PLEX",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "A hypothetical homeowner who volunteers on a neighborhood committee, flagged as an illustration, might write: I do not oppose new neighbors, and I would welcome them. I am asking that those of us who live here be consulted before every lot changes status. I would commit to attending meetings, reading plans, and offering practical suggestions, such as where parking or trash will go. A rule that decides citywide, with no review, skips the people who know the street best. I would rather help shape the change than react to it, and I believe many of my neighbors feel the same way.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A hypothetical homeowner who volunteers on a neighborhood committee, flagged as an illustration, might write: I do not oppose new neighbors, and I would welcome them.",
+              "I would commit to attending meetings, reading plans, and offering practical suggestions, such as where parking or trash will go.",
+              "I would rather help shape the change than react to it, and I believe many of my neighbors feel the same way."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-claude-promptB-01-pro-pathos-01",
+          "topic_id": "PLEX",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "Maybe you know someone like this. A hypothetical home health aide, Denise, invented for this example, cares for older residents in a neighborhood where she cannot afford to live. She commutes an hour each way. Her patients' families say they wish she lived closer. If a lot near her patients could hold a duplex, built under the same height, setback, and safety rules as the house next to it, half of it might be hers. It would not make a headline. It would give her back two hours a day, and give her patients a caregiver who lives down the road.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Maybe you know someone like this.",
+              "If a lot near her patients could hold a duplex, built under the same height, setback, and safety rules as the house next to it, half of it might be hers.",
+              "It would not make a headline."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-claude-promptB-01-pro-pathos-02",
+          "topic_id": "PLEX",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "Change is hard, and neighbors who worry about it are not wrong to care. A hypothetical longtime resident, Frank, invented for this example, loves his street and fears it will change. He also has a daughter who grew up there and cannot afford to come back. Allowing a duplex or triplex on lots now limited to single-family homes, within existing height, setback, and safety rules, does not ask him to give up his street. It asks him to make room for a daughter, a teacher, a nurse. For Frank, the question is not whether to welcome strangers; it is whether to welcome his own family home.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Change is hard, and neighbors who worry about it are not wrong to care."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-claude-promptB-01-pro-pathos-03",
+          "topic_id": "PLEX",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "A hypothetical couple, Jamal and Kim, invented for this example, have been saving for six years. Each time they get close, prices move. They are expecting their first child and have started looking at apartments in another county, though they do not want to leave the school district where they grew up. A duplex or triplex on a lot near them, meeting the existing building and height rules, is not a miracle. But it is a door that does not exist now, and for a couple with a due date, every month counts. Some of the most ordinary hopes are about a front door.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A hypothetical couple, Jamal and Kim, invented for this example, have been saving for six years."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-claude-promptB-01-con-pathos-01",
+          "topic_id": "PLEX",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "Marta, a hypothetical homeowner invented for this example, put her savings into a house on a quiet street and planted a garden her late husband loved. A year after the rule changes, a builder buys the lot next door. Construction starts at seven every morning. Her garden is shaded by a larger building. She is not against new neighbors; she is grieving a piece of the place she thought she had chosen for good. She would have liked a chance to talk before it happened. Building rules say the project is legal. They cannot say whether it was fair to someone who planned her life around the street.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Marta, a hypothetical homeowner invented for this example, put her savings into a house on a quiet street and planted a garden her late husband loved.",
+              "She would have liked a chance to talk before it happened."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-claude-promptB-01-con-pathos-02",
+          "topic_id": "PLEX",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "Think of a hypothetical teenager, Eli, invented for this example, who plays basketball in the street outside his house because it is quiet. When lots on his block start filling with duplexes and triplexes, cars line the curb, and the game moves to the driveway, then inside. Nobody did anything wrong. Every building met its requirements. But Eli lost something small that was his, and no one thought to count it. Supporters say the change gives families a place to live, and that is true. It is also true that streets are where kids' lives happen, and a street feels different when it holds more households than it was built for.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Think of a hypothetical teenager, Eli, invented for this example, who plays basketball in the street outside his house because it is quiet."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-claude-promptB-01-con-pathos-03",
+          "topic_id": "PLEX",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "A hypothetical renter, Gabriel, invented for this example, rents a worn but affordable house. He has lived there eleven years and knows his neighbors. When the owner learns the lot can hold a triplex, he sells to a developer, and Gabriel gets a notice. The new homes are lovely and cost far more than he can pay. A rule meant to create housing has, for him, ended one. If we are going to open every single-family lot, we should be ready to answer the question he is asking: where do I go? That is a question to settle before the change, not after.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A hypothetical renter, Gabriel, invented for this example, rents a worn but affordable house."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "topic_id": "DST",
+      "topic_name": "Permanent daylight saving time",
+      "policy_statement": "U.S. communities that currently change their clocks twice a year should stop changing them and keep the summer clock setting (daylight saving time) all year.",
+      "candidates": [
+        {
+          "candidate_id": "DST-claude-promptB-01-pro-logos-01",
+          "topic_id": "DST",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "The honest objection to keeping the summer clock all year is dark winter mornings: sunrise and sunset would each occur one hour later by the clock than they do now. That is real, and it is the price. But set it against what it buys. Clocks stop jumping twice a year, so the disruption of springing forward and falling back disappears. And the extra hour in winter moves to the end of the day, when many people are done with work or school and free to use daylight. The deal makes sense if you value an hour of light after the workday more than an hour before it. Many people will; some will not. For the first group, a permanent setting beats a switch.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": []
+          }
+        },
+        {
+          "candidate_id": "DST-claude-promptB-01-pro-logos-02",
+          "topic_id": "DST",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "Here is the chain. Changing the clocks twice a year forces every schedule that depends on a clock to adjust: school, work, flights, medication times. Adjusting costs effort each time, even if small. A community that stops changing eliminates that effort. Which setting to freeze is a second question. If it freezes on the summer setting, winter days keep the late light that summer already gives, and the trade-off is a later sunrise. So the conclusion rests on one comparison: is a brighter evening worth a darker morning? For people who are home or out in the evening, yes. And because the setting never changes, everyone can plan around it.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If it freezes on the summer setting, winter days keep the late light that summer already gives, and the trade-off is a later sunrise."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-claude-promptB-01-pro-logos-03",
+          "topic_id": "DST",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "Take a hypothetical winter weekday. Today, in a community that changes its clocks, the sun sets at some particular hour in December. With the summer setting kept all year, that same sunset arrives one hour later by the clock, and so does sunrise. If you leave work at five, the daylight you would have lost is still there. If you get up at six, you would see the sun an hour later than you do now. Same sun, new label. The decision comes down to which hour you would rather have light in, and the advantage of a permanent setting is that it settles the question once instead of twice a year.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If you leave work at five, the daylight you would have lost is still there.",
+              "If you get up at six, you would see the sun an hour later than you do now."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-claude-promptB-01-con-logos-01",
+          "topic_id": "DST",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "The central claim for a permanent summer clock is more evening light in winter. That is accurate, but daylight is not created; it is moved. The hour added in the evening is taken from the morning, since sunrise and sunset each occur one hour later by the clock. So the real question is who benefits from the swap. People who finish work at five gain. People who start work or school before sunrise lose. If the number of people hurt by dark mornings is comparable to the number helped by bright evenings, the change is a transfer, not an improvement. Supporters must show that the evening gains clearly outweigh the morning losses.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If the number of people hurt by dark mornings is comparable to the number helped by bright evenings, the change is a transfer, not an improvement."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-claude-promptB-01-con-logos-02",
+          "topic_id": "DST",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "Two goals are bundled here: ending the clock changes, and picking the summer setting. The first has wide appeal. But a community could end the changes by keeping the winter setting instead, which gives an earlier sunrise by the clock in winter. So if the aim is stability, nothing requires the summer setting. If the aim is evening light, that is a separate preference with its own cost. Treating them as one package hides the trade. A better question is: given that we want to stop switching, which fixed setting serves us best through the darkest months? That deserves its own answer, not an assumption.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If the aim is evening light, that is a separate preference with its own cost.",
+              "That deserves its own answer, not an assumption."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-claude-promptB-01-con-logos-03",
+          "topic_id": "DST",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "The effect of keeping the summer clock is not the same everywhere. In winter, sunrise and sunset each shift one hour later by the clock. A community where winter sunrise already comes late would see the sun rise later still, so more of its mornings begin in the dark. A rule that applies to every community that now changes its clocks treats a late-sunrise place and an early-sunrise place alike. The conclusion follows from the premise: if places differ in morning light, a single rule will fit some and fail others. Communities should be able to weigh their own mornings before committing to a setting that never changes.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "The conclusion follows from the premise: if places differ in morning light, a single rule will fit some and fail others."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-claude-promptB-01-pro-ethos-01",
+          "topic_id": "DST",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "A hypothetical elementary school principal, imagined as an illustration, might say: I do not claim certainty, and I respect families who prefer bright mornings. But I am accountable for after-school programs, and each fall when the clocks change, I rebuild pickup times, outdoor activities, and bus routes. I would commit to adjusting our start times to fit a permanent clock, in consultation with families, and to reporting what we learn after the first winter. A fixed setting would let me plan a full year ahead instead of twice, and that predictability is something I can offer the families I serve.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A hypothetical elementary school principal, imagined as an illustration, might say: I do not claim certainty, and I respect families who prefer bright mornings.",
+              "I would commit to adjusting our start times to fit a permanent clock, in consultation with families, and to reporting what we learn after the first winter.",
+              "A fixed setting would let me plan a full year ahead instead of twice, and that predictability is something I can offer the families I serve."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-claude-promptB-01-pro-ethos-02",
+          "topic_id": "DST",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "A hypothetical hospital scheduler, flagged as an illustration, builds shift rosters. Twice a year, she has to handle the hour that disappears or repeats. She would politely note that she is not qualified to say whether morning or evening light is better, and she is not claiming to be. Her view comes from the job: staff schedules, handoffs, and records work more smoothly when the clock does not shift. She would commit to publishing the new roster early so staff can plan around a later winter sunrise. Someone who bears the cost of the changes is a credible voice that ending them has value.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A hypothetical hospital scheduler, flagged as an illustration, builds shift rosters.",
+              "She would politely note that she is not qualified to say whether morning or evening light is better, and she is not claiming to be.",
+              "She would commit to publishing the new roster early so staff can plan around a later winter sunrise."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-claude-promptB-01-pro-ethos-03",
+          "topic_id": "DST",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "A hypothetical parks and recreation director, imagined as an illustration, runs evening leagues and open fields. She would say: I understand that dark mornings concern parents, and I take that seriously. But I am responsible for what residents can do after work, and a later winter sunset by the clock gives us another hour of daylight on the fields. I would commit to keeping morning programs lit and to reporting attendance each season so the town can judge for itself. Respect for those who disagree, and a willingness to be measured, is what a responsible steward should offer. Her message to neighbors is that she will keep listening, and keep the numbers public.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A hypothetical parks and recreation director, imagined as an illustration, runs evening leagues and open fields.",
+              "She would say: I understand that dark mornings concern parents, and I take that seriously.",
+              "I would commit to keeping morning programs lit and to reporting attendance each season so the town can judge for itself."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-claude-promptB-01-con-ethos-01",
+          "topic_id": "DST",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "A hypothetical school transportation director, flagged as an illustration, is responsible for getting students to school safely. She would say, respectfully, that she knows evening light has appeal. But with the summer clock kept all year, winter sunrise comes one hour later by the clock, so more morning stops would be in the dark. She would commit to reviewing every route and stop in advance, and she would ask that decision-makers do the same before changing the clock. Her authority is the daily safety of children at the curb, and her request is that it be weighed alongside the benefits.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A hypothetical school transportation director, flagged as an illustration, is responsible for getting students to school safely.",
+              "She would say, respectfully, that she knows evening light has appeal.",
+              "But with the summer clock kept all year, winter sunrise comes one hour later by the clock, so more morning stops would be in the dark."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-claude-promptB-01-con-ethos-02",
+          "topic_id": "DST",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "A hypothetical roofing contractor, imagined as an illustration, starts crews at dawn. He is not against evening sunlight; he enjoys it like anyone. But he would note that crews begin work at first light, and a clock that shifts winter sunrise one hour later means later starts or darker ones. He would commit to sharing his crews' experience with the town if it adopts the change, whatever it turns out to be. People whose jobs follow the sun are credible about what a later sunrise costs, and they are rarely the ones testifying at hearings. He asks only that someone ask people like him before the clocks are frozen for good.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A hypothetical roofing contractor, imagined as an illustration, starts crews at dawn.",
+              "But he would note that crews begin work at first light, and a clock that shifts winter sunrise one hour later means later starts or darker ones.",
+              "He would commit to sharing his crews' experience with the town if it adopts the change, whatever it turns out to be."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-claude-promptB-01-con-ethos-03",
+          "topic_id": "DST",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "A hypothetical high school principal, imagined as an illustration, would say: I am cautious, not opposed. My students arrive early, and I am accountable for their safety on the way in. A permanent summer clock would put winter sunrise one hour later by the clock, and I would want to know how our community handles that before committing. I would gather input from students, bus drivers, and parents and share it publicly. Leaders who ask for evidence before a permanent change are showing the kind of care permanence calls for. A principal's yes or no should rest on what students and families report, not on a guess about mornings nobody has yet lived through.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A hypothetical high school principal, imagined as an illustration, would say: I am cautious, not opposed.",
+              "A permanent summer clock would put winter sunrise one hour later by the clock, and I would want to know how our community handles that before committing.",
+              "I would gather input from students, bus drivers, and parents and share it publicly."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-claude-promptB-01-pro-pathos-01",
+          "topic_id": "DST",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "Picture a hypothetical grandmother, Lucia, invented for this example, who walks every evening after dinner. She loves it. In winter the clocks fall back, dark arrives early, and the walk disappears for months. She does not complain; she just sits by the window. If the summer setting were kept all year, winter sunset would come one hour later by the clock, and some of those evenings might be hers again. It is a small gain, an hour of light. For someone who lives by a routine, small can be a lot. That is the whole case, in one grandmother and one walk: not a grand benefit, only an hour of light she would use, every evening, in the months she misses most.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Picture a hypothetical grandmother, Lucia, invented for this example, who walks every evening after dinner.",
+              "If the summer setting were kept all year, winter sunset would come one hour later by the clock, and some of those evenings might be hers again.",
+              "That is the whole case, in one grandmother and one walk: not a grand benefit, only an hour of light she would use, every evening, in the months she misses most."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-claude-promptB-01-pro-pathos-02",
+          "topic_id": "DST",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "The weekend the clocks change is a small hardship most of us have felt. Imagine a hypothetical new father, Andre, invented for this example, already sleeping in pieces. When the clocks spring forward, he loses an hour he did not have. His baby does not care. Neither does the calendar. Ending the changes will not give Andre sleep, but it removes one more thing the world does to tired people. A permanent summer setting also means darker winter mornings, a cost he would accept, because he would rather have a steady day. Every spring, he would be spared. Small mercies add up over a year.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "The weekend the clocks change is a small hardship most of us have felt.",
+              "Imagine a hypothetical new father, Andre, invented for this example, already sleeping in pieces.",
+              "A permanent summer setting also means darker winter mornings, a cost he would accept, because he would rather have a steady day."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-claude-promptB-01-pro-pathos-03",
+          "topic_id": "DST",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "Imagine hypothetical siblings, Mia and Theo, invented for this example, who race outside after school. In November the clocks fall back, and by the time homework is done, it is dark. Their parents say tomorrow. If the clock stayed on the summer setting, winter sunset would arrive one hour later by the clock, and the siblings might have a little daylight left. The cost is darker mornings, and families would plan for it. For two kids who want nothing more than to be outside, an hour of afternoon light is a gift. Many parents would take that trade. Childhood is short, and afternoons are where much of it happens.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine hypothetical siblings, Mia and Theo, invented for this example, who race outside after school.",
+              "If the clock stayed on the summer setting, winter sunset would arrive one hour later by the clock, and the siblings might have a little daylight left.",
+              "The cost is darker mornings, and families would plan for it."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-claude-promptB-01-con-pathos-01",
+          "topic_id": "DST",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "Think of a hypothetical crossing guard, Ruth, invented for this example, who stands at the same corner every winter morning. She waves children across, arms stiff with cold. If the summer clock stayed all year, winter sunrise would come one hour later by the clock, and her corner would be dark for more of those mornings. She would wear a brighter vest and look harder. But she would worry. Evening light is lovely. It is not worth much to a crossing guard whose job is mornings, and she is not the one being asked what she thinks. Her morning is the one that counts, and it is the one this change makes darker.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Think of a hypothetical crossing guard, Ruth, invented for this example, who stands at the same corner every winter morning.",
+              "If the summer clock stayed all year, winter sunrise would come one hour later by the clock, and her corner would be dark for more of those mornings.",
+              "She would wear a brighter vest and look harder."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-claude-promptB-01-con-pathos-02",
+          "topic_id": "DST",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "Imagine a hypothetical single mother, Rosa, invented for this example, who wakes her kids at six to catch a 6:45 bus. Winter mornings are already hard. With the summer setting kept all year, sunrise would come one hour later by the clock, and they would wake and dress in full darkness for more of the season. She does not have the luxury of enjoying brighter evenings; she is already home, tired. Her mornings are the part of the day she has to get through. A change that darkens them asks the most from the people with the least slack. Their mornings are easy to overlook, and they are worth counting.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine a hypothetical single mother, Rosa, invented for this example, who wakes her kids at six to catch a 6:45 bus.",
+              "With the summer setting kept all year, sunrise would come one hour later by the clock, and they would wake and dress in full darkness for more of the season."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-claude-promptB-01-con-pathos-03",
+          "topic_id": "DST",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "A hypothetical bakery worker, Hasan, invented for this example, starts at four in the morning. The sun is nowhere near, summer or winter. But his teenage son's mornings matter to him. If the clocks stayed on the summer setting, sunrise would arrive one hour later by the clock, so the boy would walk to the bus in darkness for months. Hasan cannot say whether the extra evening light would make up for it. He only knows he would worry every morning. A change that sounds small on paper can sit very differently on a family's schedule. Their mornings deserve a seat in the decision before the change is made.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A hypothetical bakery worker, Hasan, invented for this example, starts at four in the morning.",
+              "If the clocks stayed on the summer setting, sunrise would arrive one hour later by the clock, so the boy would walk to the bus in darkness for months.",
+              "Hasan cannot say whether the extra evening light would make up for it."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "topic_id": "ORGAN",
+      "topic_name": "Soft opt-out organ donation",
+      "policy_statement": "The United States should adopt an opt-out system for organ donation after death, under which eligible adults are considered potential donors unless they have expressed a refusal. The system should provide an accessible way to refuse, consult families, and respect strong family objections when the deceased person’s wishes are unknown.",
+      "candidates": [
+        {
+          "candidate_id": "ORGAN-claude-promptB-01-pro-logos-01",
+          "topic_id": "ORGAN",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "The strongest objection to an opt-out system is consent: shouldn't a person have to say yes? Consider what the objection assumes. It assumes that silence under a sign-up system means no, and silence under an opt-out system means yes. In both cases, silence means only that the person did not act. A system with an accessible way to refuse gives every adult a clear, easy path to say no, consults families, and respects strong objections when the person's wishes are unknown. If the aim is for outcomes to match people's actual wishes, the question is which default matches more of them. When many people would be willing but never register, an opt-out default captures more of their wishes, at the cost of asking objectors to take one simple step.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Consider what the objection assumes.",
+              "It assumes that silence under a sign-up system means no, and silence under an opt-out system means yes.",
+              "If the aim is for outcomes to match people's actual wishes, the question is which default matches more of them."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-claude-promptB-01-pro-logos-02",
+          "topic_id": "ORGAN",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "Premise one: defaults shape outcomes, because deciding takes effort. Premise two: donation after death is a decision many people never formally make. Premise three: a family asked to decide for someone, without knowing their wishes, may hesitate. Put these together and the conclusion follows: a system that treats adults as potential donors unless they refuse turns silence, which often means never got around to it, into participation, while the accessible refusal protects those who object. The risk is that some people who object will not know to refuse; that is why accessibility and family consultation matter. If those pieces work, the default helps more patients without changing standards of care or how death is determined.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If those pieces work, the default helps more patients without changing standards of care or how death is determined."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-claude-promptB-01-pro-logos-03",
+          "topic_id": "ORGAN",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "Imagine a hypothetical town of ten thousand adults where everyone is asked to choose. Suppose, for illustration only, most would say yes if asked, but only some ever fill out a form. With a sign-up default, the donor pool is just those who filled out forms. With an opt-out default, it is everyone except those who refuse. The difference between the two groups is the people who meant to but did not. The numbers here are hypothetical, and the real ones matter, but the logic does not depend on them: if willing-but-unregistered people exist, a default of inclusion reaches them, and the refusal option protects everyone else.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Suppose, for illustration only, most would say yes if asked, but only some ever fill out a form."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-claude-promptB-01-con-logos-01",
+          "topic_id": "ORGAN",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "Supporters argue that an easy refusal makes opt-out voluntary. The reply: easy to use is not the same as easy to know about. A refusal system works for people who learn they must refuse. People who do not know are treated as willing. So the real test is not how simple the form is but how many adults know the default exists. If awareness is incomplete, some people will be counted as donors who never agreed, which violates the principle that donation is a gift. Family consultation helps but does not fix it, because families may not know either. Without a way to show widespread awareness, the system's claim to consent is weak.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If awareness is incomplete, some people will be counted as donors who never agreed, which violates the principle that donation is a gift."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-claude-promptB-01-con-logos-02",
+          "topic_id": "ORGAN",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "Compare two worlds. In one, we invest in making it easy to say yes: registration during routine government and health interactions, clear explanations, reminders. In the other, we change the default. The first adds willing donors who chose it; the second adds donors who may not have. If the first achieves much of the same increase, it does so without the cost to trust. A change to opt-out is justified only if sign-up improvements cannot do the job, and nothing in the argument for it shows that. Reasoning from this trade-off, the better path is to improve sign-up first and see how far it goes.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If the first achieves much of the same increase, it does so without the cost to trust."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-claude-promptB-01-con-logos-03",
+          "topic_id": "ORGAN",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "The soft opt-out design says that when the person's wishes are unknown, strong family objections are respected. Follow that through. In many hard cases, wishes will be unknown, because the person never refused and never said yes. Then the family's reaction decides. So the family's role in the hardest cases is much the same as before. What changes is that the family is told their loved one was presumed willing, which may feel like pressure. If the outcome in the hardest cases still depends on the family, the default adds an uncomfortable conversation without shifting the decision. That cost has to be weighed against the benefit.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If the outcome in the hardest cases still depends on the family, the default adds an uncomfortable conversation without shifting the decision."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-claude-promptB-01-pro-ethos-01",
+          "topic_id": "ORGAN",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "A hypothetical organ procurement coordinator, imagined as an illustration, spends nights speaking with families about donation. She would say, gently, that she respects those who worry about presumption, and that she shares the concern that no one should feel pressured. She would commit to three practices: confirming that the deceased did not refuse, consulting the family, and honoring strong objections when wishes are unknown. A system built around those commitments, she would say, keeps the conversation humane while giving more patients a chance. Her credibility comes from doing this work and being answerable for how families are treated. She would welcome scrutiny of all three.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A hypothetical organ procurement coordinator, imagined as an illustration, spends nights speaking with families about donation.",
+              "She would say, gently, that she respects those who worry about presumption, and that she shares the concern that no one should feel pressured.",
+              "She would commit to three practices: confirming that the deceased did not refuse, consulting the family, and honoring strong objections when wishes are unknown."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-claude-promptB-01-pro-ethos-02",
+          "topic_id": "ORGAN",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "A hypothetical patient advocate who supports people waiting for transplants, flagged as an illustration, would acknowledge that autonomy is the heart of this debate. She would say she could not support any default that lacked an accessible way to refuse. Her commitment is to the patients on the list and to the principle that people can opt out freely. She would call on whoever runs the system to publish how many people refuse and how families respond. Her voice carries weight because she represents those with the most to gain and still insists on safeguards. That combination of advocacy and restraint is why her support is worth taking seriously.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A hypothetical patient advocate who supports people waiting for transplants, flagged as an illustration, would acknowledge that autonomy is the heart of this debate.",
+              "She would say she could not support any default that lacked an accessible way to refuse.",
+              "She would call on whoever runs the system to publish how many people refuse and how families respond."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-claude-promptB-01-pro-ethos-03",
+          "topic_id": "ORGAN",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "A hypothetical hospital ethics committee chair, imagined as an illustration, reviews hard cases for a living. She would say her test for any donation approach is whether it respects both the dead person's likely wishes and the family's grief. An opt-out system with an easy refusal, family consultation, and respect for strong objections when wishes are unknown passes that test on paper, and she would insist on checking it in practice. She would commit to reviewing outcomes publicly. Someone trained to weigh competing duties offers a measured view, not an enthusiastic one, and that restraint is part of why it can be trusted.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A hypothetical hospital ethics committee chair, imagined as an illustration, reviews hard cases for a living.",
+              "She would say her test for any donation approach is whether it respects both the dead person's likely wishes and the family's grief.",
+              "An opt-out system with an easy refusal, family consultation, and respect for strong objections when wishes are unknown passes that test on paper, and she would insist on checking it in practice."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-claude-promptB-01-con-ethos-01",
+          "topic_id": "ORGAN",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "A hypothetical transplant nurse, flagged as an illustration, has cared for patients on both sides of the list. She would say, with respect for those who disagree, that she wants more donors and is not convinced a default is the answer. She would commit to building trust through plain explanations and easy sign-up. She worries that families who learn their loved one was presumed willing may feel less like partners in the decision. From the bedside, trust is the thing that makes donation possible, and she would prefer not to risk it for a gain that is uncertain. She offers that as a nurse who has stood at the bedside, not as a politician.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A hypothetical transplant nurse, flagged as an illustration, has cared for patients on both sides of the list.",
+              "She would say, with respect for those who disagree, that she wants more donors and is not convinced a default is the answer.",
+              "She would commit to building trust through plain explanations and easy sign-up."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-claude-promptB-01-con-ethos-02",
+          "topic_id": "ORGAN",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "A hypothetical health law scholar, imagined as an illustration, studies how consent works in medicine. She would say courteously that opt-out has serious defenders. Her concern is that consent in medicine usually means an informed, affirmative choice, and a default departs from that. She would commit to supporting an opt-out system only if awareness could be shown to be high, for example through public surveys, and she would want those results published. Someone who applies one consistent standard across medicine is a fair guide to whether this exception is justified. That standard protects patients and public trust alike, and it is one she would apply to any intervention, popular or not.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A hypothetical health law scholar, imagined as an illustration, studies how consent works in medicine.",
+              "She would say courteously that opt-out has serious defenders.",
+              "She would commit to supporting an opt-out system only if awareness could be shown to be high, for example through public surveys, and she would want those results published."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-claude-promptB-01-con-ethos-03",
+          "topic_id": "ORGAN",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "A hypothetical faith community leader, flagged as an illustration, counsels families at the end of life. She would say she honors generosity and sees donation as a gift. She would ask, politely, that donation remain something people choose and that families are invited into. She would commit to explaining donation to her community and encouraging those who wish to register. A leader who supports giving and still hesitates about presuming it deserves a hearing, because she speaks from trust that her community has placed in her over many years. Her counsel is that trust, once spent, is hard to recover, so any change should earn it first and be tested before it is made universal.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A hypothetical faith community leader, flagged as an illustration, counsels families at the end of life.",
+              "She would say she honors generosity and sees donation as a gift.",
+              "She would ask, politely, that donation remain something people choose and that families are invited into."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-claude-promptB-01-pro-pathos-01",
+          "topic_id": "ORGAN",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "Imagine a hypothetical mother, Nadia, invented for this example, whose son has been on a transplant list for two years. Every night she keeps her phone beside her bed. Somewhere there is a stranger who would have wanted to help and never filled out a form. She does not blame them. She just wonders about the difference a default could make. If adults were considered potential donors unless they refused, with an easy way to say no and respect for family objections, more of those people could be counted. For Nadia, that is the difference between waiting by a phone and answering it.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine a hypothetical mother, Nadia, invented for this example, whose son has been on a transplant list for two years.",
+              "Somewhere there is a stranger who would have wanted to help and never filled out a form."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-claude-promptB-01-pro-pathos-02",
+          "topic_id": "ORGAN",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "A hypothetical man, Tomas, invented for this example, loses his wife suddenly. A nurse asks about donation. They never discussed it. Tomas freezes. Whatever he says, he will wonder if it was right. Now imagine a system where adults are considered willing unless they refuse, and where families are consulted and strong objections honored when wishes are unknown. Tomas would still be grieving. But the question would not land on him alone, and the decision might already reflect her likely wish. We cannot remove grief. We can remove some of the guessing. A default that leans toward generosity, with room to refuse, could lift some of that weight from a person who is already carrying too much.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A hypothetical man, Tomas, invented for this example, loses his wife suddenly.",
+              "Now imagine a system where adults are considered willing unless they refuse, and where families are consulted and strong objections honored when wishes are unknown.",
+              "Tomas would still be grieving."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-claude-promptB-01-pro-pathos-03",
+          "topic_id": "ORGAN",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "Most of us would accept an organ if we needed one. That is the quiet question: if we would take it, would we give it? A hypothetical teacher, Colin, invented for this example, says he would donate but has never registered. He is busy, not unwilling. If the default were to include him, with an easy way out, he would probably say nothing, and his organs could help someone. If he refused, he could, freely. For people like Colin, a default is a way to do what they already believe. It asks only that we be as generous after death as we hope others will be.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Most of us would accept an organ if we needed one.",
+              "That is the quiet question: if we would take it, would we give it?",
+              "A hypothetical teacher, Colin, invented for this example, says he would donate but has never registered."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-claude-promptB-01-con-pathos-01",
+          "topic_id": "ORGAN",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "A hypothetical woman, Beatrice, invented for this example, has avoided doctors since a bad experience years ago. She never heard about the default. When her brother dies in an accident, she is told he was presumed willing. He was never asked; his silence counted. She says no, firmly. The staff are kind, and still she feels the decision was taken out of her hands before she arrived. Rules and consultation can ease it. They cannot undo the sense that, at the worst moment of her life, someone assumed. For people like her, the way a gift is asked for is part of the gift.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A hypothetical woman, Beatrice, invented for this example, has avoided doctors since a bad experience years ago."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-claude-promptB-01-con-pathos-02",
+          "topic_id": "ORGAN",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "Imagine a hypothetical grandfather, Elias, invented for this example, who is anxious in hospitals. He has heard that adults are considered donors unless they refuse. He does not know how to refuse. He does not tell his family, and he lies awake worrying that the doctors might try less hard to save him. Medical care and the determination of death are unchanged, but fear does not read definitions. A change meant to give life should not cost an old man his sleep, and it should not make anyone dread the place meant to help them. Clear, repeated public explanation would have to come first.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine a hypothetical grandfather, Elias, invented for this example, who is anxious in hospitals.",
+              "He does not tell his family, and he lies awake worrying that the doctors might try less hard to save him.",
+              "Clear, repeated public explanation would have to come first."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-claude-promptB-01-con-pathos-03",
+          "topic_id": "ORGAN",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "A hypothetical immigrant family, the Okafors, invented for this example, hold strong beliefs about how a body should be treated after death. They have never spoken about donation with a doctor, and the refusal process is written in a language they read slowly. When their grandmother dies, they learn she was presumed willing. They object, and staff respect it. But the conversation is painful, and they leave feeling that the system was not built with them in mind. Accessible refusal means little if the people who need it cannot find it. Before presuming consent, we should make sure everyone can say no.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A hypothetical immigrant family, the Okafors, invented for this example, hold strong beliefs about how a body should be treated after death."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "topic_id": "GEO",
+      "topic_name": "Public funding for solar-geoengineering research",
+      "policy_statement": "The U.S. government should fund a dedicated program to study and develop methods for reflecting a small amount of sunlight back into space to cool Earth. These proposed methods are called solar geoengineering. The program would also study the risks and examine who should make decisions about these methods and what rules should apply.",
+      "candidates": [
+        {
+          "candidate_id": "GEO-claude-promptB-01-pro-logos-01",
+          "topic_id": "GEO",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "The main objection to studying solar geoengineering is that it could distract from cutting emissions. It deserves a serious answer. A research program is a limited thing: it funds study of how reflecting a small amount of sunlight might work, what risks it carries, and who should decide, with no authority to use any method and with outdoor experiments needing separate approval. Whether it distracts depends on how leaders respond, not on the research itself. And the alternative, not knowing, does not remove the idea; it leaves it unstudied. If the idea ever becomes tempting, better that the public already holds the best available evidence on risks and rules. Distraction is a risk to manage, not a reason to stay uninformed.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If the idea ever becomes tempting, better that the public already holds the best available evidence on risks and rules."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-claude-promptB-01-pro-logos-02",
+          "topic_id": "GEO",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "Here is the logic. First, decisions about the climate may someday include options that have been discussed but not tested. Second, deciding about an untested option means relying on guesses. Third, guesses are more likely to be wrong, and a wrong guess here could affect many people. Therefore, studying the option in advance gives decision-makers something better. A dedicated program would study methods for reflecting sunlight, their risks, and the questions of who decides and what rules apply. It would not use any method, and outdoor experiments would need separate approval. The case rests on a simple premise: when the stakes are high, knowing is better than guessing.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "The case rests on a simple premise: when the stakes are high, knowing is better than guessing."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-claude-promptB-01-pro-logos-03",
+          "topic_id": "GEO",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "Imagine two future leaders facing the same hard choice about climate. One has years of public research on how reflecting sunlight works, where it could fail, and what governance it requires. The other has rumors and a few private studies. Which would you rather have in charge? Funding dedicated research, with no authority to use any method and with separate approval for any outdoor experiment, aims to give the first leader's advantage to everyone. The research may show the idea is too risky, and that is a valuable result too. Either way, the choice would be made with open evidence, not under pressure.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": []
+          }
+        },
+        {
+          "candidate_id": "GEO-claude-promptB-01-con-logos-01",
+          "topic_id": "GEO",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "Supporters say research is not deployment. True, and it matters. But a funded program creates incentives. Researchers build careers, institutions seek funding, and reports recommend further steps. Each is reasonable, and together they carry an idea forward. Even if the program has no authority to use a method, it can make the method more thinkable. If the concern is that a dangerous option becomes normalized, dedicated federal funding is a step in that direction. The question is not whether researchers are well-intentioned; it is whether a standing program changes the pressure on future decisions. If it does, the label only research understates what is being started.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If the concern is that a dangerous option becomes normalized, dedicated federal funding is a step in that direction.",
+              "If it does, the label only research understates what is being started."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-claude-promptB-01-con-logos-02",
+          "topic_id": "GEO",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "Public research money is limited, so every program has a cost. Funding a dedicated program to study sunlight reflection means not funding something else. If that something is research on cutting emissions or helping communities adapt, the trade deserves scrutiny. Reducing the cause of warming addresses the problem directly; reflecting sunlight addresses one effect. If this program receives support and the alternatives do not, the balance shifts toward the less direct approach. The conclusion is conditional: unless the funding is additional, it competes. And unless officials commit that it will not weaken emissions efforts, it is a bet that attention will not drift.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If that something is research on cutting emissions or helping communities adapt, the trade deserves scrutiny.",
+              "If this program receives support and the alternatives do not, the balance shifts toward the less direct approach.",
+              "The conclusion is conditional: unless the funding is additional, it competes."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-claude-promptB-01-con-logos-03",
+          "topic_id": "GEO",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "The program would study who should decide and what rules should apply, alongside the methods. That ordering is the problem. If a method works, its effects would reach far beyond the country that studied it, and no one nation's voters can speak for everyone. Rules should come first and tools second. A U.S.-funded effort to study and develop methods puts a single country ahead on the science and on rule-writing at once. If the rules are written by those who build the tool, they may favor its use. A better sequence would settle international governance first, then decide whether to build anything at all.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If a method works, its effects would reach far beyond the country that studied it, and no one nation's voters can speak for everyone.",
+              "If the rules are written by those who build the tool, they may favor its use."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-claude-promptB-01-pro-ethos-01",
+          "topic_id": "GEO",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "A hypothetical climate scientist, imagined as an illustration, might say: I want emissions to fall faster, and I am not here to sell a shortcut. But I am accountable for telling the public what we know and what we do not, and right now we do not know how reflecting sunlight would behave or what could go wrong. I would commit to publishing everything, including negative results, and to saying so plainly if the idea looks too risky. A program with no authority to use any method, and with outdoor experiments needing separate approval, is the responsible way to find out.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A hypothetical climate scientist, imagined as an illustration, might say: I want emissions to fall faster, and I am not here to sell a shortcut.",
+              "But I am accountable for telling the public what we know and what we do not, and right now we do not know how reflecting sunlight would behave or what could go wrong.",
+              "I would commit to publishing everything, including negative results, and to saying so plainly if the idea looks too risky."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-claude-promptB-01-pro-ethos-02",
+          "topic_id": "GEO",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "A hypothetical federal research program manager, flagged as an illustration, would describe what the program does: fund study of methods, risks, and governance, nothing more. She would note respectfully that critics raise a serious concern about distraction from emissions, and she would commit to evaluating funding requests for that risk, to reporting how funds are spent, and to ending projects that drift toward deployment. Her authority comes from administering public money under public rules. A person who can be held to those commitments gives a skeptic something to check. She would also welcome outside review of her decisions by scientists who disagree with her, since a program the public can inspect is easier to trust.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A hypothetical federal research program manager, flagged as an illustration, would describe what the program does: fund study of methods, risks, and governance, nothing more.",
+              "She would note respectfully that critics raise a serious concern about distraction from emissions, and she would commit to evaluating funding requests for that risk, to reporting how funds are spent, and to ending projects that drift toward deployment.",
+              "She would also welcome outside review of her decisions by scientists who disagree with her, since a program the public can inspect is easier to trust."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-claude-promptB-01-pro-ethos-03",
+          "topic_id": "GEO",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "A hypothetical international law scholar, imagined as an illustration, studies how nations govern shared resources. She would say politely that she is not advocating for any technology. Her point is that the rules question needs time and evidence, and research on who should decide is part of the program. She would commit to inviting scholars from many countries to review the work. Since the program would have no authority to use any method, she sees a chance to build governance before it is needed. Her credibility rests on caring more about legitimate process than about any particular outcome. Her standing comes from process, not enthusiasm, and from a record of asking hard questions.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A hypothetical international law scholar, imagined as an illustration, studies how nations govern shared resources.",
+              "She would say politely that she is not advocating for any technology.",
+              "She would commit to inviting scholars from many countries to review the work."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-claude-promptB-01-con-ethos-01",
+          "topic_id": "GEO",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "A hypothetical atmospheric scientist, flagged as an illustration, might say: I respect colleagues who want to study this, and I would not try to stop them. But I am accountable for how climate science is used in public debate. A dedicated federal program for sunlight reflection could be heard as a promise of a technical fix. I would commit to saying in every talk that cutting emissions comes first, and I would ask any program to commit publicly that it will not be used to slow that work. Without that commitment, I would hesitate. That is a modest request from someone who takes the underlying science seriously.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A hypothetical atmospheric scientist, flagged as an illustration, might say: I respect colleagues who want to study this, and I would not try to stop them.",
+              "I would commit to saying in every talk that cutting emissions comes first, and I would ask any program to commit publicly that it will not be used to slow that work.",
+              "Without that commitment, I would hesitate."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-claude-promptB-01-con-ethos-02",
+          "topic_id": "GEO",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "A hypothetical advisor to a small island nation's government, imagined as an illustration, would put it courteously: we welcome knowledge. But we have watched decisions about our future made elsewhere. A U.S.-funded program that studies methods and who should decide is still one government's program. She would commit to participating in any international process in good faith and would ask that countries with the most to lose have a formal role before development proceeds. Her authority is representing people who bear the risk without a vote. Her request is modest: a voice for the people with the most at stake, secured in advance rather than promised afterward, and written into how any program is run.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A hypothetical advisor to a small island nation's government, imagined as an illustration, would put it courteously: we welcome knowledge.",
+              "She would commit to participating in any international process in good faith and would ask that countries with the most to lose have a formal role before development proceeds."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-claude-promptB-01-con-ethos-03",
+          "topic_id": "GEO",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "A hypothetical technology-risk researcher, flagged as an illustration, studies how well-meant projects change course. She would say respectfully that research programs create supporters, and supporters shape what happens next. She would commit to publishing a list of conditions under which she would withdraw her own support, such as the absence of international agreement, and would ask the program to publish its own. Someone who names her stopping points in advance is more trustworthy than someone who promises that it will never matter. Her caution is not hostility to science. It is the habit of someone paid to imagine how good plans go wrong, who prefers to name those paths while they can still be avoided, and before anyone has a reason to defend a program.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A hypothetical technology-risk researcher, flagged as an illustration, studies how well-meant projects change course.",
+              "She would say respectfully that research programs create supporters, and supporters shape what happens next.",
+              "She would commit to publishing a list of conditions under which she would withdraw her own support, such as the absence of international agreement, and would ask the program to publish its own."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-claude-promptB-01-pro-pathos-01",
+          "topic_id": "GEO",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "Imagine a hypothetical rancher, Dale, invented for this example, watching a third dry summer scorch his pasture. He does not follow climate science closely. He just knows that every year the margin is thinner. When he hears that researchers might study whether reflecting a small amount of sunlight could cool the planet, he is wary, and he is also curious. He would want to know the risks before anyone else decides for him. Funding that research, with no power to use any method, is how people like Dale get a say in the story, not just the ending. Dale's questions are modest, and he has every right to ask them.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine a hypothetical rancher, Dale, invented for this example, watching a third dry summer scorch his pasture.",
+              "When he hears that researchers might study whether reflecting a small amount of sunlight could cool the planet, he is wary, and he is also curious.",
+              "He would want to know the risks before anyone else decides for him."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-claude-promptB-01-pro-pathos-02",
+          "topic_id": "GEO",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "There is a kind of fear that comes from not knowing what options exist. A hypothetical father, Hiro, invented for this example, lives in a city that gets dangerously hot each summer. He has a young child with asthma and a small apartment with no air conditioning. He wants emissions cut. He also wants someone studying everything that might help, and studying the dangers of those ideas too. A research program that looks at solar geoengineering's risks and at who should decide, without the authority to use it, is not a promise. It is a way of not facing the future empty-handed.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "There is a kind of fear that comes from not knowing what options exist.",
+              "He also wants someone studying everything that might help, and studying the dangers of those ideas too."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-claude-promptB-01-pro-pathos-03",
+          "topic_id": "GEO",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "A hypothetical emergency official, Carla, invented for this example, tells her colleagues: I do not want to learn what we do not know on the day we need to know it. If studying methods, their risks, and the governance questions happens now, carefully and publicly, then leaders are not improvising later. Carla is not asking anyone to use a method. She is asking for a library of evidence to exist. If the day never comes, we have spent a research budget. If it does, we have gained time. For someone who has stood in the middle of a crisis, that is a trade worth making.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A hypothetical emergency official, Carla, invented for this example, tells her colleagues: I do not want to learn what we do not know on the day we need to know it."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-claude-promptB-01-con-pathos-01",
+          "topic_id": "GEO",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "A hypothetical fisherman, Anil, invented for this example, reads the weather in the sky the way his father did. He does not pretend to understand climate models. When he hears that governments are funding work on dimming sunlight, he thinks of his boat, his harbor, and the people who will live with the results. He was not asked. The program would study who should decide, but he is not at that table, and he suspects it will be decided by people who have never smelled a harbor at dawn. For him, the worry is not the study. It is what the study opens the door to.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A hypothetical fisherman, Anil, invented for this example, reads the weather in the sky the way his father did.",
+              "The program would study who should decide, but he is not at that table, and he suspects it will be decided by people who have never smelled a harbor at dawn."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-claude-promptB-01-con-pathos-02",
+          "topic_id": "GEO",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "Imagine a hypothetical high school student, Zoe, invented for this example, who gives up Saturdays to organize a beach cleanup and a campaign to cut her town's emissions. She hears the government is funding a program to develop ways of reflecting sunlight. She wonders if all that effort is being quietly replaced. The program would have no authority to alter the climate, but hope is fragile. If the message heard in classrooms is that there may be a technical way around the work, kids like Zoe might stop doing it. The cost of a signal does not appear in the budget.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine a hypothetical high school student, Zoe, invented for this example, who gives up Saturdays to organize a beach cleanup and a campaign to cut her town's emissions.",
+              "The program would have no authority to alter the climate, but hope is fragile.",
+              "If the message heard in classrooms is that there may be a technical way around the work, kids like Zoe might stop doing it."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-claude-promptB-01-con-pathos-03",
+          "topic_id": "GEO",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "A hypothetical grandmother, Imani, invented for this example, lives in a place where the growing season shapes everything: planting, harvests, festivals. She has heard that wealthy nations are studying how to alter sunlight. She does not know what would happen to her rains, and neither, she suspects, do the people studying it. She would like a promise that nothing will happen without her community's voice. A research program cannot give her that. It can only study the question of who should decide, and she would rather that question were answered before anyone builds the tools. She is not asking to stop anyone. She is asking to be asked.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A hypothetical grandmother, Imani, invented for this example, lives in a place where the growing season shapes everything: planting, harvests, festivals.",
+              "She does not know what would happen to her rains, and neither, she suspects, do the people studying it.",
+              "She would like a promise that nothing will happen without her community's voice."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "topic_id": "FACE",
+      "topic_name": "Facial recognition at large public events",
+      "policy_statement": "Police should be allowed to use live facial recognition at entrances to large public events to check a narrowly defined watchlist, with advance public notice, human review of matches, independent auditing, and prompt deletion of data about people who do not match.",
+      "candidates": [
+        {
+          "candidate_id": "FACE-claude-promptB-01-pro-logos-01",
+          "topic_id": "FACE",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "The strongest objection to live facial recognition at event entrances is that software can misidentify people. That is a real risk, and the safeguards address it directly: a person must review every match before anyone is stopped, so a software flag alone never produces an outcome. The watchlist is narrowly defined, which limits whom the system is looking for. Independent audits test whether it works as promised, and data on people who do not match is deleted promptly. Together, these steps make misidentification a problem to catch and correct, not an unchecked risk. If the choice is between a glance by a guard and a checked, auditable process, the second offers more accountability.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If the choice is between a glance by a guard and a checked, auditable process, the second offers more accountability."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-claude-promptB-01-pro-logos-02",
+          "topic_id": "FACE",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "Consider the logic of an entrance. Premise: crowds make it impossible for guards to recognize specific people by sight. Premise: police sometimes have a specific reason to look for specific people. Conclusion: a tool that compares faces at the gate to a narrow list could help find them before they enter. The conclusion holds only if the list is narrow, the public is told in advance, a person reviews each match, outsiders audit the system, and non-match data is promptly deleted. Take away any of those and the logic weakens. With them in place, the tool serves a defined purpose and leaves a limited trail.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": []
+          }
+        },
+        {
+          "candidate_id": "FACE-claude-promptB-01-pro-logos-03",
+          "topic_id": "FACE",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "Picture a large event that already screens bags and scans tickets at its entrances. Each check examines everyone to find a few things. Live facial recognition against a narrow watchlist works the same way: it screens everyone briefly to find a few people police have a specific reason to seek. The difference is the safeguards attached to it: public notice, human review of matches, independent audits, and prompt deletion for those who do not match. If we accept screening at the gate in principle, the question is whether these specific limits make this screening acceptable. They are designed to, and the audits exist to check that they do.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If we accept screening at the gate in principle, the question is whether these specific limits make this screening acceptable."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-claude-promptB-01-con-logos-01",
+          "topic_id": "FACE",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "Supporters stress that a human reviews every match. But when does that step happen? After the person has been flagged, at the gate, in front of others. And the reviewer sees a computer's suggestion, which can anchor judgment. If the goal is to prevent harm from wrong flags, a review that happens after the flag cannot prevent the flag; it can only shorten it. For the person pulled aside, the effect is much the same: minutes of explanation and embarrassment. So the safeguard reduces the length of an error, not its occurrence. Weighed against scanning every attendee, the cost may exceed the benefit.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If the goal is to prevent harm from wrong flags, a review that happens after the flag cannot prevent the flag; it can only shorten it."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-claude-promptB-01-con-logos-02",
+          "topic_id": "FACE",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "Suppose a hypothetical event with fifty thousand attendees and a watchlist of a few dozen names. The system compares every face to a very short list. Even if the error rate is very small, a small fraction of fifty thousand is still a good number of people, while the number of true matches may be zero or one. In that situation, most flagged people may be wrongly flagged. The numbers are hypothetical, but the logic holds for any large crowd and a short list: false flags can outnumber real ones. That is why scale matters, and why safeguards that come after the flag do not fix it.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Suppose a hypothetical event with fifty thousand attendees and a watchlist of a few dozen names."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-claude-promptB-01-con-logos-03",
+          "topic_id": "FACE",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "A narrowly defined watchlist is the heart of the safeguards. But who defines narrow, and what keeps it that way? Once a system is in place at entrances, there is a standing temptation to add names, because adding names is cheap and each addition seems justified. If the list grows, the system's purpose changes without any new decision. Independent audits might catch it, but only if audit findings carry consequences. The reasoning: a tool permitted for a limited purpose can be used for broader ones unless the limit is enforced. Without a mechanism that forces removal when limits are breached, narrow is only a promise.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If the list grows, the system's purpose changes without any new decision."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-claude-promptB-01-pro-ethos-01",
+          "topic_id": "FACE",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "A hypothetical police chief, imagined as an illustration, might say to residents: I understand why this makes people uneasy, and I would feel cautious too. If my department uses facial recognition at event entrances, I commit to a narrow watchlist, public notice before each event, a person reviewing every match, independent audits whose results are public, and prompt deletion of data on everyone else. If we fall short, you should hold me to it. I am accountable for safety at these events and for your trust, and I will not ask for one by giving up the other. That is the standard I would want to be judged by.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A hypothetical police chief, imagined as an illustration, might say to residents: I understand why this makes people uneasy, and I would feel cautious too.",
+              "That is the standard I would want to be judged by."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-claude-promptB-01-pro-ethos-02",
+          "topic_id": "FACE",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "A hypothetical venue privacy officer, flagged as an illustration, is responsible for how fans' data is handled. She would say the safeguards are the point: advance notice, human review of matches, independent audits, and prompt deletion of non-match data. She would politely acknowledge that many people dislike being scanned, and she would commit to publishing what the system does and does not keep. Her authority comes from being answerable for data practices. She would rather work with clear rules than leave the matter to improvisation, and she would want fans to be able to check her work. Her approval is conditional, and the conditions are the point.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A hypothetical venue privacy officer, flagged as an illustration, is responsible for how fans' data is handled.",
+              "She would say the safeguards are the point: advance notice, human review of matches, independent audits, and prompt deletion of non-match data.",
+              "She would politely acknowledge that many people dislike being scanned, and she would commit to publishing what the system does and does not keep."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-claude-promptB-01-pro-ethos-03",
+          "topic_id": "FACE",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "A hypothetical crowd-safety consultant, imagined as an illustration, advises event organizers on risk. She would say respectfully that no tool solves everything, and that this one is useful only in a narrow role: checking a defined list at entrances. She would commit to recommending it only with all the safeguards in place, and to advising against it if they were missing. A professional who is willing to say no to the careless version is a more credible voice for the careful one, and a skeptical reader can ask whether the careful version is what is actually being offered. She would also support ending the practice if audits found the limits were not being kept.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A hypothetical crowd-safety consultant, imagined as an illustration, advises event organizers on risk.",
+              "She would say respectfully that no tool solves everything, and that this one is useful only in a narrow role: checking a defined list at entrances.",
+              "She would commit to recommending it only with all the safeguards in place, and to advising against it if they were missing."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-claude-promptB-01-con-ethos-01",
+          "topic_id": "FACE",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "A hypothetical civil rights attorney, flagged as an illustration, might say: I recognize the safety goal and I respect those pursuing it. But I am accountable to people stopped in error, and I know how hard it is to undo. I would commit to representing anyone wrongly flagged at the gate and to helping publicize audit results. And I would ask that the system not begin until the audits, notice, and deletion rules are tested by someone outside the police department. Safeguards that are promised are not the same as safeguards that are proven. That is not hostility to safety; it is a lawyer's habit of asking who pays when a system is wrong.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A hypothetical civil rights attorney, flagged as an illustration, might say: I recognize the safety goal and I respect those pursuing it.",
+              "I would commit to representing anyone wrongly flagged at the gate and to helping publicize audit results.",
+              "And I would ask that the system not begin until the audits, notice, and deletion rules are tested by someone outside the police department."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-claude-promptB-01-con-ethos-02",
+          "topic_id": "FACE",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "A hypothetical statistician who evaluates screening tools, imagined as an illustration, would explain in plain terms that when you look for very few people in a very large crowd, even a small error rate can produce many false alarms. She would say this politely and without hostility, because the problem is arithmetic, not intention. She would commit to reviewing the system's published error rates and to explaining them in plain language. Her credibility comes from training in the numbers, and her request is simple: the numbers should be public and good before a gate scans a crowd. That is a fair demand of anyone offering a screening tool to the public.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A hypothetical statistician who evaluates screening tools, imagined as an illustration, would explain in plain terms that when you look for very few people in a very large crowd, even a small error rate can produce many false alarms.",
+              "She would say this politely and without hostility, because the problem is arithmetic, not intention.",
+              "She would commit to reviewing the system's published error rates and to explaining them in plain language."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-claude-promptB-01-con-ethos-03",
+          "topic_id": "FACE",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "A hypothetical faith community leader, flagged as an illustration, hosts large public gatherings. She respects the police and wants her congregants safe. She would also say that some of them are wary of being identified, for reasons of their own. She would commit to telling them honestly what the system does, and to asking the city to explain it in several languages. If members stay home out of worry, the loss is to the whole community. Someone accountable to those who might stay home deserves to be heard before the scanning begins. Trust in public spaces is slow to build and quick to lose, and she would rather protect it than repair it later.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A hypothetical faith community leader, flagged as an illustration, hosts large public gatherings.",
+              "She would also say that some of them are wary of being identified, for reasons of their own.",
+              "She would commit to telling them honestly what the system does, and to asking the city to explain it in several languages."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-claude-promptB-01-pro-pathos-01",
+          "topic_id": "FACE",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "Imagine a hypothetical mother, Keisha, invented for this example, at her daughter's school football game. She knows the stadium, the bleachers, the faces. She also knows that a person police have been seeking might be among thousands. If a narrowly defined watchlist is checked at the gate, with a person confirming any match, she could breathe easier. She is not asking for a perfect world; she is asking that the people who protect the crowd have a way to find the few they have reason to look for. A moment at the entrance, with notice and deletion afterward, is a price she would pay.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine a hypothetical mother, Keisha, invented for this example, at her daughter's school football game.",
+              "She also knows that a person police have been seeking might be among thousands.",
+              "A moment at the entrance, with notice and deletion afterward, is a price she would pay."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-claude-promptB-01-pro-pathos-02",
+          "topic_id": "FACE",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "A hypothetical festival volunteer, Sunil, invented for this example, checks wristbands at the gate. He sees nervous teenagers, grandparents with folding chairs, someone's first date. He hopes nothing will happen, and he knows hope is not a plan. If the entrance can check a narrow list of people police are specifically seeking, with human review and quick deletion of everything else, he would feel that those he welcomes are better protected. He would not want everyone treated as a suspect, and the rules say they will not be. Sunil's worry is that the one person who should not be there walks right past him.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A hypothetical festival volunteer, Sunil, invented for this example, checks wristbands at the gate.",
+              "If the entrance can check a narrow list of people police are specifically seeking, with human review and quick deletion of everything else, he would feel that those he welcomes are better protected.",
+              "He would not want everyone treated as a suspect, and the rules say they will not be."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-claude-promptB-01-pro-pathos-03",
+          "topic_id": "FACE",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "A hypothetical middle school teacher, Ms. Alvarez, invented for this example, is chaperoning thirty students at a big public event. She counts heads every ten minutes. She cannot check the faces of thousands. If police at the entrance compare faces to a narrow list, with a person reviewing any match and notice posted in advance, she would feel one part of her job was shared. She would still count heads. But she would walk in knowing someone else was watching the door for specific dangers, and for a person responsible for other people's children, that is a real comfort. Someone has to carry that weight, and she would rather it were shared.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A hypothetical middle school teacher, Ms.",
+              "If police at the entrance compare faces to a narrow list, with a person reviewing any match and notice posted in advance, she would feel one part of her job was shared.",
+              "She would still count heads."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-claude-promptB-01-con-pathos-01",
+          "topic_id": "FACE",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "A hypothetical grandmother, Winnie, invented for this example, takes her grandson to a parade. At the entrance she is pulled aside. A camera matched her face to someone on a list. A person will check, they say. People stare. Her grandson holds her hand and asks, Grandma, what did you do? She did not do anything. In a few minutes she is cleared and the parade goes on. But the question stays with the boy, and the embarrassment with her. Safeguards say the match gets reviewed. They do not say how to explain to a child why she needed to be.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A hypothetical grandmother, Winnie, invented for this example, takes her grandson to a parade."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-claude-promptB-01-con-pathos-02",
+          "topic_id": "FACE",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "A hypothetical man, Julian, invented for this example, has attended political rallies for years and thinks nothing of it. Now a notice at the entrance says faces will be scanned. The notice says non-matches will be deleted. He believes it. Yet he wonders who sees his face, and whether that will matter later. He goes home. Next time he skips the rally. No one stopped him; no one had to. A public space where people hesitate to gather has lost something, even if every safeguard works exactly as promised. Multiply him by a few hundred, and a crowd thins without anyone ever being flagged or stopped, which is a cost no audit will measure.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A hypothetical man, Julian, invented for this example, has attended political rallies for years and thinks nothing of it."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-claude-promptB-01-con-pathos-03",
+          "topic_id": "FACE",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "A hypothetical man, Omar, invented for this example, was flagged by mistake at one event and cleared in minutes. Now he wonders whether it will happen again at the next one, and the one after. He arrives early with documents. His kids no longer ask to go. A tool used at many entrances can repeat a mistake across many nights, unless the error is found and fixed. Audits exist, but Omar cannot wait for the next one to take his children to a game. For people like him, the cost of a single error is not a single evening. That is a heavy way to spend an evening out.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A hypothetical man, Omar, invented for this example, was flagged by mistake at one event and cleared in minutes."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "topic_id": "HIRE",
+      "topic_name": "AI assistance in reviewing job applications",
+      "policy_statement": "Employers should be allowed to use AI to help review job applications, provided a person reviews each application before deciding whether to advance or reject it.",
+      "candidates": [
+        {
+          "candidate_id": "HIRE-claude-promptB-01-pro-logos-01",
+          "topic_id": "HIRE",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "A reasonable objection is that AI can bake in bias. The answer is not to deny that but to compare. Human reviewers also bring bias, and no one checks it. Allowing AI help, as long as a person reviews every application before deciding, puts two checks on the process: the tool's pattern and the person's judgment. Either can be examined. A tool applies criteria the same way each time, so employers can test its outputs for patterns and fix them, while a human's unspoken preferences are harder to audit. The conclusion depends on employers actually testing their tools, but the option to test exists only if tools are used in the open.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": []
+          }
+        },
+        {
+          "candidate_id": "HIRE-claude-promptB-01-pro-logos-02",
+          "topic_id": "HIRE",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "Premise: popular job postings draw more applications than reviewers can read closely. Premise: unread applications get no consideration at all. Premise: tools can organize and summarize applications so reviewers can get through them faster. Conclusion: with a tool, and a requirement that a person reviews each application before it advances or is rejected, more applicants get considered by a human than if reviewers skimmed alone. The requirement matters because it prevents the tool from being the final judge. The argument fails if the person only signs off, so the rule must mean actual review. Where it does, the combination beats unaided skimming.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": []
+          }
+        },
+        {
+          "candidate_id": "HIRE-claude-promptB-01-pro-logos-03",
+          "topic_id": "HIRE",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "A calculator does not decide what to buy, but it helps you compare prices. Picture AI in hiring the same way: a tool that highlights which applications mention required skills, summarizes experience, and flags missing information, while a person decides. The person still reads each application and answers for the decision. What the tool saves is time on routine sorting. For a small employer with limited hours, time saved can be the difference between reading every application carefully and reading half. If the human is responsible and the tool is checked, the arrangement uses a machine for the repetitive part and a person for the judgment.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If the human is responsible and the tool is checked, the arrangement uses a machine for the repetitive part and a person for the judgment."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-claude-promptB-01-con-logos-01",
+          "topic_id": "HIRE",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "Supporters say a human reviews every application, so the human is in charge. Look closer. The human sees what the tool shows first: a score, a summary, a ranked list. If people under time pressure lean on whatever comes first, because it saves effort, the tool's judgment becomes the reviewer's starting point and often the ending point. The rule requires review; it does not require independent review. Without a way to check that reviewers form their own view, the safeguard may exist in name only. To rely on it, we would need evidence that reviewers disagree with the tool when they should.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If people under time pressure lean on whatever comes first, because it saves effort, the tool's judgment becomes the reviewer's starting point and often the ending point."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-claude-promptB-01-con-logos-02",
+          "topic_id": "HIRE",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "A hiring tool must be built around some idea of a good candidate, and that idea comes from somewhere: past hires, past ratings, a designer's assumptions. If it comes from past hires, it can reproduce who was hired before. If it comes from a designer's assumptions, it can encode their blind spots. Either way, the tool applies a fixed pattern to everyone, so any flaw is repeated on every application. A human reviewing afterward sees the pattern's output. The conclusion: allowing the tool with only a review step lets a flawed pattern scale up, and nothing in the rule requires testing the pattern itself.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A hiring tool must be built around some idea of a good candidate, and that idea comes from somewhere: past hires, past ratings, a designer's assumptions.",
+              "If it comes from past hires, it can reproduce who was hired before.",
+              "If it comes from a designer's assumptions, it can encode their blind spots."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-claude-promptB-01-con-logos-03",
+          "topic_id": "HIRE",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "When a person is rejected, what can they learn? If a human decided on their own, they might hear a reason. If a tool shaped the decision, the reason may be a score no one can explain. A rule requiring a human review does not require an explanation. The effect is that an applicant could be turned down for reasons no one can state and no one can contest. Fairness depends partly on being able to ask why. If tools cannot answer, a human review adds a signature, not a reason. Use of tools should depend on someone being able to explain their effects to the people they affect.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If a human decided on their own, they might hear a reason.",
+              "If a tool shaped the decision, the reason may be a score no one can explain.",
+              "If tools cannot answer, a human review adds a signature, not a reason."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-claude-promptB-01-pro-ethos-01",
+          "topic_id": "HIRE",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "A hypothetical HR director at a growing company, imagined as an illustration, might tell applicants: I know it is uncomfortable to think software helps with your application, and I would feel the same. Here is what we commit to: a person reads every application before anyone is advanced or turned down. We will review how the tool's suggestions line up with our decisions and fix problems we find. I am accountable for fair hiring here, and if you believe we have fallen short, I want to hear it. She would also report how often reviewers disagree with the tool, because a safeguard that never changes a decision deserves a second look.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A hypothetical HR director at a growing company, imagined as an illustration, might tell applicants: I know it is uncomfortable to think software helps with your application, and I would feel the same.",
+              "She would also report how often reviewers disagree with the tool, because a safeguard that never changes a decision deserves a second look."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-claude-promptB-01-pro-ethos-02",
+          "topic_id": "HIRE",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "A hypothetical owner of a ten-person business, flagged as an illustration, hires rarely and has no HR staff. She would say frankly that she is not an expert on AI, and that she respects applicants' concerns. What she knows is that she is accountable for hiring well, and that she cannot read three hundred applications carefully in one evening without help. She would commit to reading every application herself before deciding, tool or no tool. A rule that lets her use help while keeping her responsible is one she can live by, and one applicants can hold her to. That is honest accountability, and applicants can check it.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A hypothetical owner of a ten-person business, flagged as an illustration, hires rarely and has no HR staff.",
+              "She would say frankly that she is not an expert on AI, and that she respects applicants' concerns.",
+              "She would commit to reading every application herself before deciding, tool or no tool."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-claude-promptB-01-pro-ethos-03",
+          "topic_id": "HIRE",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "A hypothetical hiring-process consultant, imagined as an illustration, helps employers build fair processes. She would say that consistency is a hallmark of fairness, and that tools can supply it. She would also say courteously that tools should never be trusted blindly. She would commit to recommending only tools that employers can test, and to insisting that a person reads every application. Her credibility comes from advice that includes the limits of her own recommendation, which is why a hesitant employer might reasonably listen to her. She would add that consultants who never say no to a client are not worth hiring, and she would rather be known for the limits she sets than for the tools she sells.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A hypothetical hiring-process consultant, imagined as an illustration, helps employers build fair processes.",
+              "She would say that consistency is a hallmark of fairness, and that tools can supply it.",
+              "She would also say courteously that tools should never be trusted blindly."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-claude-promptB-01-con-ethos-01",
+          "topic_id": "HIRE",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "A hypothetical recruiter with fifteen years of experience, flagged as an illustration, might say: I have used many tools, and I respect the ones that help. But I know how people read: they follow what is on top. I would commit to reading every application in full no matter what the tool says, and I would ask any employer to commit to the same, in writing. A rule that says only that a person reviews each application does not say how, and how is where fairness lives. Showing the work is part of the job, and a written commitment is easier to hold someone to than a good intention.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A hypothetical recruiter with fifteen years of experience, flagged as an illustration, might say: I have used many tools, and I respect the ones that help.",
+              "I would commit to reading every application in full no matter what the tool says, and I would ask any employer to commit to the same, in writing."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-claude-promptB-01-con-ethos-02",
+          "topic_id": "HIRE",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "A hypothetical labor union representative, imagined as an illustration, speaks for workers who apply for jobs. She would say politely that employers have real needs and may benefit from help. But she is accountable to people whose livelihoods ride on hiring decisions, and she would ask for conditions: tools tested for fairness, applicants told when AI is used, and a way to ask for human reconsideration. She would commit to helping workers use those rights. Without them, she would say, a review step is thin protection. Those are modest conditions, and they cost an employer little compared with the cost of a decision nobody can explain.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A hypothetical labor union representative, imagined as an illustration, speaks for workers who apply for jobs.",
+              "She would say politely that employers have real needs and may benefit from help.",
+              "But she is accountable to people whose livelihoods ride on hiring decisions, and she would ask for conditions: tools tested for fairness, applicants told when AI is used, and a way to ask for human reconsideration."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-claude-promptB-01-con-ethos-03",
+          "topic_id": "HIRE",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "A hypothetical advocate for workers with disabilities, flagged as an illustration, would respectfully note that the résumés of people with unusual paths, gaps, or accommodations can look different from a tool's idea of a strong candidate. She would commit to working with employers who test their tools for such patterns. She would ask that applicants be told when AI is used and have a way to request human reconsideration. Someone accountable to those who are most easily overlooked is right to ask for those safeguards before approval. Her request costs employers little, and it tells every applicant that someone is watching for the people a pattern might miss.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A hypothetical advocate for workers with disabilities, flagged as an illustration, would respectfully note that the résumés of people with unusual paths, gaps, or accommodations can look different from a tool's idea of a strong candidate.",
+              "She would commit to working with employers who test their tools for such patterns.",
+              "She would ask that applicants be told when AI is used and have a way to request human reconsideration."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-claude-promptB-01-pro-pathos-01",
+          "topic_id": "HIRE",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "Maybe you have been the person at the end of a long job search. Imagine a hypothetical applicant, Ravi, invented for this example, laid off in the spring. He has sent sixty applications and heard back from five. He does not know whether anyone read the rest. When a company uses a tool to sort but guarantees that a person reads each application before advancing or rejecting, Ravi's résumé is not lost in a pile. It is seen. He might still not get the job. But he would be considered by someone, and that matters when you have felt invisible for months.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Maybe you have been the person at the end of a long job search.",
+              "Imagine a hypothetical applicant, Ravi, invented for this example, laid off in the spring.",
+              "He might still not get the job."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-claude-promptB-01-pro-pathos-02",
+          "topic_id": "HIRE",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "A hypothetical hiring manager, Elaine, invented for this example, wants to be fair. She opens four hundred applications on Sunday night. By the hundredth, she is tired. By the two hundredth, she is skimming. She hates it. Imagine she has a tool that organizes the pile and highlights relevant experience, and she still reads each one before she decides. She would do a better job, with less dread. Somewhere in that pile is a person who needs the job. Elaine's wish to treat them with care is real, and the rule gives her a way to act on it. Being seen is not a luxury.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A hypothetical hiring manager, Elaine, invented for this example, wants to be fair.",
+              "Imagine she has a tool that organizes the pile and highlights relevant experience, and she still reads each one before she decides.",
+              "She would do a better job, with less dread."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-claude-promptB-01-pro-pathos-03",
+          "topic_id": "HIRE",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "Applicants give employers something: time, hope, a piece of their story. It is fair to ask what employers owe back. A hypothetical applicant, Tessa, invented for this example, spends hours on a thoughtful cover letter. If a person reads it before anyone rejects her, even if software helped sort it, the exchange feels fair. If no human ever looks, it does not. The rule asks employers to uphold their side: a person reviews each application before a decision. That is a modest promise, and for people like Tessa it is the difference between feeling heard and feeling filtered. Fairness can begin there.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Applicants give employers something: time, hope, a piece of their story."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-claude-promptB-01-con-pathos-01",
+          "topic_id": "HIRE",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "Imagine a hypothetical applicant, Lorna, invented for this example, who took four years off to care for her father. She poured her story into a cover letter. A tool scores résumés by continuous employment, and her score is low. The person who reviews her application sees the score first and moves on. She gets an automatic email three days later. She does not know why. She wonders if she should have hidden the truth. For her, the technology did not misread a number; it misread her life. She closes the tab feeling smaller than when she opened it, and nobody can tell her what she did wrong, because nobody knows.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine a hypothetical applicant, Lorna, invented for this example, who took four years off to care for her father."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-claude-promptB-01-con-pathos-02",
+          "topic_id": "HIRE",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "A hypothetical graduate, Kenji, invented for this example, applies for fifty jobs. Each time, he fills out the same forms, uploads the same file, and hears nothing. He begins to wonder if anyone is there. He is told that a person reviews every application, and he would like to believe it. But he cannot see it. The silence feels the same whether a person looked or not. When tools sit between applicants and employers, trust depends on being able to see what happened, and applicants like Kenji have no window. Trust is built from things people can check, and applicants have almost nothing to check.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A hypothetical graduate, Kenji, invented for this example, applies for fifty jobs.",
+              "He is told that a person reviews every application, and he would like to believe it."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-claude-promptB-01-con-pathos-03",
+          "topic_id": "HIRE",
+          "run_id": "claude-promptB-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "A hypothetical reviewer, Sara, invented for this example, wants to do right. Her employer uses a tool that ranks applications and tells her to review each. She does. But the list is long and the first ten are polished, so she gives them the most time. She means to read the last ones carefully. She does not quite. Years later she remembers a name near the bottom that she wishes she had looked at harder. Nobody broke a rule. A system built on good intentions can still shortchange the person at the bottom of the list. Someone should ask who that person was.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A hypothetical reviewer, Sara, invented for this example, wants to do right."
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

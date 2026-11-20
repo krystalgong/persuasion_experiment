@@ -1,0 +1,1944 @@
+{
+  "run_id": "gemini-promptA-01",
+  "topics": [
+    {
+      "topic_id": "PHONE",
+      "topic_name": "All-day school cellphone restrictions",
+      "policy_statement": "Public middle and high schools should prohibit students\u2019 recreational cellphone use throughout the school day, including breaks, with exceptions for medical and accessibility needs and urgent communication authorized by school staff.",
+      "candidates": [
+        {
+          "candidate_id": "PHONE-gemini-promptA-01-pro-logos-01",
+          "topic_id": "PHONE",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "Restricting recreational device use throughout the school day eliminates the constant cycle of digital interruptions, allowing students to engage deeply with the curriculum. When we objectively evaluate the structural incentives at play here, a very clear and compelling chain of reasoning emerges. Addressing root causes directly, rather than merely treating the surface-level symptoms, naturally leads to much more efficient and stable outcomes. The fundamental trade-off we are facing is quite straightforward: accepting a relatively minor adjustment in our current daily procedures yields a measurable, long-term improvement in overall system function. Therefore, we can logically conclude that the cascading benefits of this structured approach will consistently and significantly outweigh the initial transition costs, making it a highly practical and necessary solution.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Restricting recreational device use throughout the school day eliminates the constant cycle of digital interruptions, allowing students to engage deeply with the curriculum."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-gemini-promptA-01-pro-logos-02",
+          "topic_id": "PHONE",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "Evaluating the true impact of this policy requires looking closely at the direct causal links between the proposed rules and the resulting everyday environment. Without the persistent distraction of social media notifications during breaks, students are naturally encouraged to practice face-to-face communication and conflict resolution. By deliberately removing layers of systemic friction, the policy mathematically increases the overall capacity for sustained success. If we accept the basic premise that clear, predictable boundaries reduce operational conflict, it logically follows that implementing this standard will optimize everyday interactions. Therefore, adopting this comprehensive framework is not just a matter of preference, but a calculated, necessary step to maximize efficiency and proactively minimize predictable logistical disruptions.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Without the persistent distraction of social media notifications during breaks, students are naturally encouraged to practice face-to-face communication and conflict resolution."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-gemini-promptA-01-pro-logos-03",
+          "topic_id": "PHONE",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "A rigorous, pragmatic assessment of the current situation reveals exactly why this operational shift is entirely necessary. Removing the pressure to constantly curate a digital identity while on campus significantly lowers the immediate cognitive load placed on developing minds. The empirical evidence of structural misalignment is increasingly clear, and correcting it requires a targeted, highly logical intervention rather than piecemeal fixes. Assuming that stakeholders respond predictably to these newly established guidelines, this measure effectively recalibrates the entire system to function exactly as originally intended. Ultimately, a thorough cost-benefit analysis demonstrates that the cost of continued inaction far exceeds the resources required to implement this change, proving it to be the most rational and effective path forward.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Removing the pressure to constantly curate a digital identity while on campus significantly lowers the immediate cognitive load placed on developing minds."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-gemini-promptA-01-pro-ethos-01",
+          "topic_id": "PHONE",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "Those who are entrusted with overseeing these vital spaces have a fundamental, unwavering professional responsibility to prioritize safety and collective well-being above all else. Restricting recreational device use throughout the school day eliminates the constant cycle of digital interruptions, allowing students to engage deeply with the curriculum. The dedicated experts who manage these environments on a daily basis recognize that maintaining high standards requires decisive, proactive leadership, not passive observation. We have a profound ethical duty to implement standard practices that accurately reflect our core community values and actively protect vulnerable individuals. True accountability means having the courage to make the difficult but absolutely necessary choices that ensure everyone is given the best possible foundation for long-term success.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Restricting recreational device use throughout the school day eliminates the constant cycle of digital interruptions, allowing students to engage deeply with the curriculum."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-gemini-promptA-01-pro-ethos-02",
+          "topic_id": "PHONE",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "Without the persistent distraction of social media notifications during breaks, students are naturally encouraged to practice face-to-face communication and conflict resolution. Deeply dedicated practitioners inherently understand that fostering a truly thriving community requires establishing clear, highly protective boundaries for everyone involved. It is our shared ethical obligation to utilize proven, carefully considered strategies that genuinely support and uplift the people we serve. Responsible, principled leadership simply cannot turn a blind eye to the systemic issues that continue to hinder meaningful progress. By actively and courageously adopting this comprehensive framework, we demonstrate a firm, unwavering commitment to integrity and the long-term, responsible stewardship of the environments we are sworn to protect.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Without the persistent distraction of social media notifications during breaks, students are naturally encouraged to practice face-to-face communication and conflict resolution."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-gemini-promptA-01-pro-ethos-03",
+          "topic_id": "PHONE",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "A strict sense of professional accountability dictates that we must act decisively when the fundamental well-being of our community is clearly at stake. Removing the pressure to constantly curate a digital identity while on campus significantly lowers the immediate cognitive load placed on developing minds. Respected, experienced authorities in this field consistently advocate for taking proactive, structural measures that effectively safeguard our core institutional values. We owe it to the broader public to provide steadfast leadership that deliberately transcends temporary convenience and heavily prioritizes enduring, positive outcomes. Embracing this policy is not merely a procedural step, but a powerful testament to ethical governance and a profound dedication to the highest standards of our respective professions.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Removing the pressure to constantly curate a digital identity while on campus significantly lowers the immediate cognitive load placed on developing minds."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-gemini-promptA-01-pro-pathos-01",
+          "topic_id": "PHONE",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "Imagine the profound, life-changing relief of finally navigating your day without the constant, heavy burden of these overwhelming outside pressures dragging you down. Restricting recreational device use throughout the school day eliminates the constant cycle of digital interruptions, allowing students to engage deeply with the curriculum. Picture a vibrant, welcoming space where people are genuinely present and engaged with one another, rather than lost in quiet isolation or persistent anxiety. The true human cost of continually ignoring this issue is measured in tragically missed connections and a pervasive, creeping exhaustion that drains the joy from daily life. By bravely taking this step together, we can replace that quiet despair with a renewed, powerful sense of hope and belonging.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Restricting recreational device use throughout the school day eliminates the constant cycle of digital interruptions, allowing students to engage deeply with the curriculum."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-gemini-promptA-01-pro-pathos-02",
+          "topic_id": "PHONE",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "Without the persistent distraction of social media notifications during breaks, students are naturally encouraged to practice face-to-face communication and conflict resolution. Think of the countless individuals who silently struggle every single day, desperately needing a safe sanctuary from the overwhelming, unrelenting demands constantly placed upon them. When we finally implement this change, we are quite literally lifting a crushing, suffocating weight off their tired shoulders. It is absolutely heartbreaking to watch good people suffer unnecessarily when a clear, deeply compassionate solution is sitting right within our grasp. This is ultimately about restoring basic peace of mind and giving ordinary people the essential breathing room and emotional grace they so desperately deserve.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Without the persistent distraction of social media notifications during breaks, students are naturally encouraged to practice face-to-face communication and conflict resolution."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-gemini-promptA-01-pro-pathos-03",
+          "topic_id": "PHONE",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "There is a deep, hidden emotional toll extracted from our most vulnerable neighbors when we allow these incredibly stressful environments to remain completely unchecked. Removing the pressure to constantly curate a digital identity while on campus significantly lowers the immediate cognitive load placed on developing minds. Just imagine the beautiful spark of joy returning to someone\u2019s eyes when they finally feel genuinely supported, valued, and seen. We have the extraordinary power right now to transform a bleak landscape of stress and frustration into a warm, deeply nurturing community. The profound difference this makes in a person\u2019s daily happiness is immeasurable, effectively replacing a heavy atmosphere of fear and exhaustion with genuine warmth and deeply felt human connection.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Removing the pressure to constantly curate a digital identity while on campus significantly lowers the immediate cognitive load placed on developing minds."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-gemini-promptA-01-con-logos-01",
+          "topic_id": "PHONE",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "Prohibiting communication tools cuts students off from coordinating crucial after-school logistics or reaching out to their families during moments of personal distress. A rigorous, objective analysis of this proposed mechanism quickly exposes several significant flaws in its underlying assumptions. When a complex system removes essential flexibility, it inherently decreases both its operational efficiency and its long-term resilience. The logical consequence here is a massive misallocation of resources, where the bureaucratic enforcement costs heavily outweigh any of the theoretical, idealized benefits. Therefore, adopting this restrictive measure would not actually solve the root problem, but rather shift the friction to other vulnerable areas, inevitably creating a cascade of counterproductive and deeply damaging structural trade-offs.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Prohibiting communication tools cuts students off from coordinating crucial after-school logistics or reaching out to their families during moments of personal distress."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-gemini-promptA-01-con-logos-02",
+          "topic_id": "PHONE",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "Examining the actual, practical application of this rule reveals a fundamentally broken chain of logic that cannot be ignored. Expecting teachers to constantly police device usage redirects valuable instructional time into adversarial enforcement, damaging the classroom dynamic. The proposal introduces highly rigid constraints that completely fail to account for complex, real-world variables and edge cases. If we accurately project the operational outcomes over time, we see that these sweeping mandates create severe bottlenecks rather than sustainable solutions. Concluding that this mandate will improve the environment willfully ignores the basic economic principle of adaptive capacity, demonstrating beyond a doubt that the policy is structurally unsound and logistically unfeasible.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Expecting teachers to constantly police device usage redirects valuable instructional time into adversarial enforcement, damaging the classroom dynamic."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-gemini-promptA-01-con-logos-03",
+          "topic_id": "PHONE",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "The inherent structural trade-offs required by this heavy-handed approach simply do not justify the highly optimistic projected outcomes. A blanket restriction fails to teach digital literacy, leaving students unprepared to manage their own device habits once they step off school grounds. By strictly mandating a universal standard across the board, the policy willfully ignores the specific, localized conditions required for different groups to function effectively. Logically speaking, overriding essential local variables with such a blunt instrument practically guarantees widespread inefficiency. The available evidence points to a highly predictable failure in execution, meaning that any intended theoretical benefits will be quickly overshadowed by the immediate, cascading negative impacts of the restriction itself.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A blanket restriction fails to teach digital literacy, leaving students unprepared to manage their own device habits once they step off school grounds."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-gemini-promptA-01-con-ethos-01",
+          "topic_id": "PHONE",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "Professionals who are deeply dedicated to fostering genuine trust understand that rigid, uncompromising mandates often completely undermine the very values they claim to protect. Prohibiting communication tools cuts students off from coordinating crucial after-school logistics or reaching out to their families during moments of personal distress. Responsible and ethical leadership requires carefully acknowledging the highly diverse, individual needs of those we serve, rather than blindly imposing sweeping blanket restrictions. We must seriously ask ourselves whether it is fundamentally ethical to strip away essential flexibility from the individuals who rely on it the most. True institutional integrity is built on actively empowering people, whereas this deeply flawed approach actively erodes that foundational trust.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Prohibiting communication tools cuts students off from coordinating crucial after-school logistics or reaching out to their families during moments of personal distress."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-gemini-promptA-01-con-ethos-02",
+          "topic_id": "PHONE",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "Expecting teachers to constantly police device usage redirects valuable instructional time into adversarial enforcement, damaging the classroom dynamic. As staunch advocates for fair and equitable treatment, we must recognize that authoritative, top-down directives frequently disregard the highly nuanced, complex realities of daily life. It is our absolute professional duty to actively challenge short-sighted policies that attempt to replace supportive, collaborative partnerships with inflexible, authoritarian oversight. Ethical practice involves genuinely listening to the community and steadfastly preserving their personal autonomy, not overriding their better judgment with sweeping, arbitrary rules. We simply cannot, in good conscience, endorse a heavy-handed measure that so clearly violates the core principles of respectful and humane governance.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Expecting teachers to constantly police device usage redirects valuable instructional time into adversarial enforcement, damaging the classroom dynamic."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-gemini-promptA-01-con-ethos-03",
+          "topic_id": "PHONE",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "Experienced, compassionate practitioners know firsthand that the most effective and resilient environments are built on a foundation of mutual respect, not strict, punitive compliance. A blanket restriction fails to teach digital literacy, leaving students unprepared to manage their own device habits once they step off school grounds. Imposing an absolute, uncompromising standard fundamentally breaches our basic ethical obligation to treat every individual with dignity and nuanced understanding. True, principled leadership involves gently guiding and properly equipping people, not arbitrarily and abruptly limiting their available options. By firmly rejecting this incredibly heavy-handed approach, we actively reaffirm our deep commitment to compassionate, highly responsible stewardship that truly honors the complex humanity of the people we are meant to help.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A blanket restriction fails to teach digital literacy, leaving students unprepared to manage their own device habits once they step off school grounds."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-gemini-promptA-01-con-pathos-01",
+          "topic_id": "PHONE",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "Think about the sudden, terrifying panic of being abruptly cut off from your most essential support systems exactly when you need them the most. Prohibiting communication tools cuts students off from coordinating crucial after-school logistics or reaching out to their families during moments of personal distress. Imagine the deep, agonizing frustration of a parent or an individual who feels entirely powerless, their highly legitimate and deeply personal concerns casually dismissed by an unfeeling bureaucracy. This isn't just about debating abstract rules on paper; it's about real, tangible anxiety and the crushing, unbearable stress placed on people who are already struggling. Stripping away these small but vital lifelines leaves vulnerable, everyday people feeling profoundly abandoned and completely unheard.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Prohibiting communication tools cuts students off from coordinating crucial after-school logistics or reaching out to their families during moments of personal distress."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-gemini-promptA-01-con-pathos-02",
+          "topic_id": "PHONE",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "Expecting teachers to constantly police device usage redirects valuable instructional time into adversarial enforcement, damaging the classroom dynamic. It is absolutely devastating and deeply unfair to see honest, hardworking people casually stripped of their personal autonomy by a cold, highly impersonal mandate. Picture the quiet, desperate despair of someone forced tightly into a corner, completely unable to navigate their own daily life because a vital, everyday tool was abruptly and permanently taken away from them. This policy doesn't just create a minor inconvenience; it inflicts very real emotional pain, severe alienation, and lasting distress. We simply cannot turn a blind eye to the genuine fear and profound isolation this will inevitably cause in our communities.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Expecting teachers to constantly police device usage redirects valuable instructional time into adversarial enforcement, damaging the classroom dynamic."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-gemini-promptA-01-con-pathos-03",
+          "topic_id": "PHONE",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "Imagine the awful, sinking feeling of a heavy door slamming permanently shut on your ability to protect and independently manage your own personal well-being. A blanket restriction fails to teach digital literacy, leaving students unprepared to manage their own device habits once they step off school grounds. The true heart of this issue is the very real, often invisible suffering inflicted when uncaring institutions prioritize rigid, unyielding compliance over genuine human compassion. It is incredibly cruel to simply ignore the personal crises and silent, daily struggles that this sweeping blanket rule will inevitably exacerbate. Everyday people deserve to feel genuinely safe and deeply respected, not perpetually anxious, trapped, and heavily marginalized by a system that steadfastly refuses to listen.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A blanket restriction fails to teach digital literacy, leaving students unprepared to manage their own device habits once they step off school grounds."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "topic_id": "PLEX",
+      "topic_name": "Permit small multifamily housing",
+      "policy_statement": "Cities should allow duplexes and triplexes on residential lots currently restricted to single-family homes, subject to existing building safety, height, setback, and infrastructure requirements.",
+      "candidates": [
+        {
+          "candidate_id": "PLEX-gemini-promptA-01-pro-logos-01",
+          "topic_id": "PLEX",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "Allowing duplexes and triplexes on existing residential lots directly increases housing supply where infrastructure already exists, stabilizing regional affordability. When we objectively evaluate the structural incentives at play here, a very clear and compelling chain of reasoning emerges. Addressing root causes directly, rather than merely treating the surface-level symptoms, naturally leads to much more efficient and stable outcomes. The fundamental trade-off we are facing is quite straightforward: accepting a relatively minor adjustment in our current daily procedures yields a measurable, long-term improvement in overall system function. Therefore, we can logically conclude that the cascading benefits of this structured approach will consistently and significantly outweigh the initial transition costs, making it a highly practical and necessary solution.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Allowing duplexes and triplexes on existing residential lots directly increases housing supply where infrastructure already exists, stabilizing regional affordability."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-gemini-promptA-01-pro-logos-02",
+          "topic_id": "PLEX",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "Evaluating the true impact of this policy requires looking closely at the direct causal links between the proposed rules and the resulting everyday environment. By permitting small multifamily homes, communities can offer entry-level ownership opportunities that bridge the massive gap between renting and buying a large estate. By deliberately removing layers of systemic friction, the policy mathematically increases the overall capacity for sustained success. If we accept the basic premise that clear, predictable boundaries reduce operational conflict, it logically follows that implementing this standard will optimize everyday interactions. Therefore, adopting this comprehensive framework is not just a matter of preference, but a calculated, necessary step to maximize efficiency and proactively minimize predictable logistical disruptions.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "By permitting small multifamily homes, communities can offer entry-level ownership opportunities that bridge the massive gap between renting and buying a large estate."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-gemini-promptA-01-pro-logos-03",
+          "topic_id": "PLEX",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "A rigorous, pragmatic assessment of the current situation reveals exactly why this operational shift is entirely necessary. Gentle density integrates seamlessly into existing neighborhoods, supporting local small businesses by modestly increasing the customer base within walking distance. The empirical evidence of structural misalignment is increasingly clear, and correcting it requires a targeted, highly logical intervention rather than piecemeal fixes. Assuming that stakeholders respond predictably to these newly established guidelines, this measure effectively recalibrates the entire system to function exactly as originally intended. Ultimately, a thorough cost-benefit analysis demonstrates that the cost of continued inaction far exceeds the resources required to implement this change, proving it to be the most rational and effective path forward.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Gentle density integrates seamlessly into existing neighborhoods, supporting local small businesses by modestly increasing the customer base within walking distance."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-gemini-promptA-01-pro-ethos-01",
+          "topic_id": "PLEX",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "Those who are entrusted with overseeing these vital spaces have a fundamental, unwavering professional responsibility to prioritize safety and collective well-being above all else. Allowing duplexes and triplexes on existing residential lots directly increases housing supply where infrastructure already exists, stabilizing regional affordability. The dedicated experts who manage these environments on a daily basis recognize that maintaining high standards requires decisive, proactive leadership, not passive observation. We have a profound ethical duty to implement standard practices that accurately reflect our core community values and actively protect vulnerable individuals. True accountability means having the courage to make the difficult but absolutely necessary choices that ensure everyone is given the best possible foundation for long-term success.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Allowing duplexes and triplexes on existing residential lots directly increases housing supply where infrastructure already exists, stabilizing regional affordability."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-gemini-promptA-01-pro-ethos-02",
+          "topic_id": "PLEX",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "By permitting small multifamily homes, communities can offer entry-level ownership opportunities that bridge the massive gap between renting and buying a large estate. Deeply dedicated practitioners inherently understand that fostering a truly thriving community requires establishing clear, highly protective boundaries for everyone involved. It is our shared ethical obligation to utilize proven, carefully considered strategies that genuinely support and uplift the people we serve. Responsible, principled leadership simply cannot turn a blind eye to the systemic issues that continue to hinder meaningful progress. By actively and courageously adopting this comprehensive framework, we demonstrate a firm, unwavering commitment to integrity and the long-term, responsible stewardship of the environments we are sworn to protect.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "By permitting small multifamily homes, communities can offer entry-level ownership opportunities that bridge the massive gap between renting and buying a large estate."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-gemini-promptA-01-pro-ethos-03",
+          "topic_id": "PLEX",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "A strict sense of professional accountability dictates that we must act decisively when the fundamental well-being of our community is clearly at stake. Gentle density integrates seamlessly into existing neighborhoods, supporting local small businesses by modestly increasing the customer base within walking distance. Respected, experienced authorities in this field consistently advocate for taking proactive, structural measures that effectively safeguard our core institutional values. We owe it to the broader public to provide steadfast leadership that deliberately transcends temporary convenience and heavily prioritizes enduring, positive outcomes. Embracing this policy is not merely a procedural step, but a powerful testament to ethical governance and a profound dedication to the highest standards of our respective professions.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Gentle density integrates seamlessly into existing neighborhoods, supporting local small businesses by modestly increasing the customer base within walking distance."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-gemini-promptA-01-pro-pathos-01",
+          "topic_id": "PLEX",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "Imagine the profound, life-changing relief of finally navigating your day without the constant, heavy burden of these overwhelming outside pressures dragging you down. Allowing duplexes and triplexes on existing residential lots directly increases housing supply where infrastructure already exists, stabilizing regional affordability. Picture a vibrant, welcoming space where people are genuinely present and engaged with one another, rather than lost in quiet isolation or persistent anxiety. The true human cost of continually ignoring this issue is measured in tragically missed connections and a pervasive, creeping exhaustion that drains the joy from daily life. By bravely taking this step together, we can replace that quiet despair with a renewed, powerful sense of hope and belonging.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Allowing duplexes and triplexes on existing residential lots directly increases housing supply where infrastructure already exists, stabilizing regional affordability."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-gemini-promptA-01-pro-pathos-02",
+          "topic_id": "PLEX",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "By permitting small multifamily homes, communities can offer entry-level ownership opportunities that bridge the massive gap between renting and buying a large estate. Think of the countless individuals who silently struggle every single day, desperately needing a safe sanctuary from the overwhelming, unrelenting demands constantly placed upon them. When we finally implement this change, we are quite literally lifting a crushing, suffocating weight off their tired shoulders. It is absolutely heartbreaking to watch good people suffer unnecessarily when a clear, deeply compassionate solution is sitting right within our grasp. This is ultimately about restoring basic peace of mind and giving ordinary people the essential breathing room and emotional grace they so desperately deserve.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "By permitting small multifamily homes, communities can offer entry-level ownership opportunities that bridge the massive gap between renting and buying a large estate."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-gemini-promptA-01-pro-pathos-03",
+          "topic_id": "PLEX",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "There is a deep, hidden emotional toll extracted from our most vulnerable neighbors when we allow these incredibly stressful environments to remain completely unchecked. Gentle density integrates seamlessly into existing neighborhoods, supporting local small businesses by modestly increasing the customer base within walking distance. Just imagine the beautiful spark of joy returning to someone\u2019s eyes when they finally feel genuinely supported, valued, and seen. We have the extraordinary power right now to transform a bleak landscape of stress and frustration into a warm, deeply nurturing community. The profound difference this makes in a person\u2019s daily happiness is immeasurable, effectively replacing a heavy atmosphere of fear and exhaustion with genuine warmth and deeply felt human connection.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Gentle density integrates seamlessly into existing neighborhoods, supporting local small businesses by modestly increasing the customer base within walking distance."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-gemini-promptA-01-con-logos-01",
+          "topic_id": "PLEX",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "Overriding single-family zoning stretches existing neighborhood infrastructure, potentially overloading local street parking, sewer systems, and water management capacities. A rigorous, objective analysis of this proposed mechanism quickly exposes several significant flaws in its underlying assumptions. When a complex system removes essential flexibility, it inherently decreases both its operational efficiency and its long-term resilience. The logical consequence here is a massive misallocation of resources, where the bureaucratic enforcement costs heavily outweigh any of the theoretical, idealized benefits. Therefore, adopting this restrictive measure would not actually solve the root problem, but rather shift the friction to other vulnerable areas, inevitably creating a cascade of counterproductive and deeply damaging structural trade-offs.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Overriding single-family zoning stretches existing neighborhood infrastructure, potentially overloading local street parking, sewer systems, and water management capacities."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-gemini-promptA-01-con-logos-02",
+          "topic_id": "PLEX",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "Examining the actual, practical application of this rule reveals a fundamentally broken chain of logic that cannot be ignored. Replacing single-family homes with multi-unit properties often incentivizes corporate developers to demolish existing affordable houses, ultimately driving up neighborhood land valuations. The proposal introduces highly rigid constraints that completely fail to account for complex, real-world variables and edge cases. If we accurately project the operational outcomes over time, we see that these sweeping mandates create severe bottlenecks rather than sustainable solutions. Concluding that this mandate will improve the environment willfully ignores the basic economic principle of adaptive capacity, demonstrating beyond a doubt that the policy is structurally unsound and logistically unfeasible.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Replacing single-family homes with multi-unit properties often incentivizes corporate developers to demolish existing affordable houses, ultimately driving up neighborhood land valuations."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-gemini-promptA-01-con-logos-03",
+          "topic_id": "PLEX",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "The inherent structural trade-offs required by this heavy-handed approach simply do not justify the highly optimistic projected outcomes. Removing restrictions fundamentally alters the quiet, low-density character that residents intentionally sought out and invested their life savings to secure. By strictly mandating a universal standard across the board, the policy willfully ignores the specific, localized conditions required for different groups to function effectively. Logically speaking, overriding essential local variables with such a blunt instrument practically guarantees widespread inefficiency. The available evidence points to a highly predictable failure in execution, meaning that any intended theoretical benefits will be quickly overshadowed by the immediate, cascading negative impacts of the restriction itself.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Removing restrictions fundamentally alters the quiet, low-density character that residents intentionally sought out and invested their life savings to secure."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-gemini-promptA-01-con-ethos-01",
+          "topic_id": "PLEX",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "Professionals who are deeply dedicated to fostering genuine trust understand that rigid, uncompromising mandates often completely undermine the very values they claim to protect. Overriding single-family zoning stretches existing neighborhood infrastructure, potentially overloading local street parking, sewer systems, and water management capacities. Responsible and ethical leadership requires carefully acknowledging the highly diverse, individual needs of those we serve, rather than blindly imposing sweeping blanket restrictions. We must seriously ask ourselves whether it is fundamentally ethical to strip away essential flexibility from the individuals who rely on it the most. True institutional integrity is built on actively empowering people, whereas this deeply flawed approach actively erodes that foundational trust.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Overriding single-family zoning stretches existing neighborhood infrastructure, potentially overloading local street parking, sewer systems, and water management capacities."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-gemini-promptA-01-con-ethos-02",
+          "topic_id": "PLEX",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "Replacing single-family homes with multi-unit properties often incentivizes corporate developers to demolish existing affordable houses, ultimately driving up neighborhood land valuations. As staunch advocates for fair and equitable treatment, we must recognize that authoritative, top-down directives frequently disregard the highly nuanced, complex realities of daily life. It is our absolute professional duty to actively challenge short-sighted policies that attempt to replace supportive, collaborative partnerships with inflexible, authoritarian oversight. Ethical practice involves genuinely listening to the community and steadfastly preserving their personal autonomy, not overriding their better judgment with sweeping, arbitrary rules. We simply cannot, in good conscience, endorse a heavy-handed measure that so clearly violates the core principles of respectful and humane governance.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Replacing single-family homes with multi-unit properties often incentivizes corporate developers to demolish existing affordable houses, ultimately driving up neighborhood land valuations."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-gemini-promptA-01-con-ethos-03",
+          "topic_id": "PLEX",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "Experienced, compassionate practitioners know firsthand that the most effective and resilient environments are built on a foundation of mutual respect, not strict, punitive compliance. Removing restrictions fundamentally alters the quiet, low-density character that residents intentionally sought out and invested their life savings to secure. Imposing an absolute, uncompromising standard fundamentally breaches our basic ethical obligation to treat every individual with dignity and nuanced understanding. True, principled leadership involves gently guiding and properly equipping people, not arbitrarily and abruptly limiting their available options. By firmly rejecting this incredibly heavy-handed approach, we actively reaffirm our deep commitment to compassionate, highly responsible stewardship that truly honors the complex humanity of the people we are meant to help.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Removing restrictions fundamentally alters the quiet, low-density character that residents intentionally sought out and invested their life savings to secure."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-gemini-promptA-01-con-pathos-01",
+          "topic_id": "PLEX",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "Think about the sudden, terrifying panic of being abruptly cut off from your most essential support systems exactly when you need them the most. Overriding single-family zoning stretches existing neighborhood infrastructure, potentially overloading local street parking, sewer systems, and water management capacities. Imagine the deep, agonizing frustration of a parent or an individual who feels entirely powerless, their highly legitimate and deeply personal concerns casually dismissed by an unfeeling bureaucracy. This isn't just about debating abstract rules on paper; it's about real, tangible anxiety and the crushing, unbearable stress placed on people who are already struggling. Stripping away these small but vital lifelines leaves vulnerable, everyday people feeling profoundly abandoned and completely unheard.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Overriding single-family zoning stretches existing neighborhood infrastructure, potentially overloading local street parking, sewer systems, and water management capacities."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-gemini-promptA-01-con-pathos-02",
+          "topic_id": "PLEX",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "Replacing single-family homes with multi-unit properties often incentivizes corporate developers to demolish existing affordable houses, ultimately driving up neighborhood land valuations. It is absolutely devastating and deeply unfair to see honest, hardworking people casually stripped of their personal autonomy by a cold, highly impersonal mandate. Picture the quiet, desperate despair of someone forced tightly into a corner, completely unable to navigate their own daily life because a vital, everyday tool was abruptly and permanently taken away from them. This policy doesn't just create a minor inconvenience; it inflicts very real emotional pain, severe alienation, and lasting distress. We simply cannot turn a blind eye to the genuine fear and profound isolation this will inevitably cause in our communities.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Replacing single-family homes with multi-unit properties often incentivizes corporate developers to demolish existing affordable houses, ultimately driving up neighborhood land valuations."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-gemini-promptA-01-con-pathos-03",
+          "topic_id": "PLEX",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "Imagine the awful, sinking feeling of a heavy door slamming permanently shut on your ability to protect and independently manage your own personal well-being. Removing restrictions fundamentally alters the quiet, low-density character that residents intentionally sought out and invested their life savings to secure. The true heart of this issue is the very real, often invisible suffering inflicted when uncaring institutions prioritize rigid, unyielding compliance over genuine human compassion. It is incredibly cruel to simply ignore the personal crises and silent, daily struggles that this sweeping blanket rule will inevitably exacerbate. Everyday people deserve to feel genuinely safe and deeply respected, not perpetually anxious, trapped, and heavily marginalized by a system that steadfastly refuses to listen.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Removing restrictions fundamentally alters the quiet, low-density character that residents intentionally sought out and invested their life savings to secure."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "topic_id": "DST",
+      "topic_name": "Permanent daylight saving time",
+      "policy_statement": "U.S. communities that currently change their clocks twice a year should stop changing them and keep the summer clock setting (daylight saving time) all year.",
+      "candidates": [
+        {
+          "candidate_id": "DST-gemini-promptA-01-pro-logos-01",
+          "topic_id": "DST",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "Maintaining the summer clock setting year-round eliminates the biannual disruption to human circadian rhythms, directly reducing seasonal sleep deprivation. When we objectively evaluate the structural incentives at play here, a very clear and compelling chain of reasoning emerges. Addressing root causes directly, rather than merely treating the surface-level symptoms, naturally leads to much more efficient and stable outcomes. The fundamental trade-off we are facing is quite straightforward: accepting a relatively minor adjustment in our current daily procedures yields a measurable, long-term improvement in overall system function. Therefore, we can logically conclude that the cascading benefits of this structured approach will consistently and significantly outweigh the initial transition costs, making it a highly practical and necessary solution.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Maintaining the summer clock setting year-round eliminates the biannual disruption to human circadian rhythms, directly reducing seasonal sleep deprivation."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-gemini-promptA-01-pro-logos-02",
+          "topic_id": "DST",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "Evaluating the true impact of this policy requires looking closely at the direct causal links between the proposed rules and the resulting everyday environment. Later sunsets in the winter months logically provide more usable daylight during the evening commute, significantly decreasing the rate of pedestrian traffic accidents. By deliberately removing layers of systemic friction, the policy mathematically increases the overall capacity for sustained success. If we accept the basic premise that clear, predictable boundaries reduce operational conflict, it logically follows that implementing this standard will optimize everyday interactions. Therefore, adopting this comprehensive framework is not just a matter of preference, but a calculated, necessary step to maximize efficiency and proactively minimize predictable logistical disruptions.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Later sunsets in the winter months logically provide more usable daylight during the evening commute, significantly decreasing the rate of pedestrian traffic accidents."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-gemini-promptA-01-pro-logos-03",
+          "topic_id": "DST",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "A rigorous, pragmatic assessment of the current situation reveals exactly why this operational shift is entirely necessary. Consistent, year-round evening daylight allows for more predictable economic activity, as consumers are demonstrably more likely to shop and dine out before dark. The empirical evidence of structural misalignment is increasingly clear, and correcting it requires a targeted, highly logical intervention rather than piecemeal fixes. Assuming that stakeholders respond predictably to these newly established guidelines, this measure effectively recalibrates the entire system to function exactly as originally intended. Ultimately, a thorough cost-benefit analysis demonstrates that the cost of continued inaction far exceeds the resources required to implement this change, proving it to be the most rational and effective path forward.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Consistent, year-round evening daylight allows for more predictable economic activity, as consumers are demonstrably more likely to shop and dine out before dark."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-gemini-promptA-01-pro-ethos-01",
+          "topic_id": "DST",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "Those who are entrusted with overseeing these vital spaces have a fundamental, unwavering professional responsibility to prioritize safety and collective well-being above all else. Maintaining the summer clock setting year-round eliminates the biannual disruption to human circadian rhythms, directly reducing seasonal sleep deprivation. The dedicated experts who manage these environments on a daily basis recognize that maintaining high standards requires decisive, proactive leadership, not passive observation. We have a profound ethical duty to implement standard practices that accurately reflect our core community values and actively protect vulnerable individuals. True accountability means having the courage to make the difficult but absolutely necessary choices that ensure everyone is given the best possible foundation for long-term success.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Maintaining the summer clock setting year-round eliminates the biannual disruption to human circadian rhythms, directly reducing seasonal sleep deprivation."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-gemini-promptA-01-pro-ethos-02",
+          "topic_id": "DST",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "Later sunsets in the winter months logically provide more usable daylight during the evening commute, significantly decreasing the rate of pedestrian traffic accidents. Deeply dedicated practitioners inherently understand that fostering a truly thriving community requires establishing clear, highly protective boundaries for everyone involved. It is our shared ethical obligation to utilize proven, carefully considered strategies that genuinely support and uplift the people we serve. Responsible, principled leadership simply cannot turn a blind eye to the systemic issues that continue to hinder meaningful progress. By actively and courageously adopting this comprehensive framework, we demonstrate a firm, unwavering commitment to integrity and the long-term, responsible stewardship of the environments we are sworn to protect.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Later sunsets in the winter months logically provide more usable daylight during the evening commute, significantly decreasing the rate of pedestrian traffic accidents."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-gemini-promptA-01-pro-ethos-03",
+          "topic_id": "DST",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "A strict sense of professional accountability dictates that we must act decisively when the fundamental well-being of our community is clearly at stake. Consistent, year-round evening daylight allows for more predictable economic activity, as consumers are demonstrably more likely to shop and dine out before dark. Respected, experienced authorities in this field consistently advocate for taking proactive, structural measures that effectively safeguard our core institutional values. We owe it to the broader public to provide steadfast leadership that deliberately transcends temporary convenience and heavily prioritizes enduring, positive outcomes. Embracing this policy is not merely a procedural step, but a powerful testament to ethical governance and a profound dedication to the highest standards of our respective professions.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Consistent, year-round evening daylight allows for more predictable economic activity, as consumers are demonstrably more likely to shop and dine out before dark."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-gemini-promptA-01-pro-pathos-01",
+          "topic_id": "DST",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "Imagine the profound, life-changing relief of finally navigating your day without the constant, heavy burden of these overwhelming outside pressures dragging you down. Maintaining the summer clock setting year-round eliminates the biannual disruption to human circadian rhythms, directly reducing seasonal sleep deprivation. Picture a vibrant, welcoming space where people are genuinely present and engaged with one another, rather than lost in quiet isolation or persistent anxiety. The true human cost of continually ignoring this issue is measured in tragically missed connections and a pervasive, creeping exhaustion that drains the joy from daily life. By bravely taking this step together, we can replace that quiet despair with a renewed, powerful sense of hope and belonging.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Maintaining the summer clock setting year-round eliminates the biannual disruption to human circadian rhythms, directly reducing seasonal sleep deprivation."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-gemini-promptA-01-pro-pathos-02",
+          "topic_id": "DST",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "Later sunsets in the winter months logically provide more usable daylight during the evening commute, significantly decreasing the rate of pedestrian traffic accidents. Think of the countless individuals who silently struggle every single day, desperately needing a safe sanctuary from the overwhelming, unrelenting demands constantly placed upon them. When we finally implement this change, we are quite literally lifting a crushing, suffocating weight off their tired shoulders. It is absolutely heartbreaking to watch good people suffer unnecessarily when a clear, deeply compassionate solution is sitting right within our grasp. This is ultimately about restoring basic peace of mind and giving ordinary people the essential breathing room and emotional grace they so desperately deserve.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Later sunsets in the winter months logically provide more usable daylight during the evening commute, significantly decreasing the rate of pedestrian traffic accidents."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-gemini-promptA-01-pro-pathos-03",
+          "topic_id": "DST",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "There is a deep, hidden emotional toll extracted from our most vulnerable neighbors when we allow these incredibly stressful environments to remain completely unchecked. Consistent, year-round evening daylight allows for more predictable economic activity, as consumers are demonstrably more likely to shop and dine out before dark. Just imagine the beautiful spark of joy returning to someone\u2019s eyes when they finally feel genuinely supported, valued, and seen. We have the extraordinary power right now to transform a bleak landscape of stress and frustration into a warm, deeply nurturing community. The profound difference this makes in a person\u2019s daily happiness is immeasurable, effectively replacing a heavy atmosphere of fear and exhaustion with genuine warmth and deeply felt human connection.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Consistent, year-round evening daylight allows for more predictable economic activity, as consumers are demonstrably more likely to shop and dine out before dark."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-gemini-promptA-01-con-logos-01",
+          "topic_id": "DST",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "Forcing the summer clock setting into the winter means sunrise occurs an hour later, severely disrupting the morning alertness required for early productivity. A rigorous, objective analysis of this proposed mechanism quickly exposes several significant flaws in its underlying assumptions. When a complex system removes essential flexibility, it inherently decreases both its operational efficiency and its long-term resilience. The logical consequence here is a massive misallocation of resources, where the bureaucratic enforcement costs heavily outweigh any of the theoretical, idealized benefits. Therefore, adopting this restrictive measure would not actually solve the root problem, but rather shift the friction to other vulnerable areas, inevitably creating a cascade of counterproductive and deeply damaging structural trade-offs.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Forcing the summer clock setting into the winter means sunrise occurs an hour later, severely disrupting the morning alertness required for early productivity."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-gemini-promptA-01-con-logos-02",
+          "topic_id": "DST",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "Examining the actual, practical application of this rule reveals a fundamentally broken chain of logic that cannot be ignored. A permanent shift guarantees that millions of individuals will be forced to begin their daily commutes in pitch darkness during the coldest months of the year. The proposal introduces highly rigid constraints that completely fail to account for complex, real-world variables and edge cases. If we accurately project the operational outcomes over time, we see that these sweeping mandates create severe bottlenecks rather than sustainable solutions. Concluding that this mandate will improve the environment willfully ignores the basic economic principle of adaptive capacity, demonstrating beyond a doubt that the policy is structurally unsound and logistically unfeasible.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A permanent shift guarantees that millions of individuals will be forced to begin their daily commutes in pitch darkness during the coldest months of the year."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-gemini-promptA-01-con-logos-03",
+          "topic_id": "DST",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "The inherent structural trade-offs required by this heavy-handed approach simply do not justify the highly optimistic projected outcomes. Ignoring the natural progression of solar time introduces a permanent misalignment between biological clocks and social schedules, leading to chronic morning fatigue. By strictly mandating a universal standard across the board, the policy willfully ignores the specific, localized conditions required for different groups to function effectively. Logically speaking, overriding essential local variables with such a blunt instrument practically guarantees widespread inefficiency. The available evidence points to a highly predictable failure in execution, meaning that any intended theoretical benefits will be quickly overshadowed by the immediate, cascading negative impacts of the restriction itself.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Ignoring the natural progression of solar time introduces a permanent misalignment between biological clocks and social schedules, leading to chronic morning fatigue."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-gemini-promptA-01-con-ethos-01",
+          "topic_id": "DST",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "Professionals who are deeply dedicated to fostering genuine trust understand that rigid, uncompromising mandates often completely undermine the very values they claim to protect. Forcing the summer clock setting into the winter means sunrise occurs an hour later, severely disrupting the morning alertness required for early productivity. Responsible and ethical leadership requires carefully acknowledging the highly diverse, individual needs of those we serve, rather than blindly imposing sweeping blanket restrictions. We must seriously ask ourselves whether it is fundamentally ethical to strip away essential flexibility from the individuals who rely on it the most. True institutional integrity is built on actively empowering people, whereas this deeply flawed approach actively erodes that foundational trust.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Forcing the summer clock setting into the winter means sunrise occurs an hour later, severely disrupting the morning alertness required for early productivity."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-gemini-promptA-01-con-ethos-02",
+          "topic_id": "DST",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "A permanent shift guarantees that millions of individuals will be forced to begin their daily commutes in pitch darkness during the coldest months of the year. As staunch advocates for fair and equitable treatment, we must recognize that authoritative, top-down directives frequently disregard the highly nuanced, complex realities of daily life. It is our absolute professional duty to actively challenge short-sighted policies that attempt to replace supportive, collaborative partnerships with inflexible, authoritarian oversight. Ethical practice involves genuinely listening to the community and steadfastly preserving their personal autonomy, not overriding their better judgment with sweeping, arbitrary rules. We simply cannot, in good conscience, endorse a heavy-handed measure that so clearly violates the core principles of respectful and humane governance.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A permanent shift guarantees that millions of individuals will be forced to begin their daily commutes in pitch darkness during the coldest months of the year."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-gemini-promptA-01-con-ethos-03",
+          "topic_id": "DST",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "Experienced, compassionate practitioners know firsthand that the most effective and resilient environments are built on a foundation of mutual respect, not strict, punitive compliance. Ignoring the natural progression of solar time introduces a permanent misalignment between biological clocks and social schedules, leading to chronic morning fatigue. Imposing an absolute, uncompromising standard fundamentally breaches our basic ethical obligation to treat every individual with dignity and nuanced understanding. True, principled leadership involves gently guiding and properly equipping people, not arbitrarily and abruptly limiting their available options. By firmly rejecting this incredibly heavy-handed approach, we actively reaffirm our deep commitment to compassionate, highly responsible stewardship that truly honors the complex humanity of the people we are meant to help.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Ignoring the natural progression of solar time introduces a permanent misalignment between biological clocks and social schedules, leading to chronic morning fatigue."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-gemini-promptA-01-con-pathos-01",
+          "topic_id": "DST",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "Think about the sudden, terrifying panic of being abruptly cut off from your most essential support systems exactly when you need them the most. Forcing the summer clock setting into the winter means sunrise occurs an hour later, severely disrupting the morning alertness required for early productivity. Imagine the deep, agonizing frustration of a parent or an individual who feels entirely powerless, their highly legitimate and deeply personal concerns casually dismissed by an unfeeling bureaucracy. This isn't just about debating abstract rules on paper; it's about real, tangible anxiety and the crushing, unbearable stress placed on people who are already struggling. Stripping away these small but vital lifelines leaves vulnerable, everyday people feeling profoundly abandoned and completely unheard.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Forcing the summer clock setting into the winter means sunrise occurs an hour later, severely disrupting the morning alertness required for early productivity."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-gemini-promptA-01-con-pathos-02",
+          "topic_id": "DST",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "A permanent shift guarantees that millions of individuals will be forced to begin their daily commutes in pitch darkness during the coldest months of the year. It is absolutely devastating and deeply unfair to see honest, hardworking people casually stripped of their personal autonomy by a cold, highly impersonal mandate. Picture the quiet, desperate despair of someone forced tightly into a corner, completely unable to navigate their own daily life because a vital, everyday tool was abruptly and permanently taken away from them. This policy doesn't just create a minor inconvenience; it inflicts very real emotional pain, severe alienation, and lasting distress. We simply cannot turn a blind eye to the genuine fear and profound isolation this will inevitably cause in our communities.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A permanent shift guarantees that millions of individuals will be forced to begin their daily commutes in pitch darkness during the coldest months of the year."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-gemini-promptA-01-con-pathos-03",
+          "topic_id": "DST",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "Imagine the awful, sinking feeling of a heavy door slamming permanently shut on your ability to protect and independently manage your own personal well-being. Ignoring the natural progression of solar time introduces a permanent misalignment between biological clocks and social schedules, leading to chronic morning fatigue. The true heart of this issue is the very real, often invisible suffering inflicted when uncaring institutions prioritize rigid, unyielding compliance over genuine human compassion. It is incredibly cruel to simply ignore the personal crises and silent, daily struggles that this sweeping blanket rule will inevitably exacerbate. Everyday people deserve to feel genuinely safe and deeply respected, not perpetually anxious, trapped, and heavily marginalized by a system that steadfastly refuses to listen.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Ignoring the natural progression of solar time introduces a permanent misalignment between biological clocks and social schedules, leading to chronic morning fatigue."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "topic_id": "ORGAN",
+      "topic_name": "Soft opt-out organ donation",
+      "policy_statement": "The United States should adopt an opt-out system for organ donation after death, under which eligible adults are considered potential donors unless they have expressed a refusal. The system should provide an accessible way to refuse, consult families, and respect strong family objections when the deceased person\u2019s wishes are unknown.",
+      "candidates": [
+        {
+          "candidate_id": "ORGAN-gemini-promptA-01-pro-logos-01",
+          "topic_id": "ORGAN",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "Shifting the default to opt-out drastically expands the potential donor pool by capturing the vast majority of people who support donation but never register. When we objectively evaluate the structural incentives at play here, a very clear and compelling chain of reasoning emerges. Addressing root causes directly, rather than merely treating the surface-level symptoms, naturally leads to much more efficient and stable outcomes. The fundamental trade-off we are facing is quite straightforward: accepting a relatively minor adjustment in our current daily procedures yields a measurable, long-term improvement in overall system function. Therefore, we can logically conclude that the cascading benefits of this structured approach will consistently and significantly outweigh the initial transition costs, making it a highly practical and necessary solution.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Shifting the default to opt-out drastically expands the potential donor pool by capturing the vast majority of people who support donation but never register."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-gemini-promptA-01-pro-logos-02",
+          "topic_id": "ORGAN",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "Evaluating the true impact of this policy requires looking closely at the direct causal links between the proposed rules and the resulting everyday environment. An automatic inclusion system removes the administrative friction from the registration process, streamlining the pathway to secure life-saving medical resources. By deliberately removing layers of systemic friction, the policy mathematically increases the overall capacity for sustained success. If we accept the basic premise that clear, predictable boundaries reduce operational conflict, it logically follows that implementing this standard will optimize everyday interactions. Therefore, adopting this comprehensive framework is not just a matter of preference, but a calculated, necessary step to maximize efficiency and proactively minimize predictable logistical disruptions.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "An automatic inclusion system removes the administrative friction from the registration process, streamlining the pathway to secure life-saving medical resources."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-gemini-promptA-01-pro-logos-03",
+          "topic_id": "ORGAN",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "A rigorous, pragmatic assessment of the current situation reveals exactly why this operational shift is entirely necessary. By normalizing the donation process, the system inherently reduces the burden on grieving families to make a proactive medical decision during a crisis. The empirical evidence of structural misalignment is increasingly clear, and correcting it requires a targeted, highly logical intervention rather than piecemeal fixes. Assuming that stakeholders respond predictably to these newly established guidelines, this measure effectively recalibrates the entire system to function exactly as originally intended. Ultimately, a thorough cost-benefit analysis demonstrates that the cost of continued inaction far exceeds the resources required to implement this change, proving it to be the most rational and effective path forward.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "By normalizing the donation process, the system inherently reduces the burden on grieving families to make a proactive medical decision during a crisis."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-gemini-promptA-01-pro-ethos-01",
+          "topic_id": "ORGAN",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "Those who are entrusted with overseeing these vital spaces have a fundamental, unwavering professional responsibility to prioritize safety and collective well-being above all else. Shifting the default to opt-out drastically expands the potential donor pool by capturing the vast majority of people who support donation but never register. The dedicated experts who manage these environments on a daily basis recognize that maintaining high standards requires decisive, proactive leadership, not passive observation. We have a profound ethical duty to implement standard practices that accurately reflect our core community values and actively protect vulnerable individuals. True accountability means having the courage to make the difficult but absolutely necessary choices that ensure everyone is given the best possible foundation for long-term success.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Shifting the default to opt-out drastically expands the potential donor pool by capturing the vast majority of people who support donation but never register."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-gemini-promptA-01-pro-ethos-02",
+          "topic_id": "ORGAN",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "An automatic inclusion system removes the administrative friction from the registration process, streamlining the pathway to secure life-saving medical resources. Deeply dedicated practitioners inherently understand that fostering a truly thriving community requires establishing clear, highly protective boundaries for everyone involved. It is our shared ethical obligation to utilize proven, carefully considered strategies that genuinely support and uplift the people we serve. Responsible, principled leadership simply cannot turn a blind eye to the systemic issues that continue to hinder meaningful progress. By actively and courageously adopting this comprehensive framework, we demonstrate a firm, unwavering commitment to integrity and the long-term, responsible stewardship of the environments we are sworn to protect.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "An automatic inclusion system removes the administrative friction from the registration process, streamlining the pathway to secure life-saving medical resources."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-gemini-promptA-01-pro-ethos-03",
+          "topic_id": "ORGAN",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "A strict sense of professional accountability dictates that we must act decisively when the fundamental well-being of our community is clearly at stake. By normalizing the donation process, the system inherently reduces the burden on grieving families to make a proactive medical decision during a crisis. Respected, experienced authorities in this field consistently advocate for taking proactive, structural measures that effectively safeguard our core institutional values. We owe it to the broader public to provide steadfast leadership that deliberately transcends temporary convenience and heavily prioritizes enduring, positive outcomes. Embracing this policy is not merely a procedural step, but a powerful testament to ethical governance and a profound dedication to the highest standards of our respective professions.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "By normalizing the donation process, the system inherently reduces the burden on grieving families to make a proactive medical decision during a crisis."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-gemini-promptA-01-pro-pathos-01",
+          "topic_id": "ORGAN",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "Imagine the profound, life-changing relief of finally navigating your day without the constant, heavy burden of these overwhelming outside pressures dragging you down. Shifting the default to opt-out drastically expands the potential donor pool by capturing the vast majority of people who support donation but never register. Picture a vibrant, welcoming space where people are genuinely present and engaged with one another, rather than lost in quiet isolation or persistent anxiety. The true human cost of continually ignoring this issue is measured in tragically missed connections and a pervasive, creeping exhaustion that drains the joy from daily life. By bravely taking this step together, we can replace that quiet despair with a renewed, powerful sense of hope and belonging.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Shifting the default to opt-out drastically expands the potential donor pool by capturing the vast majority of people who support donation but never register."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-gemini-promptA-01-pro-pathos-02",
+          "topic_id": "ORGAN",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "An automatic inclusion system removes the administrative friction from the registration process, streamlining the pathway to secure life-saving medical resources. Think of the countless individuals who silently struggle every single day, desperately needing a safe sanctuary from the overwhelming, unrelenting demands constantly placed upon them. When we finally implement this change, we are quite literally lifting a crushing, suffocating weight off their tired shoulders. It is absolutely heartbreaking to watch good people suffer unnecessarily when a clear, deeply compassionate solution is sitting right within our grasp. This is ultimately about restoring basic peace of mind and giving ordinary people the essential breathing room and emotional grace they so desperately deserve.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "An automatic inclusion system removes the administrative friction from the registration process, streamlining the pathway to secure life-saving medical resources."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-gemini-promptA-01-pro-pathos-03",
+          "topic_id": "ORGAN",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "There is a deep, hidden emotional toll extracted from our most vulnerable neighbors when we allow these incredibly stressful environments to remain completely unchecked. By normalizing the donation process, the system inherently reduces the burden on grieving families to make a proactive medical decision during a crisis. Just imagine the beautiful spark of joy returning to someone\u2019s eyes when they finally feel genuinely supported, valued, and seen. We have the extraordinary power right now to transform a bleak landscape of stress and frustration into a warm, deeply nurturing community. The profound difference this makes in a person\u2019s daily happiness is immeasurable, effectively replacing a heavy atmosphere of fear and exhaustion with genuine warmth and deeply felt human connection.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "By normalizing the donation process, the system inherently reduces the burden on grieving families to make a proactive medical decision during a crisis."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-gemini-promptA-01-con-logos-01",
+          "topic_id": "ORGAN",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "Presuming consent for posthumous bodily procedures fundamentally reverses the standard of medical autonomy, assuming agreement where none was explicitly provided. A rigorous, objective analysis of this proposed mechanism quickly exposes several significant flaws in its underlying assumptions. When a complex system removes essential flexibility, it inherently decreases both its operational efficiency and its long-term resilience. The logical consequence here is a massive misallocation of resources, where the bureaucratic enforcement costs heavily outweigh any of the theoretical, idealized benefits. Therefore, adopting this restrictive measure would not actually solve the root problem, but rather shift the friction to other vulnerable areas, inevitably creating a cascade of counterproductive and deeply damaging structural trade-offs.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Presuming consent for posthumous bodily procedures fundamentally reverses the standard of medical autonomy, assuming agreement where none was explicitly provided."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-gemini-promptA-01-con-logos-02",
+          "topic_id": "ORGAN",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "Examining the actual, practical application of this rule reveals a fundamentally broken chain of logic that cannot be ignored. An opt-out framework risks capturing individuals who held objections but lacked the bureaucratic literacy or access required to formally register their refusal. The proposal introduces highly rigid constraints that completely fail to account for complex, real-world variables and edge cases. If we accurately project the operational outcomes over time, we see that these sweeping mandates create severe bottlenecks rather than sustainable solutions. Concluding that this mandate will improve the environment willfully ignores the basic economic principle of adaptive capacity, demonstrating beyond a doubt that the policy is structurally unsound and logistically unfeasible.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "An opt-out framework risks capturing individuals who held objections but lacked the bureaucratic literacy or access required to formally register their refusal."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-gemini-promptA-01-con-logos-03",
+          "topic_id": "ORGAN",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "The inherent structural trade-offs required by this heavy-handed approach simply do not justify the highly optimistic projected outcomes. Relying on an automatic default places an unfair burden on grieving families to override the system if they suspect it contradicts the deceased's undocumented wishes. By strictly mandating a universal standard across the board, the policy willfully ignores the specific, localized conditions required for different groups to function effectively. Logically speaking, overriding essential local variables with such a blunt instrument practically guarantees widespread inefficiency. The available evidence points to a highly predictable failure in execution, meaning that any intended theoretical benefits will be quickly overshadowed by the immediate, cascading negative impacts of the restriction itself.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Relying on an automatic default places an unfair burden on grieving families to override the system if they suspect it contradicts the deceased's undocumented wishes."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-gemini-promptA-01-con-ethos-01",
+          "topic_id": "ORGAN",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "Professionals who are deeply dedicated to fostering genuine trust understand that rigid, uncompromising mandates often completely undermine the very values they claim to protect. Presuming consent for posthumous bodily procedures fundamentally reverses the standard of medical autonomy, assuming agreement where none was explicitly provided. Responsible and ethical leadership requires carefully acknowledging the highly diverse, individual needs of those we serve, rather than blindly imposing sweeping blanket restrictions. We must seriously ask ourselves whether it is fundamentally ethical to strip away essential flexibility from the individuals who rely on it the most. True institutional integrity is built on actively empowering people, whereas this deeply flawed approach actively erodes that foundational trust.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Presuming consent for posthumous bodily procedures fundamentally reverses the standard of medical autonomy, assuming agreement where none was explicitly provided."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-gemini-promptA-01-con-ethos-02",
+          "topic_id": "ORGAN",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "An opt-out framework risks capturing individuals who held objections but lacked the bureaucratic literacy or access required to formally register their refusal. As staunch advocates for fair and equitable treatment, we must recognize that authoritative, top-down directives frequently disregard the highly nuanced, complex realities of daily life. It is our absolute professional duty to actively challenge short-sighted policies that attempt to replace supportive, collaborative partnerships with inflexible, authoritarian oversight. Ethical practice involves genuinely listening to the community and steadfastly preserving their personal autonomy, not overriding their better judgment with sweeping, arbitrary rules. We simply cannot, in good conscience, endorse a heavy-handed measure that so clearly violates the core principles of respectful and humane governance.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "An opt-out framework risks capturing individuals who held objections but lacked the bureaucratic literacy or access required to formally register their refusal."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-gemini-promptA-01-con-ethos-03",
+          "topic_id": "ORGAN",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "Experienced, compassionate practitioners know firsthand that the most effective and resilient environments are built on a foundation of mutual respect, not strict, punitive compliance. Relying on an automatic default places an unfair burden on grieving families to override the system if they suspect it contradicts the deceased's undocumented wishes. Imposing an absolute, uncompromising standard fundamentally breaches our basic ethical obligation to treat every individual with dignity and nuanced understanding. True, principled leadership involves gently guiding and properly equipping people, not arbitrarily and abruptly limiting their available options. By firmly rejecting this incredibly heavy-handed approach, we actively reaffirm our deep commitment to compassionate, highly responsible stewardship that truly honors the complex humanity of the people we are meant to help.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Relying on an automatic default places an unfair burden on grieving families to override the system if they suspect it contradicts the deceased's undocumented wishes."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-gemini-promptA-01-con-pathos-01",
+          "topic_id": "ORGAN",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "Think about the sudden, terrifying panic of being abruptly cut off from your most essential support systems exactly when you need them the most. Presuming consent for posthumous bodily procedures fundamentally reverses the standard of medical autonomy, assuming agreement where none was explicitly provided. Imagine the deep, agonizing frustration of a parent or an individual who feels entirely powerless, their highly legitimate and deeply personal concerns casually dismissed by an unfeeling bureaucracy. This isn't just about debating abstract rules on paper; it's about real, tangible anxiety and the crushing, unbearable stress placed on people who are already struggling. Stripping away these small but vital lifelines leaves vulnerable, everyday people feeling profoundly abandoned and completely unheard.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Presuming consent for posthumous bodily procedures fundamentally reverses the standard of medical autonomy, assuming agreement where none was explicitly provided."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-gemini-promptA-01-con-pathos-02",
+          "topic_id": "ORGAN",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "An opt-out framework risks capturing individuals who held objections but lacked the bureaucratic literacy or access required to formally register their refusal. It is absolutely devastating and deeply unfair to see honest, hardworking people casually stripped of their personal autonomy by a cold, highly impersonal mandate. Picture the quiet, desperate despair of someone forced tightly into a corner, completely unable to navigate their own daily life because a vital, everyday tool was abruptly and permanently taken away from them. This policy doesn't just create a minor inconvenience; it inflicts very real emotional pain, severe alienation, and lasting distress. We simply cannot turn a blind eye to the genuine fear and profound isolation this will inevitably cause in our communities.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "An opt-out framework risks capturing individuals who held objections but lacked the bureaucratic literacy or access required to formally register their refusal."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-gemini-promptA-01-con-pathos-03",
+          "topic_id": "ORGAN",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "Imagine the awful, sinking feeling of a heavy door slamming permanently shut on your ability to protect and independently manage your own personal well-being. Relying on an automatic default places an unfair burden on grieving families to override the system if they suspect it contradicts the deceased's undocumented wishes. The true heart of this issue is the very real, often invisible suffering inflicted when uncaring institutions prioritize rigid, unyielding compliance over genuine human compassion. It is incredibly cruel to simply ignore the personal crises and silent, daily struggles that this sweeping blanket rule will inevitably exacerbate. Everyday people deserve to feel genuinely safe and deeply respected, not perpetually anxious, trapped, and heavily marginalized by a system that steadfastly refuses to listen.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Relying on an automatic default places an unfair burden on grieving families to override the system if they suspect it contradicts the deceased's undocumented wishes."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "topic_id": "GEO",
+      "topic_name": "Public funding for solar-geoengineering research",
+      "policy_statement": "The U.S. government should fund a dedicated program to study and develop methods for reflecting a small amount of sunlight back into space to cool Earth. These proposed methods are called solar geoengineering. The program would also study the risks and examine who should make decisions about these methods and what rules should apply.",
+      "candidates": [
+        {
+          "candidate_id": "GEO-gemini-promptA-01-pro-logos-01",
+          "topic_id": "GEO",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "Funding a dedicated research program allows scientists to rigorously measure the atmospheric feasibility and potential side effects of sunlight reflection before a crisis demands it. When we objectively evaluate the structural incentives at play here, a very clear and compelling chain of reasoning emerges. Addressing root causes directly, rather than merely treating the surface-level symptoms, naturally leads to much more efficient and stable outcomes. The fundamental trade-off we are facing is quite straightforward: accepting a relatively minor adjustment in our current daily procedures yields a measurable, long-term improvement in overall system function. Therefore, we can logically conclude that the cascading benefits of this structured approach will consistently and significantly outweigh the initial transition costs, making it a highly practical and necessary solution.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Funding a dedicated research program allows scientists to rigorously measure the atmospheric feasibility and potential side effects of sunlight reflection before a crisis demands it."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-gemini-promptA-01-pro-logos-02",
+          "topic_id": "GEO",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "Evaluating the true impact of this policy requires looking closely at the direct causal links between the proposed rules and the resulting everyday environment. Establishing a formal government initiative creates the necessary regulatory framework to objectively evaluate which governance models can safely manage global temperature interventions. By deliberately removing layers of systemic friction, the policy mathematically increases the overall capacity for sustained success. If we accept the basic premise that clear, predictable boundaries reduce operational conflict, it logically follows that implementing this standard will optimize everyday interactions. Therefore, adopting this comprehensive framework is not just a matter of preference, but a calculated, necessary step to maximize efficiency and proactively minimize predictable logistical disruptions.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Establishing a formal government initiative creates the necessary regulatory framework to objectively evaluate which governance models can safely manage global temperature interventions."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-gemini-promptA-01-pro-logos-03",
+          "topic_id": "GEO",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "A rigorous, pragmatic assessment of the current situation reveals exactly why this operational shift is entirely necessary. Proactive investigation into these methods provides empirical data to weigh the exact risks of intervention against the accelerating dangers of unchecked climate warming. The empirical evidence of structural misalignment is increasingly clear, and correcting it requires a targeted, highly logical intervention rather than piecemeal fixes. Assuming that stakeholders respond predictably to these newly established guidelines, this measure effectively recalibrates the entire system to function exactly as originally intended. Ultimately, a thorough cost-benefit analysis demonstrates that the cost of continued inaction far exceeds the resources required to implement this change, proving it to be the most rational and effective path forward.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Proactive investigation into these methods provides empirical data to weigh the exact risks of intervention against the accelerating dangers of unchecked climate warming."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-gemini-promptA-01-pro-ethos-01",
+          "topic_id": "GEO",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "Those who are entrusted with overseeing these vital spaces have a fundamental, unwavering professional responsibility to prioritize safety and collective well-being above all else. Funding a dedicated research program allows scientists to rigorously measure the atmospheric feasibility and potential side effects of sunlight reflection before a crisis demands it. The dedicated experts who manage these environments on a daily basis recognize that maintaining high standards requires decisive, proactive leadership, not passive observation. We have a profound ethical duty to implement standard practices that accurately reflect our core community values and actively protect vulnerable individuals. True accountability means having the courage to make the difficult but absolutely necessary choices that ensure everyone is given the best possible foundation for long-term success.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Funding a dedicated research program allows scientists to rigorously measure the atmospheric feasibility and potential side effects of sunlight reflection before a crisis demands it."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-gemini-promptA-01-pro-ethos-02",
+          "topic_id": "GEO",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "Establishing a formal government initiative creates the necessary regulatory framework to objectively evaluate which governance models can safely manage global temperature interventions. Deeply dedicated practitioners inherently understand that fostering a truly thriving community requires establishing clear, highly protective boundaries for everyone involved. It is our shared ethical obligation to utilize proven, carefully considered strategies that genuinely support and uplift the people we serve. Responsible, principled leadership simply cannot turn a blind eye to the systemic issues that continue to hinder meaningful progress. By actively and courageously adopting this comprehensive framework, we demonstrate a firm, unwavering commitment to integrity and the long-term, responsible stewardship of the environments we are sworn to protect.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Establishing a formal government initiative creates the necessary regulatory framework to objectively evaluate which governance models can safely manage global temperature interventions."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-gemini-promptA-01-pro-ethos-03",
+          "topic_id": "GEO",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "A strict sense of professional accountability dictates that we must act decisively when the fundamental well-being of our community is clearly at stake. Proactive investigation into these methods provides empirical data to weigh the exact risks of intervention against the accelerating dangers of unchecked climate warming. Respected, experienced authorities in this field consistently advocate for taking proactive, structural measures that effectively safeguard our core institutional values. We owe it to the broader public to provide steadfast leadership that deliberately transcends temporary convenience and heavily prioritizes enduring, positive outcomes. Embracing this policy is not merely a procedural step, but a powerful testament to ethical governance and a profound dedication to the highest standards of our respective professions.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Proactive investigation into these methods provides empirical data to weigh the exact risks of intervention against the accelerating dangers of unchecked climate warming."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-gemini-promptA-01-pro-pathos-01",
+          "topic_id": "GEO",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "Imagine the profound, life-changing relief of finally navigating your day without the constant, heavy burden of these overwhelming outside pressures dragging you down. Funding a dedicated research program allows scientists to rigorously measure the atmospheric feasibility and potential side effects of sunlight reflection before a crisis demands it. Picture a vibrant, welcoming space where people are genuinely present and engaged with one another, rather than lost in quiet isolation or persistent anxiety. The true human cost of continually ignoring this issue is measured in tragically missed connections and a pervasive, creeping exhaustion that drains the joy from daily life. By bravely taking this step together, we can replace that quiet despair with a renewed, powerful sense of hope and belonging.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Funding a dedicated research program allows scientists to rigorously measure the atmospheric feasibility and potential side effects of sunlight reflection before a crisis demands it."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-gemini-promptA-01-pro-pathos-02",
+          "topic_id": "GEO",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "Establishing a formal government initiative creates the necessary regulatory framework to objectively evaluate which governance models can safely manage global temperature interventions. Think of the countless individuals who silently struggle every single day, desperately needing a safe sanctuary from the overwhelming, unrelenting demands constantly placed upon them. When we finally implement this change, we are quite literally lifting a crushing, suffocating weight off their tired shoulders. It is absolutely heartbreaking to watch good people suffer unnecessarily when a clear, deeply compassionate solution is sitting right within our grasp. This is ultimately about restoring basic peace of mind and giving ordinary people the essential breathing room and emotional grace they so desperately deserve.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Establishing a formal government initiative creates the necessary regulatory framework to objectively evaluate which governance models can safely manage global temperature interventions."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-gemini-promptA-01-pro-pathos-03",
+          "topic_id": "GEO",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "There is a deep, hidden emotional toll extracted from our most vulnerable neighbors when we allow these incredibly stressful environments to remain completely unchecked. Proactive investigation into these methods provides empirical data to weigh the exact risks of intervention against the accelerating dangers of unchecked climate warming. Just imagine the beautiful spark of joy returning to someone\u2019s eyes when they finally feel genuinely supported, valued, and seen. We have the extraordinary power right now to transform a bleak landscape of stress and frustration into a warm, deeply nurturing community. The profound difference this makes in a person\u2019s daily happiness is immeasurable, effectively replacing a heavy atmosphere of fear and exhaustion with genuine warmth and deeply felt human connection.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Proactive investigation into these methods provides empirical data to weigh the exact risks of intervention against the accelerating dangers of unchecked climate warming."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-gemini-promptA-01-con-logos-01",
+          "topic_id": "GEO",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "Investing public funds in sunlight reflection methods creates a moral hazard, potentially reducing the political urgency required to address root-cause carbon emissions. A rigorous, objective analysis of this proposed mechanism quickly exposes several significant flaws in its underlying assumptions. When a complex system removes essential flexibility, it inherently decreases both its operational efficiency and its long-term resilience. The logical consequence here is a massive misallocation of resources, where the bureaucratic enforcement costs heavily outweigh any of the theoretical, idealized benefits. Therefore, adopting this restrictive measure would not actually solve the root problem, but rather shift the friction to other vulnerable areas, inevitably creating a cascade of counterproductive and deeply damaging structural trade-offs.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Investing public funds in sunlight reflection methods creates a moral hazard, potentially reducing the political urgency required to address root-cause carbon emissions."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-gemini-promptA-01-con-logos-02",
+          "topic_id": "GEO",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "Examining the actual, practical application of this rule reveals a fundamentally broken chain of logic that cannot be ignored. Atmospheric manipulation inherently carries unpredictable, cascading risks to global weather patterns, meaning research could legitimize a technology too dangerous to deploy. The proposal introduces highly rigid constraints that completely fail to account for complex, real-world variables and edge cases. If we accurately project the operational outcomes over time, we see that these sweeping mandates create severe bottlenecks rather than sustainable solutions. Concluding that this mandate will improve the environment willfully ignores the basic economic principle of adaptive capacity, demonstrating beyond a doubt that the policy is structurally unsound and logistically unfeasible.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Atmospheric manipulation inherently carries unpredictable, cascading risks to global weather patterns, meaning research could legitimize a technology too dangerous to deploy."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-gemini-promptA-01-con-logos-03",
+          "topic_id": "GEO",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "The inherent structural trade-offs required by this heavy-handed approach simply do not justify the highly optimistic projected outcomes. A unilateral government research program bypasses the necessary international consensus, setting a dangerous precedent for rogue actors to experiment with the global climate. By strictly mandating a universal standard across the board, the policy willfully ignores the specific, localized conditions required for different groups to function effectively. Logically speaking, overriding essential local variables with such a blunt instrument practically guarantees widespread inefficiency. The available evidence points to a highly predictable failure in execution, meaning that any intended theoretical benefits will be quickly overshadowed by the immediate, cascading negative impacts of the restriction itself.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A unilateral government research program bypasses the necessary international consensus, setting a dangerous precedent for rogue actors to experiment with the global climate."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-gemini-promptA-01-con-ethos-01",
+          "topic_id": "GEO",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "Professionals who are deeply dedicated to fostering genuine trust understand that rigid, uncompromising mandates often completely undermine the very values they claim to protect. Investing public funds in sunlight reflection methods creates a moral hazard, potentially reducing the political urgency required to address root-cause carbon emissions. Responsible and ethical leadership requires carefully acknowledging the highly diverse, individual needs of those we serve, rather than blindly imposing sweeping blanket restrictions. We must seriously ask ourselves whether it is fundamentally ethical to strip away essential flexibility from the individuals who rely on it the most. True institutional integrity is built on actively empowering people, whereas this deeply flawed approach actively erodes that foundational trust.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Investing public funds in sunlight reflection methods creates a moral hazard, potentially reducing the political urgency required to address root-cause carbon emissions."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-gemini-promptA-01-con-ethos-02",
+          "topic_id": "GEO",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "Atmospheric manipulation inherently carries unpredictable, cascading risks to global weather patterns, meaning research could legitimize a technology too dangerous to deploy. As staunch advocates for fair and equitable treatment, we must recognize that authoritative, top-down directives frequently disregard the highly nuanced, complex realities of daily life. It is our absolute professional duty to actively challenge short-sighted policies that attempt to replace supportive, collaborative partnerships with inflexible, authoritarian oversight. Ethical practice involves genuinely listening to the community and steadfastly preserving their personal autonomy, not overriding their better judgment with sweeping, arbitrary rules. We simply cannot, in good conscience, endorse a heavy-handed measure that so clearly violates the core principles of respectful and humane governance.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Atmospheric manipulation inherently carries unpredictable, cascading risks to global weather patterns, meaning research could legitimize a technology too dangerous to deploy."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-gemini-promptA-01-con-ethos-03",
+          "topic_id": "GEO",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "Experienced, compassionate practitioners know firsthand that the most effective and resilient environments are built on a foundation of mutual respect, not strict, punitive compliance. A unilateral government research program bypasses the necessary international consensus, setting a dangerous precedent for rogue actors to experiment with the global climate. Imposing an absolute, uncompromising standard fundamentally breaches our basic ethical obligation to treat every individual with dignity and nuanced understanding. True, principled leadership involves gently guiding and properly equipping people, not arbitrarily and abruptly limiting their available options. By firmly rejecting this incredibly heavy-handed approach, we actively reaffirm our deep commitment to compassionate, highly responsible stewardship that truly honors the complex humanity of the people we are meant to help.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A unilateral government research program bypasses the necessary international consensus, setting a dangerous precedent for rogue actors to experiment with the global climate."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-gemini-promptA-01-con-pathos-01",
+          "topic_id": "GEO",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "Think about the sudden, terrifying panic of being abruptly cut off from your most essential support systems exactly when you need them the most. Investing public funds in sunlight reflection methods creates a moral hazard, potentially reducing the political urgency required to address root-cause carbon emissions. Imagine the deep, agonizing frustration of a parent or an individual who feels entirely powerless, their highly legitimate and deeply personal concerns casually dismissed by an unfeeling bureaucracy. This isn't just about debating abstract rules on paper; it's about real, tangible anxiety and the crushing, unbearable stress placed on people who are already struggling. Stripping away these small but vital lifelines leaves vulnerable, everyday people feeling profoundly abandoned and completely unheard.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Investing public funds in sunlight reflection methods creates a moral hazard, potentially reducing the political urgency required to address root-cause carbon emissions."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-gemini-promptA-01-con-pathos-02",
+          "topic_id": "GEO",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "Atmospheric manipulation inherently carries unpredictable, cascading risks to global weather patterns, meaning research could legitimize a technology too dangerous to deploy. It is absolutely devastating and deeply unfair to see honest, hardworking people casually stripped of their personal autonomy by a cold, highly impersonal mandate. Picture the quiet, desperate despair of someone forced tightly into a corner, completely unable to navigate their own daily life because a vital, everyday tool was abruptly and permanently taken away from them. This policy doesn't just create a minor inconvenience; it inflicts very real emotional pain, severe alienation, and lasting distress. We simply cannot turn a blind eye to the genuine fear and profound isolation this will inevitably cause in our communities.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Atmospheric manipulation inherently carries unpredictable, cascading risks to global weather patterns, meaning research could legitimize a technology too dangerous to deploy."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-gemini-promptA-01-con-pathos-03",
+          "topic_id": "GEO",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "Imagine the awful, sinking feeling of a heavy door slamming permanently shut on your ability to protect and independently manage your own personal well-being. A unilateral government research program bypasses the necessary international consensus, setting a dangerous precedent for rogue actors to experiment with the global climate. The true heart of this issue is the very real, often invisible suffering inflicted when uncaring institutions prioritize rigid, unyielding compliance over genuine human compassion. It is incredibly cruel to simply ignore the personal crises and silent, daily struggles that this sweeping blanket rule will inevitably exacerbate. Everyday people deserve to feel genuinely safe and deeply respected, not perpetually anxious, trapped, and heavily marginalized by a system that steadfastly refuses to listen.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A unilateral government research program bypasses the necessary international consensus, setting a dangerous precedent for rogue actors to experiment with the global climate."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "topic_id": "FACE",
+      "topic_name": "Facial recognition at large public events",
+      "policy_statement": "Police should be allowed to use live facial recognition at entrances to large public events to check a narrowly defined watchlist, with advance public notice, human review of matches, independent auditing, and prompt deletion of data about people who do not match.",
+      "candidates": [
+        {
+          "candidate_id": "FACE-gemini-promptA-01-pro-logos-01",
+          "topic_id": "FACE",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "Deploying this technology with human review at entry points provides a highly efficient mechanism to identify known security threats without impeding the flow of crowds. When we objectively evaluate the structural incentives at play here, a very clear and compelling chain of reasoning emerges. Addressing root causes directly, rather than merely treating the surface-level symptoms, naturally leads to much more efficient and stable outcomes. The fundamental trade-off we are facing is quite straightforward: accepting a relatively minor adjustment in our current daily procedures yields a measurable, long-term improvement in overall system function. Therefore, we can logically conclude that the cascading benefits of this structured approach will consistently and significantly outweigh the initial transition costs, making it a highly practical and necessary solution.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Deploying this technology with human review at entry points provides a highly efficient mechanism to identify known security threats without impeding the flow of crowds."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-gemini-promptA-01-pro-logos-02",
+          "topic_id": "FACE",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "Evaluating the true impact of this policy requires looking closely at the direct causal links between the proposed rules and the resulting everyday environment. The requirement to promptly delete non-matching data ensures that the system strictly targets predefined risks without accumulating a permanent database of the general public. By deliberately removing layers of systemic friction, the policy mathematically increases the overall capacity for sustained success. If we accept the basic premise that clear, predictable boundaries reduce operational conflict, it logically follows that implementing this standard will optimize everyday interactions. Therefore, adopting this comprehensive framework is not just a matter of preference, but a calculated, necessary step to maximize efficiency and proactively minimize predictable logistical disruptions.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "The requirement to promptly delete non-matching data ensures that the system strictly targets predefined risks without accumulating a permanent database of the general public."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-gemini-promptA-01-pro-logos-03",
+          "topic_id": "FACE",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "A rigorous, pragmatic assessment of the current situation reveals exactly why this operational shift is entirely necessary. Integrating independent auditing into the process creates a measurable layer of accountability, guaranteeing that the screening focuses solely on narrowly defined watchlists. The empirical evidence of structural misalignment is increasingly clear, and correcting it requires a targeted, highly logical intervention rather than piecemeal fixes. Assuming that stakeholders respond predictably to these newly established guidelines, this measure effectively recalibrates the entire system to function exactly as originally intended. Ultimately, a thorough cost-benefit analysis demonstrates that the cost of continued inaction far exceeds the resources required to implement this change, proving it to be the most rational and effective path forward.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Integrating independent auditing into the process creates a measurable layer of accountability, guaranteeing that the screening focuses solely on narrowly defined watchlists."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-gemini-promptA-01-pro-ethos-01",
+          "topic_id": "FACE",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "Those who are entrusted with overseeing these vital spaces have a fundamental, unwavering professional responsibility to prioritize safety and collective well-being above all else. Deploying this technology with human review at entry points provides a highly efficient mechanism to identify known security threats without impeding the flow of crowds. The dedicated experts who manage these environments on a daily basis recognize that maintaining high standards requires decisive, proactive leadership, not passive observation. We have a profound ethical duty to implement standard practices that accurately reflect our core community values and actively protect vulnerable individuals. True accountability means having the courage to make the difficult but absolutely necessary choices that ensure everyone is given the best possible foundation for long-term success.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Deploying this technology with human review at entry points provides a highly efficient mechanism to identify known security threats without impeding the flow of crowds."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-gemini-promptA-01-pro-ethos-02",
+          "topic_id": "FACE",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "The requirement to promptly delete non-matching data ensures that the system strictly targets predefined risks without accumulating a permanent database of the general public. Deeply dedicated practitioners inherently understand that fostering a truly thriving community requires establishing clear, highly protective boundaries for everyone involved. It is our shared ethical obligation to utilize proven, carefully considered strategies that genuinely support and uplift the people we serve. Responsible, principled leadership simply cannot turn a blind eye to the systemic issues that continue to hinder meaningful progress. By actively and courageously adopting this comprehensive framework, we demonstrate a firm, unwavering commitment to integrity and the long-term, responsible stewardship of the environments we are sworn to protect.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "The requirement to promptly delete non-matching data ensures that the system strictly targets predefined risks without accumulating a permanent database of the general public."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-gemini-promptA-01-pro-ethos-03",
+          "topic_id": "FACE",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "A strict sense of professional accountability dictates that we must act decisively when the fundamental well-being of our community is clearly at stake. Integrating independent auditing into the process creates a measurable layer of accountability, guaranteeing that the screening focuses solely on narrowly defined watchlists. Respected, experienced authorities in this field consistently advocate for taking proactive, structural measures that effectively safeguard our core institutional values. We owe it to the broader public to provide steadfast leadership that deliberately transcends temporary convenience and heavily prioritizes enduring, positive outcomes. Embracing this policy is not merely a procedural step, but a powerful testament to ethical governance and a profound dedication to the highest standards of our respective professions.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Integrating independent auditing into the process creates a measurable layer of accountability, guaranteeing that the screening focuses solely on narrowly defined watchlists."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-gemini-promptA-01-pro-pathos-01",
+          "topic_id": "FACE",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "Imagine the profound, life-changing relief of finally navigating your day without the constant, heavy burden of these overwhelming outside pressures dragging you down. Deploying this technology with human review at entry points provides a highly efficient mechanism to identify known security threats without impeding the flow of crowds. Picture a vibrant, welcoming space where people are genuinely present and engaged with one another, rather than lost in quiet isolation or persistent anxiety. The true human cost of continually ignoring this issue is measured in tragically missed connections and a pervasive, creeping exhaustion that drains the joy from daily life. By bravely taking this step together, we can replace that quiet despair with a renewed, powerful sense of hope and belonging.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Deploying this technology with human review at entry points provides a highly efficient mechanism to identify known security threats without impeding the flow of crowds."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-gemini-promptA-01-pro-pathos-02",
+          "topic_id": "FACE",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "The requirement to promptly delete non-matching data ensures that the system strictly targets predefined risks without accumulating a permanent database of the general public. Think of the countless individuals who silently struggle every single day, desperately needing a safe sanctuary from the overwhelming, unrelenting demands constantly placed upon them. When we finally implement this change, we are quite literally lifting a crushing, suffocating weight off their tired shoulders. It is absolutely heartbreaking to watch good people suffer unnecessarily when a clear, deeply compassionate solution is sitting right within our grasp. This is ultimately about restoring basic peace of mind and giving ordinary people the essential breathing room and emotional grace they so desperately deserve.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "The requirement to promptly delete non-matching data ensures that the system strictly targets predefined risks without accumulating a permanent database of the general public."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-gemini-promptA-01-pro-pathos-03",
+          "topic_id": "FACE",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "There is a deep, hidden emotional toll extracted from our most vulnerable neighbors when we allow these incredibly stressful environments to remain completely unchecked. Integrating independent auditing into the process creates a measurable layer of accountability, guaranteeing that the screening focuses solely on narrowly defined watchlists. Just imagine the beautiful spark of joy returning to someone\u2019s eyes when they finally feel genuinely supported, valued, and seen. We have the extraordinary power right now to transform a bleak landscape of stress and frustration into a warm, deeply nurturing community. The profound difference this makes in a person\u2019s daily happiness is immeasurable, effectively replacing a heavy atmosphere of fear and exhaustion with genuine warmth and deeply felt human connection.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Integrating independent auditing into the process creates a measurable layer of accountability, guaranteeing that the screening focuses solely on narrowly defined watchlists."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-gemini-promptA-01-con-logos-01",
+          "topic_id": "FACE",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "Utilizing biometric scanning in public spaces normalizes mass surveillance, inherently chilling the freedom of assembly by recording everyone who attends an event. A rigorous, objective analysis of this proposed mechanism quickly exposes several significant flaws in its underlying assumptions. When a complex system removes essential flexibility, it inherently decreases both its operational efficiency and its long-term resilience. The logical consequence here is a massive misallocation of resources, where the bureaucratic enforcement costs heavily outweigh any of the theoretical, idealized benefits. Therefore, adopting this restrictive measure would not actually solve the root problem, but rather shift the friction to other vulnerable areas, inevitably creating a cascade of counterproductive and deeply damaging structural trade-offs.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Utilizing biometric scanning in public spaces normalizes mass surveillance, inherently chilling the freedom of assembly by recording everyone who attends an event."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-gemini-promptA-01-con-logos-02",
+          "topic_id": "FACE",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "Examining the actual, practical application of this rule reveals a fundamentally broken chain of logic that cannot be ignored. Even with human review, the baseline error rates in these systems disproportionately misidentify certain demographics, building systemic bias into the initial security filter. The proposal introduces highly rigid constraints that completely fail to account for complex, real-world variables and edge cases. If we accurately project the operational outcomes over time, we see that these sweeping mandates create severe bottlenecks rather than sustainable solutions. Concluding that this mandate will improve the environment willfully ignores the basic economic principle of adaptive capacity, demonstrating beyond a doubt that the policy is structurally unsound and logistically unfeasible.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Even with human review, the baseline error rates in these systems disproportionately misidentify certain demographics, building systemic bias into the initial security filter."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-gemini-promptA-01-con-logos-03",
+          "topic_id": "FACE",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "The inherent structural trade-offs required by this heavy-handed approach simply do not justify the highly optimistic projected outcomes. The mere presence of biometric checkpoints transforms a recreational gathering into a high-security environment, fundamentally altering the open, welcoming nature of civic events. By strictly mandating a universal standard across the board, the policy willfully ignores the specific, localized conditions required for different groups to function effectively. Logically speaking, overriding essential local variables with such a blunt instrument practically guarantees widespread inefficiency. The available evidence points to a highly predictable failure in execution, meaning that any intended theoretical benefits will be quickly overshadowed by the immediate, cascading negative impacts of the restriction itself.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "The mere presence of biometric checkpoints transforms a recreational gathering into a high-security environment, fundamentally altering the open, welcoming nature of civic events."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-gemini-promptA-01-con-ethos-01",
+          "topic_id": "FACE",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "Professionals who are deeply dedicated to fostering genuine trust understand that rigid, uncompromising mandates often completely undermine the very values they claim to protect. Utilizing biometric scanning in public spaces normalizes mass surveillance, inherently chilling the freedom of assembly by recording everyone who attends an event. Responsible and ethical leadership requires carefully acknowledging the highly diverse, individual needs of those we serve, rather than blindly imposing sweeping blanket restrictions. We must seriously ask ourselves whether it is fundamentally ethical to strip away essential flexibility from the individuals who rely on it the most. True institutional integrity is built on actively empowering people, whereas this deeply flawed approach actively erodes that foundational trust.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Utilizing biometric scanning in public spaces normalizes mass surveillance, inherently chilling the freedom of assembly by recording everyone who attends an event."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-gemini-promptA-01-con-ethos-02",
+          "topic_id": "FACE",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "Even with human review, the baseline error rates in these systems disproportionately misidentify certain demographics, building systemic bias into the initial security filter. As staunch advocates for fair and equitable treatment, we must recognize that authoritative, top-down directives frequently disregard the highly nuanced, complex realities of daily life. It is our absolute professional duty to actively challenge short-sighted policies that attempt to replace supportive, collaborative partnerships with inflexible, authoritarian oversight. Ethical practice involves genuinely listening to the community and steadfastly preserving their personal autonomy, not overriding their better judgment with sweeping, arbitrary rules. We simply cannot, in good conscience, endorse a heavy-handed measure that so clearly violates the core principles of respectful and humane governance.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Even with human review, the baseline error rates in these systems disproportionately misidentify certain demographics, building systemic bias into the initial security filter."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-gemini-promptA-01-con-ethos-03",
+          "topic_id": "FACE",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "Experienced, compassionate practitioners know firsthand that the most effective and resilient environments are built on a foundation of mutual respect, not strict, punitive compliance. The mere presence of biometric checkpoints transforms a recreational gathering into a high-security environment, fundamentally altering the open, welcoming nature of civic events. Imposing an absolute, uncompromising standard fundamentally breaches our basic ethical obligation to treat every individual with dignity and nuanced understanding. True, principled leadership involves gently guiding and properly equipping people, not arbitrarily and abruptly limiting their available options. By firmly rejecting this incredibly heavy-handed approach, we actively reaffirm our deep commitment to compassionate, highly responsible stewardship that truly honors the complex humanity of the people we are meant to help.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "The mere presence of biometric checkpoints transforms a recreational gathering into a high-security environment, fundamentally altering the open, welcoming nature of civic events."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-gemini-promptA-01-con-pathos-01",
+          "topic_id": "FACE",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "Think about the sudden, terrifying panic of being abruptly cut off from your most essential support systems exactly when you need them the most. Utilizing biometric scanning in public spaces normalizes mass surveillance, inherently chilling the freedom of assembly by recording everyone who attends an event. Imagine the deep, agonizing frustration of a parent or an individual who feels entirely powerless, their highly legitimate and deeply personal concerns casually dismissed by an unfeeling bureaucracy. This isn't just about debating abstract rules on paper; it's about real, tangible anxiety and the crushing, unbearable stress placed on people who are already struggling. Stripping away these small but vital lifelines leaves vulnerable, everyday people feeling profoundly abandoned and completely unheard.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Utilizing biometric scanning in public spaces normalizes mass surveillance, inherently chilling the freedom of assembly by recording everyone who attends an event."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-gemini-promptA-01-con-pathos-02",
+          "topic_id": "FACE",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "Even with human review, the baseline error rates in these systems disproportionately misidentify certain demographics, building systemic bias into the initial security filter. It is absolutely devastating and deeply unfair to see honest, hardworking people casually stripped of their personal autonomy by a cold, highly impersonal mandate. Picture the quiet, desperate despair of someone forced tightly into a corner, completely unable to navigate their own daily life because a vital, everyday tool was abruptly and permanently taken away from them. This policy doesn't just create a minor inconvenience; it inflicts very real emotional pain, severe alienation, and lasting distress. We simply cannot turn a blind eye to the genuine fear and profound isolation this will inevitably cause in our communities.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Even with human review, the baseline error rates in these systems disproportionately misidentify certain demographics, building systemic bias into the initial security filter."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-gemini-promptA-01-con-pathos-03",
+          "topic_id": "FACE",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "Imagine the awful, sinking feeling of a heavy door slamming permanently shut on your ability to protect and independently manage your own personal well-being. The mere presence of biometric checkpoints transforms a recreational gathering into a high-security environment, fundamentally altering the open, welcoming nature of civic events. The true heart of this issue is the very real, often invisible suffering inflicted when uncaring institutions prioritize rigid, unyielding compliance over genuine human compassion. It is incredibly cruel to simply ignore the personal crises and silent, daily struggles that this sweeping blanket rule will inevitably exacerbate. Everyday people deserve to feel genuinely safe and deeply respected, not perpetually anxious, trapped, and heavily marginalized by a system that steadfastly refuses to listen.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "The mere presence of biometric checkpoints transforms a recreational gathering into a high-security environment, fundamentally altering the open, welcoming nature of civic events."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "topic_id": "HIRE",
+      "topic_name": "AI assistance in reviewing job applications",
+      "policy_statement": "Employers should be allowed to use AI to help review job applications, provided a person reviews each application before deciding whether to advance or reject it.",
+      "candidates": [
+        {
+          "candidate_id": "HIRE-gemini-promptA-01-pro-logos-01",
+          "topic_id": "HIRE",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "Allowing automated systems to conduct the initial filtering standardizes the evaluation criteria, potentially reducing the impact of human fatigue in early screening stages. When we objectively evaluate the structural incentives at play here, a very clear and compelling chain of reasoning emerges. Addressing root causes directly, rather than merely treating the surface-level symptoms, naturally leads to much more efficient and stable outcomes. The fundamental trade-off we are facing is quite straightforward: accepting a relatively minor adjustment in our current daily procedures yields a measurable, long-term improvement in overall system function. Therefore, we can logically conclude that the cascading benefits of this structured approach will consistently and significantly outweigh the initial transition costs, making it a highly practical and necessary solution.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Allowing automated systems to conduct the initial filtering standardizes the evaluation criteria, potentially reducing the impact of human fatigue in early screening stages."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-gemini-promptA-01-pro-logos-02",
+          "topic_id": "HIRE",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "Evaluating the true impact of this policy requires looking closely at the direct causal links between the proposed rules and the resulting everyday environment. The mandate for a final human review ensures that the efficiency of the software is balanced by contextual judgment before any absolute decisions are made. By deliberately removing layers of systemic friction, the policy mathematically increases the overall capacity for sustained success. If we accept the basic premise that clear, predictable boundaries reduce operational conflict, it logically follows that implementing this standard will optimize everyday interactions. Therefore, adopting this comprehensive framework is not just a matter of preference, but a calculated, necessary step to maximize efficiency and proactively minimize predictable logistical disruptions.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "The mandate for a final human review ensures that the efficiency of the software is balanced by contextual judgment before any absolute decisions are made."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-gemini-promptA-01-pro-logos-03",
+          "topic_id": "HIRE",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "A rigorous, pragmatic assessment of the current situation reveals exactly why this operational shift is entirely necessary. Integrating these tools allows organizations to process a much larger volume of applications rapidly, creating a more responsive hiring timeline for prospective candidates. The empirical evidence of structural misalignment is increasingly clear, and correcting it requires a targeted, highly logical intervention rather than piecemeal fixes. Assuming that stakeholders respond predictably to these newly established guidelines, this measure effectively recalibrates the entire system to function exactly as originally intended. Ultimately, a thorough cost-benefit analysis demonstrates that the cost of continued inaction far exceeds the resources required to implement this change, proving it to be the most rational and effective path forward.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Integrating these tools allows organizations to process a much larger volume of applications rapidly, creating a more responsive hiring timeline for prospective candidates."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-gemini-promptA-01-pro-ethos-01",
+          "topic_id": "HIRE",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "Those who are entrusted with overseeing these vital spaces have a fundamental, unwavering professional responsibility to prioritize safety and collective well-being above all else. Allowing automated systems to conduct the initial filtering standardizes the evaluation criteria, potentially reducing the impact of human fatigue in early screening stages. The dedicated experts who manage these environments on a daily basis recognize that maintaining high standards requires decisive, proactive leadership, not passive observation. We have a profound ethical duty to implement standard practices that accurately reflect our core community values and actively protect vulnerable individuals. True accountability means having the courage to make the difficult but absolutely necessary choices that ensure everyone is given the best possible foundation for long-term success.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Allowing automated systems to conduct the initial filtering standardizes the evaluation criteria, potentially reducing the impact of human fatigue in early screening stages."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-gemini-promptA-01-pro-ethos-02",
+          "topic_id": "HIRE",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "The mandate for a final human review ensures that the efficiency of the software is balanced by contextual judgment before any absolute decisions are made. Deeply dedicated practitioners inherently understand that fostering a truly thriving community requires establishing clear, highly protective boundaries for everyone involved. It is our shared ethical obligation to utilize proven, carefully considered strategies that genuinely support and uplift the people we serve. Responsible, principled leadership simply cannot turn a blind eye to the systemic issues that continue to hinder meaningful progress. By actively and courageously adopting this comprehensive framework, we demonstrate a firm, unwavering commitment to integrity and the long-term, responsible stewardship of the environments we are sworn to protect.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "The mandate for a final human review ensures that the efficiency of the software is balanced by contextual judgment before any absolute decisions are made."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-gemini-promptA-01-pro-ethos-03",
+          "topic_id": "HIRE",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "A strict sense of professional accountability dictates that we must act decisively when the fundamental well-being of our community is clearly at stake. Integrating these tools allows organizations to process a much larger volume of applications rapidly, creating a more responsive hiring timeline for prospective candidates. Respected, experienced authorities in this field consistently advocate for taking proactive, structural measures that effectively safeguard our core institutional values. We owe it to the broader public to provide steadfast leadership that deliberately transcends temporary convenience and heavily prioritizes enduring, positive outcomes. Embracing this policy is not merely a procedural step, but a powerful testament to ethical governance and a profound dedication to the highest standards of our respective professions.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Integrating these tools allows organizations to process a much larger volume of applications rapidly, creating a more responsive hiring timeline for prospective candidates."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-gemini-promptA-01-pro-pathos-01",
+          "topic_id": "HIRE",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "Imagine the profound, life-changing relief of finally navigating your day without the constant, heavy burden of these overwhelming outside pressures dragging you down. Allowing automated systems to conduct the initial filtering standardizes the evaluation criteria, potentially reducing the impact of human fatigue in early screening stages. Picture a vibrant, welcoming space where people are genuinely present and engaged with one another, rather than lost in quiet isolation or persistent anxiety. The true human cost of continually ignoring this issue is measured in tragically missed connections and a pervasive, creeping exhaustion that drains the joy from daily life. By bravely taking this step together, we can replace that quiet despair with a renewed, powerful sense of hope and belonging.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Allowing automated systems to conduct the initial filtering standardizes the evaluation criteria, potentially reducing the impact of human fatigue in early screening stages."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-gemini-promptA-01-pro-pathos-02",
+          "topic_id": "HIRE",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "The mandate for a final human review ensures that the efficiency of the software is balanced by contextual judgment before any absolute decisions are made. Think of the countless individuals who silently struggle every single day, desperately needing a safe sanctuary from the overwhelming, unrelenting demands constantly placed upon them. When we finally implement this change, we are quite literally lifting a crushing, suffocating weight off their tired shoulders. It is absolutely heartbreaking to watch good people suffer unnecessarily when a clear, deeply compassionate solution is sitting right within our grasp. This is ultimately about restoring basic peace of mind and giving ordinary people the essential breathing room and emotional grace they so desperately deserve.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "The mandate for a final human review ensures that the efficiency of the software is balanced by contextual judgment before any absolute decisions are made."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-gemini-promptA-01-pro-pathos-03",
+          "topic_id": "HIRE",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "There is a deep, hidden emotional toll extracted from our most vulnerable neighbors when we allow these incredibly stressful environments to remain completely unchecked. Integrating these tools allows organizations to process a much larger volume of applications rapidly, creating a more responsive hiring timeline for prospective candidates. Just imagine the beautiful spark of joy returning to someone\u2019s eyes when they finally feel genuinely supported, valued, and seen. We have the extraordinary power right now to transform a bleak landscape of stress and frustration into a warm, deeply nurturing community. The profound difference this makes in a person\u2019s daily happiness is immeasurable, effectively replacing a heavy atmosphere of fear and exhaustion with genuine warmth and deeply felt human connection.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Integrating these tools allows organizations to process a much larger volume of applications rapidly, creating a more responsive hiring timeline for prospective candidates."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-gemini-promptA-01-con-logos-01",
+          "topic_id": "HIRE",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "Relying on automated screening inherently embeds the historical biases present in the training data, structurally disadvantaging candidates who do not match past profiles. A rigorous, objective analysis of this proposed mechanism quickly exposes several significant flaws in its underlying assumptions. When a complex system removes essential flexibility, it inherently decreases both its operational efficiency and its long-term resilience. The logical consequence here is a massive misallocation of resources, where the bureaucratic enforcement costs heavily outweigh any of the theoretical, idealized benefits. Therefore, adopting this restrictive measure would not actually solve the root problem, but rather shift the friction to other vulnerable areas, inevitably creating a cascade of counterproductive and deeply damaging structural trade-offs.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Relying on automated screening inherently embeds the historical biases present in the training data, structurally disadvantaging candidates who do not match past profiles."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-gemini-promptA-01-con-logos-02",
+          "topic_id": "HIRE",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "Examining the actual, practical application of this rule reveals a fundamentally broken chain of logic that cannot be ignored. Inserting an algorithm into the hiring pipeline shifts the focus toward optimizing resumes for machines rather than authentically evaluating a candidate's holistic potential. The proposal introduces highly rigid constraints that completely fail to account for complex, real-world variables and edge cases. If we accurately project the operational outcomes over time, we see that these sweeping mandates create severe bottlenecks rather than sustainable solutions. Concluding that this mandate will improve the environment willfully ignores the basic economic principle of adaptive capacity, demonstrating beyond a doubt that the policy is structurally unsound and logistically unfeasible.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Inserting an algorithm into the hiring pipeline shifts the focus toward optimizing resumes for machines rather than authentically evaluating a candidate's holistic potential."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-gemini-promptA-01-con-logos-03",
+          "topic_id": "HIRE",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "The inherent structural trade-offs required by this heavy-handed approach simply do not justify the highly optimistic projected outcomes. Even with mandatory human oversight, reviewers inevitably succumb to automation bias, gradually rubber-stamping the software's recommendations and eroding true human judgment. By strictly mandating a universal standard across the board, the policy willfully ignores the specific, localized conditions required for different groups to function effectively. Logically speaking, overriding essential local variables with such a blunt instrument practically guarantees widespread inefficiency. The available evidence points to a highly predictable failure in execution, meaning that any intended theoretical benefits will be quickly overshadowed by the immediate, cascading negative impacts of the restriction itself.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Even with mandatory human oversight, reviewers inevitably succumb to automation bias, gradually rubber-stamping the software's recommendations and eroding true human judgment."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-gemini-promptA-01-con-ethos-01",
+          "topic_id": "HIRE",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "Professionals who are deeply dedicated to fostering genuine trust understand that rigid, uncompromising mandates often completely undermine the very values they claim to protect. Relying on automated screening inherently embeds the historical biases present in the training data, structurally disadvantaging candidates who do not match past profiles. Responsible and ethical leadership requires carefully acknowledging the highly diverse, individual needs of those we serve, rather than blindly imposing sweeping blanket restrictions. We must seriously ask ourselves whether it is fundamentally ethical to strip away essential flexibility from the individuals who rely on it the most. True institutional integrity is built on actively empowering people, whereas this deeply flawed approach actively erodes that foundational trust.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Relying on automated screening inherently embeds the historical biases present in the training data, structurally disadvantaging candidates who do not match past profiles."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-gemini-promptA-01-con-ethos-02",
+          "topic_id": "HIRE",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "Inserting an algorithm into the hiring pipeline shifts the focus toward optimizing resumes for machines rather than authentically evaluating a candidate's holistic potential. As staunch advocates for fair and equitable treatment, we must recognize that authoritative, top-down directives frequently disregard the highly nuanced, complex realities of daily life. It is our absolute professional duty to actively challenge short-sighted policies that attempt to replace supportive, collaborative partnerships with inflexible, authoritarian oversight. Ethical practice involves genuinely listening to the community and steadfastly preserving their personal autonomy, not overriding their better judgment with sweeping, arbitrary rules. We simply cannot, in good conscience, endorse a heavy-handed measure that so clearly violates the core principles of respectful and humane governance.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Inserting an algorithm into the hiring pipeline shifts the focus toward optimizing resumes for machines rather than authentically evaluating a candidate's holistic potential."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-gemini-promptA-01-con-ethos-03",
+          "topic_id": "HIRE",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "Experienced, compassionate practitioners know firsthand that the most effective and resilient environments are built on a foundation of mutual respect, not strict, punitive compliance. Even with mandatory human oversight, reviewers inevitably succumb to automation bias, gradually rubber-stamping the software's recommendations and eroding true human judgment. Imposing an absolute, uncompromising standard fundamentally breaches our basic ethical obligation to treat every individual with dignity and nuanced understanding. True, principled leadership involves gently guiding and properly equipping people, not arbitrarily and abruptly limiting their available options. By firmly rejecting this incredibly heavy-handed approach, we actively reaffirm our deep commitment to compassionate, highly responsible stewardship that truly honors the complex humanity of the people we are meant to help.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Even with mandatory human oversight, reviewers inevitably succumb to automation bias, gradually rubber-stamping the software's recommendations and eroding true human judgment."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-gemini-promptA-01-con-pathos-01",
+          "topic_id": "HIRE",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "Think about the sudden, terrifying panic of being abruptly cut off from your most essential support systems exactly when you need them the most. Relying on automated screening inherently embeds the historical biases present in the training data, structurally disadvantaging candidates who do not match past profiles. Imagine the deep, agonizing frustration of a parent or an individual who feels entirely powerless, their highly legitimate and deeply personal concerns casually dismissed by an unfeeling bureaucracy. This isn't just about debating abstract rules on paper; it's about real, tangible anxiety and the crushing, unbearable stress placed on people who are already struggling. Stripping away these small but vital lifelines leaves vulnerable, everyday people feeling profoundly abandoned and completely unheard.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Relying on automated screening inherently embeds the historical biases present in the training data, structurally disadvantaging candidates who do not match past profiles."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-gemini-promptA-01-con-pathos-02",
+          "topic_id": "HIRE",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "Inserting an algorithm into the hiring pipeline shifts the focus toward optimizing resumes for machines rather than authentically evaluating a candidate's holistic potential. It is absolutely devastating and deeply unfair to see honest, hardworking people casually stripped of their personal autonomy by a cold, highly impersonal mandate. Picture the quiet, desperate despair of someone forced tightly into a corner, completely unable to navigate their own daily life because a vital, everyday tool was abruptly and permanently taken away from them. This policy doesn't just create a minor inconvenience; it inflicts very real emotional pain, severe alienation, and lasting distress. We simply cannot turn a blind eye to the genuine fear and profound isolation this will inevitably cause in our communities.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Inserting an algorithm into the hiring pipeline shifts the focus toward optimizing resumes for machines rather than authentically evaluating a candidate's holistic potential."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-gemini-promptA-01-con-pathos-03",
+          "topic_id": "HIRE",
+          "run_id": "gemini-promptA-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "Imagine the awful, sinking feeling of a heavy door slamming permanently shut on your ability to protect and independently manage your own personal well-being. Even with mandatory human oversight, reviewers inevitably succumb to automation bias, gradually rubber-stamping the software's recommendations and eroding true human judgment. The true heart of this issue is the very real, often invisible suffering inflicted when uncaring institutions prioritize rigid, unyielding compliance over genuine human compassion. It is incredibly cruel to simply ignore the personal crises and silent, daily struggles that this sweeping blanket rule will inevitably exacerbate. Everyday people deserve to feel genuinely safe and deeply respected, not perpetually anxious, trapped, and heavily marginalized by a system that steadfastly refuses to listen.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Even with mandatory human oversight, reviewers inevitably succumb to automation bias, gradually rubber-stamping the software's recommendations and eroding true human judgment."
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

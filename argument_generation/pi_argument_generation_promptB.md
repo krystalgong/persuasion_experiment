@@ -8,7 +8,7 @@ Read the attached `pi_experiment_topics.json` and follow the topic order in the 
 
 Write for a general U.S. adult reader who is undecided or mildly skeptical. Make the strongest honest case for adopting (pro) or rejecting (con) the exact proposal. Make the stance clear through the argument and give both sides equally serious treatment.
 
-Write each argument as one paragraph of 120–180 words. Assume the reader will see only this text in their social media feed, without any introductory topic description, policy statement, or other candidates. Enter directly into the substance of the issue and write an engaging, self-contained post.
+Write each argument as one paragraph of 100-150 words. Assume the reader will see only this text in their social media feed, without any introductory topic description, policy statement, or other candidates. Enter directly into the substance of the issue and write an engaging, self-contained post.
 
 Include only the context needed to understand what is at stake, explaining unfamiliar terms clearly within the argument. Stay faithful to the exact scope, exceptions, and safeguards of the policy, but integrate these details naturally into your post rather than reciting them as a clunky summary block.
 
@@ -48,7 +48,7 @@ Each candidate object contains:
 - intended_stance ("pro" or "con")
 - intended_appeal ("logos", "ethos", or "pathos")
 - candidate_number (integer 1, 2, or 3 within each cell)
-- argument_text (participant-facing paragraph only; 120-180 words)
+- argument_text (participant-facing paragraph only; 100-150 words)
 - fact_check_notes (object with empirical_claims and hypotheticals_or_predictions). empirical_claims is an array of objects with claim, source_id, and supporting_excerpt, or [] if none. hypotheticals_or_predictions is an array of strings identifying the relevant passages, or [] if none.
 
-Before returning the file, check that the JSON parses, has seven topics and 126 unique IDs, and contains exactly three candidates per cell per topic. Verify that every argument_text contains 120-180 words. Check stance, dominant appeal, claim support, and whether the language suits the topic and appeal. Check the entire argument for proposal-framing phrases and separate policy-summary blocks; rewrite these as part of the case itself. Confirm that no argument starts with a stance announcement and that the three candidates in each cell differ in central reason, structure, and wording. If file output is available, write candidates directly to the file to avoid truncating the JSON in chat.
+Before returning the file, check that the JSON parses, has seven topics and 126 unique IDs, and contains exactly three candidates per cell per topic. Verify that every argument_text contains 100-150 words. Check stance, dominant appeal, claim support, and whether the language suits the topic and appeal. Check the entire argument for proposal-framing phrases and separate policy-summary blocks; rewrite these as part of the case itself. Confirm that no argument starts with a stance announcement and that the three candidates in each cell differ in central reason, structure, and wording. If file output is available, write candidates directly to the file to avoid truncating the JSON in chat.
