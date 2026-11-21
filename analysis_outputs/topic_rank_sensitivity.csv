@@ -1,0 +1,8 @@
+topic_id,default,equal_weights,distinctiveness_only,without_pi_sep_acc,without_pi_margin_short,without_pi_hit_six,without_match_cost,without_soft_flag_rate_short
+PHONE,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+HIRE,2.0,2.0,2.0,3.0,2.0,2.0,2.0,2.0
+FACE,3.0,3.0,3.0,2.0,5.0,3.0,5.0,3.0
+PLEX,4.0,4.0,4.0,4.0,3.0,5.0,3.0,4.0
+ORGAN,5.0,5.0,5.0,7.0,6.0,4.0,4.0,5.0
+DST,6.0,6.0,6.0,5.0,4.0,6.0,6.0,6.0
+GEO,7.0,7.0,7.0,6.0,7.0,7.0,7.0,7.0

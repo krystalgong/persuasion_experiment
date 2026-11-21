@@ -1,0 +1,7 @@
+topic_id,generated,pass_text_gates,pass_llm_gates,pass_quality,recommended,reserve
+PHONE,108,92,70,50,31,1
+HIRE,108,88,65,45,32,1
+FACE,108,80,64,41,33,0
+PLEX,108,86,62,42,32,1
+ORGAN,108,89,61,37,30,0
+total,540,435,322,215,158,3

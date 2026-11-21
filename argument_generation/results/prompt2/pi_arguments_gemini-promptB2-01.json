@@ -1,5 +1,5 @@
 {
-  "run_id": "gemini-promptB2-01",
+  "run_id": "gemini-promptB2-full",
   "topics": [
     {
       "topic_id": "PHONE",
@@ -7,9 +7,9 @@
       "policy_statement": "Public middle and high schools should prohibit students’ recreational cellphone use throughout the school day, including breaks, with exceptions for medical and accessibility needs and urgent communication authorized by school staff.",
       "candidates": [
         {
-          "candidate_id": "PHONE-gemini-promptB2-01-pro-logos-01",
+          "candidate_id": "PHONE-gemini-promptB2-full-pro-logos-01",
           "topic_id": "PHONE",
-          "run_id": "gemini-promptB2-01",
+          "run_id": "gemini-promptB2-full",
           "intended_stance": "pro",
           "intended_appeal": "logos",
           "candidate_number": 1,
@@ -17,15 +17,14 @@
           "fact_check_notes": {
             "empirical_claims": [],
             "hypotheticals_or_predictions": [
-              "The direct result of a full-day ban is a continuous block of time dedicated to learning without digital fragmentation.",
-              "By removing the constant pull of social media, students can finish assignments more efficiently and retain information better."
+              "The direct result of a full-day ban is a continuous block of time dedicated to learning without digital fragmentation."
             ]
           }
         },
         {
-          "candidate_id": "PHONE-gemini-promptB2-01-pro-logos-02",
+          "candidate_id": "PHONE-gemini-promptB2-full-pro-logos-02",
           "topic_id": "PHONE",
-          "run_id": "gemini-promptB2-01",
+          "run_id": "gemini-promptB2-full",
           "intended_stance": "pro",
           "intended_appeal": "logos",
           "candidate_number": 2,
@@ -33,15 +32,14 @@
           "fact_check_notes": {
             "empirical_claims": [],
             "hypotheticals_or_predictions": [
-              "The direct consequence of allowing recreational phones during downtime is that students retreat into their screens rather than practicing how to hold a conversation.",
               "Without the digital crutch, they interact more with their peers, read body language, and build actual friendships."
             ]
           }
         },
         {
-          "candidate_id": "PHONE-gemini-promptB2-01-pro-logos-03",
+          "candidate_id": "PHONE-gemini-promptB2-full-pro-logos-03",
           "topic_id": "PHONE",
-          "run_id": "gemini-promptB2-01",
+          "run_id": "gemini-promptB2-full",
           "intended_stance": "pro",
           "intended_appeal": "logos",
           "candidate_number": 3,
@@ -49,15 +47,14 @@
           "fact_check_notes": {
             "empirical_claims": [],
             "hypotheticals_or_predictions": [
-              "When phones are permitted in hallways but restricted in class, students inevitably carry the distraction into the lesson...",
               "A clear, all-day rule against recreational use removes these gray areas entirely."
             ]
           }
         },
         {
-          "candidate_id": "PHONE-gemini-promptB2-01-con-logos-01",
+          "candidate_id": "PHONE-gemini-promptB2-full-con-logos-01",
           "topic_id": "PHONE",
-          "run_id": "gemini-promptB2-01",
+          "run_id": "gemini-promptB2-full",
           "intended_stance": "con",
           "intended_appeal": "logos",
           "candidate_number": 1,
@@ -65,15 +62,14 @@
           "fact_check_notes": {
             "empirical_claims": [],
             "hypotheticals_or_predictions": [
-              "Relying entirely on the front office staff to authorize and relay every 'urgent' logistical message will create an unnecessary administrative bottleneck.",
               "The inevitable result is more confusion at the end of the school day, not less."
             ]
           }
         },
         {
-          "candidate_id": "PHONE-gemini-promptB2-01-con-logos-02",
+          "candidate_id": "PHONE-gemini-promptB2-full-con-logos-02",
           "topic_id": "PHONE",
-          "run_id": "gemini-promptB2-01",
+          "run_id": "gemini-promptB2-full",
           "intended_stance": "con",
           "intended_appeal": "logos",
           "candidate_number": 2,
@@ -81,15 +77,14 @@
           "fact_check_notes": {
             "empirical_claims": [],
             "hypotheticals_or_predictions": [
-              "By enforcing a complete ban on phones during the school day, we are missing a critical opportunity to teach digital literacy and self-regulation.",
-              "When they eventually graduate... they simply won't have the necessary skills to handle it."
+              "When they eventually graduate and enter environments where no one is policing their screen time, they simply won't have the necessary skills to handle it."
             ]
           }
         },
         {
-          "candidate_id": "PHONE-gemini-promptB2-01-con-logos-03",
+          "candidate_id": "PHONE-gemini-promptB2-full-con-logos-03",
           "topic_id": "PHONE",
-          "run_id": "gemini-promptB2-01",
+          "run_id": "gemini-promptB2-full",
           "intended_stance": "con",
           "intended_appeal": "logos",
           "candidate_number": 3,
@@ -102,9 +97,9 @@
           }
         },
         {
-          "candidate_id": "PHONE-gemini-promptB2-01-pro-ethos-01",
+          "candidate_id": "PHONE-gemini-promptB2-full-pro-ethos-01",
           "topic_id": "PHONE",
-          "run_id": "gemini-promptB2-01",
+          "run_id": "gemini-promptB2-full",
           "intended_stance": "pro",
           "intended_appeal": "ethos",
           "candidate_number": 1,
@@ -115,9 +110,9 @@
           }
         },
         {
-          "candidate_id": "PHONE-gemini-promptB2-01-pro-ethos-02",
+          "candidate_id": "PHONE-gemini-promptB2-full-pro-ethos-02",
           "topic_id": "PHONE",
-          "run_id": "gemini-promptB2-01",
+          "run_id": "gemini-promptB2-full",
           "intended_stance": "pro",
           "intended_appeal": "ethos",
           "candidate_number": 2,
@@ -128,9 +123,9 @@
           }
         },
         {
-          "candidate_id": "PHONE-gemini-promptB2-01-pro-ethos-03",
+          "candidate_id": "PHONE-gemini-promptB2-full-pro-ethos-03",
           "topic_id": "PHONE",
-          "run_id": "gemini-promptB2-01",
+          "run_id": "gemini-promptB2-full",
           "intended_stance": "pro",
           "intended_appeal": "ethos",
           "candidate_number": 3,
@@ -141,9 +136,9 @@
           }
         },
         {
-          "candidate_id": "PHONE-gemini-promptB2-01-con-ethos-01",
+          "candidate_id": "PHONE-gemini-promptB2-full-con-ethos-01",
           "topic_id": "PHONE",
-          "run_id": "gemini-promptB2-01",
+          "run_id": "gemini-promptB2-full",
           "intended_stance": "con",
           "intended_appeal": "ethos",
           "candidate_number": 1,
@@ -154,9 +149,9 @@
           }
         },
         {
-          "candidate_id": "PHONE-gemini-promptB2-01-con-ethos-02",
+          "candidate_id": "PHONE-gemini-promptB2-full-con-ethos-02",
           "topic_id": "PHONE",
-          "run_id": "gemini-promptB2-01",
+          "run_id": "gemini-promptB2-full",
           "intended_stance": "con",
           "intended_appeal": "ethos",
           "candidate_number": 2,
@@ -167,9 +162,9 @@
           }
         },
         {
-          "candidate_id": "PHONE-gemini-promptB2-01-con-ethos-03",
+          "candidate_id": "PHONE-gemini-promptB2-full-con-ethos-03",
           "topic_id": "PHONE",
-          "run_id": "gemini-promptB2-01",
+          "run_id": "gemini-promptB2-full",
           "intended_stance": "con",
           "intended_appeal": "ethos",
           "candidate_number": 3,
@@ -180,9 +175,9 @@
           }
         },
         {
-          "candidate_id": "PHONE-gemini-promptB2-01-pro-pathos-01",
+          "candidate_id": "PHONE-gemini-promptB2-full-pro-pathos-01",
           "topic_id": "PHONE",
-          "run_id": "gemini-promptB2-01",
+          "run_id": "gemini-promptB2-full",
           "intended_stance": "pro",
           "intended_appeal": "pathos",
           "candidate_number": 1,
@@ -190,15 +185,14 @@
           "fact_check_notes": {
             "empirical_claims": [],
             "hypotheticals_or_predictions": [
-              "When we finally put the phones away for the entire day, we force those heads up and invite them back into the real world.",
-              "We give that quiet, lonely kid a desperate chance to be seen, to share a joke, to find a real friend."
+              "When we finally put the phones away for the entire day, we force those heads up and invite them back into the real world."
             ]
           }
         },
         {
-          "candidate_id": "PHONE-gemini-promptB2-01-pro-pathos-02",
+          "candidate_id": "PHONE-gemini-promptB2-full-pro-pathos-02",
           "topic_id": "PHONE",
-          "run_id": "gemini-promptB2-01",
+          "run_id": "gemini-promptB2-full",
           "intended_stance": "pro",
           "intended_appeal": "pathos",
           "candidate_number": 2,
@@ -206,15 +200,14 @@
           "fact_check_notes": {
             "empirical_claims": [],
             "hypotheticals_or_predictions": [
-              "Banning recreational phones gives these overwhelmed kids a badly needed sanctuary.",
-              "For just a few hours a day, they can finally breathe."
+              "Banning recreational phones gives these overwhelmed kids a badly needed sanctuary."
             ]
           }
         },
         {
-          "candidate_id": "PHONE-gemini-promptB2-01-pro-pathos-03",
+          "candidate_id": "PHONE-gemini-promptB2-full-pro-pathos-03",
           "topic_id": "PHONE",
-          "run_id": "gemini-promptB2-01",
+          "run_id": "gemini-promptB2-full",
           "intended_stance": "pro",
           "intended_appeal": "pathos",
           "candidate_number": 3,
@@ -222,15 +215,14 @@
           "fact_check_notes": {
             "empirical_claims": [],
             "hypotheticals_or_predictions": [
-              "But when a school finally puts away the phones, the entire energy in the room shifts beautifully.",
-              "The heavy frustration melts away, replaced by the pure joy of seeing a student’s eyes light up..."
+              "But when a school finally puts away the phones, the entire energy in the room shifts beautifully."
             ]
           }
         },
         {
-          "candidate_id": "PHONE-gemini-promptB2-01-con-pathos-01",
+          "candidate_id": "PHONE-gemini-promptB2-full-con-pathos-01",
           "topic_id": "PHONE",
-          "run_id": "gemini-promptB2-01",
+          "run_id": "gemini-promptB2-full",
           "intended_stance": "con",
           "intended_appeal": "pathos",
           "candidate_number": 1,
@@ -243,9 +235,9 @@
           }
         },
         {
-          "candidate_id": "PHONE-gemini-promptB2-01-con-pathos-02",
+          "candidate_id": "PHONE-gemini-promptB2-full-con-pathos-02",
           "topic_id": "PHONE",
-          "run_id": "gemini-promptB2-01",
+          "run_id": "gemini-promptB2-full",
           "intended_stance": "con",
           "intended_appeal": "pathos",
           "candidate_number": 2,
@@ -258,9 +250,9 @@
           }
         },
         {
-          "candidate_id": "PHONE-gemini-promptB2-01-con-pathos-03",
+          "candidate_id": "PHONE-gemini-promptB2-full-con-pathos-03",
           "topic_id": "PHONE",
-          "run_id": "gemini-promptB2-01",
+          "run_id": "gemini-promptB2-full",
           "intended_stance": "con",
           "intended_appeal": "pathos",
           "candidate_number": 3,
@@ -269,6 +261,1596 @@
             "empirical_claims": [],
             "hypotheticals_or_predictions": [
               "In a moment of deep, overwhelming grief or paralyzing fear, they are treated with suspicion rather than compassion."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "topic_id": "PLEX",
+      "topic_name": "Permit small multifamily housing",
+      "policy_statement": "Cities should allow duplexes and triplexes on residential lots currently restricted to single-family homes, subject to existing building safety, height, setback, and infrastructure requirements.",
+      "candidates": [
+        {
+          "candidate_id": "PLEX-gemini-promptB2-full-pro-logos-01",
+          "topic_id": "PLEX",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "Consider the simple math of our housing shortage. We have empty lots restricted to single-family homes while young professionals and families are priced out. Allowing duplexes and triplexes on these same lots doubles or triples the housing supply without needing new sprawling developments. Opponents worry about infrastructure, but this policy explicitly requires all new builds to meet existing safety, height, and setback requirements. That means the neighborhood's footprint doesn't change drastically, but the efficiency of the land skyrockets. It is a logical trade-off: use the space we already have more effectively to bring down costs and give more people a place to live.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Allowing duplexes and triplexes on these same lots doubles or triples the housing supply without needing new sprawling developments."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-gemini-promptB2-full-pro-logos-02",
+          "topic_id": "PLEX",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "If you look at the cause of skyrocketing rent, it comes down to a lack of available units. When cities lock up residential land for single-family homes only, they artificially restrict the supply. Permitting small multifamily housing directly addresses this bottleneck. Yes, there may be slight increases in local traffic, but the economic benefit of affordable living far outweighs the minor inconvenience of a few extra cars on the street. Because these triplexes must adhere to current height and safety standards, they blend seamlessly into the existing streetscape. It is a practical, measured approach to solving a massive economic problem right in our own backyards.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Permitting small multifamily housing directly addresses this bottleneck."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-gemini-promptB2-full-pro-logos-03",
+          "topic_id": "PLEX",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "Think about the environmental and economic cost of suburban sprawl. When cities cannot build duplexes or triplexes internally, development is forced outward, requiring massive investments in new roads, water lines, and emergency services. Allowing gentle density in existing neighborhoods utilizes the infrastructure that is already built and paid for. Some residents fear overcrowded schools, but increased property tax revenue from multiple units on a single lot directly funds local services. By optimizing the land we have, we create a more sustainable tax base and reduce the need for endless highway expansion. It simply makes fiscal and environmental sense.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Allowing gentle density in existing neighborhoods utilizes the infrastructure that is already built and paid for."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-gemini-promptB2-full-con-logos-01",
+          "topic_id": "PLEX",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "Suppose a quiet neighborhood of single-family homes suddenly sees a surge in duplexes and triplexes. The immediate, logical consequence is a massive strain on local resources that were never designed for high density. Even if new builds meet height requirements, tripling the number of households on a street means tripling the number of cars competing for limited street parking. Proponents argue this solves the housing crisis, but ignoring the physical limits of neighborhood infrastructure like water pressure, sewage capacity, and parking space creates entirely new logistical nightmares. We cannot simply squeeze three families onto a lot built for one without overwhelming the system.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "The immediate, logical consequence is a massive strain on local resources that were never designed for high density."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-gemini-promptB2-full-con-logos-02",
+          "topic_id": "PLEX",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "Consider the economic reality of real estate development. When developers are allowed to build triplexes on single-family lots, the land value naturally skyrockets because the lot can now generate three times the rental income. This incentivizes developers to outbid regular families looking to buy a starter home, tear it down, and build rental units. Instead of creating affordable homeownership, this policy could simply consolidate property into the hands of corporate landlords. The trade-off is losing accessible single-family starter homes in exchange for more expensive rental units. The logic that this automatically lowers housing costs completely ignores the speculative nature of the housing market.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Instead of creating affordable homeownership, this policy could simply consolidate property into the hands of corporate landlords."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-gemini-promptB2-full-con-logos-03",
+          "topic_id": "PLEX",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "Think about the practical disruption to daily life when residential zoning laws are rewritten overnight. A neighborhood's layout, from the width of its streets to the size of its storm drains, is engineered for a specific population density. Allowing multi-family housing across the board bypasses the necessary step of assessing whether a specific block can actually handle the influx. While solving the housing shortage is critical, applying a blanket allowance for triplexes completely ignores localized logistical constraints. It is far more sensible to target high-density housing near transit hubs rather than randomly distributing it across single-family streets and hoping the old infrastructure holds up.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Allowing multi-family housing across the board bypasses the necessary step of assessing whether a specific block can actually handle the influx."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-gemini-promptB2-full-pro-ethos-01",
+          "topic_id": "PLEX",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "As members of a shared community, we have a fundamental responsibility to ensure our cities remain accessible to everyone, not just those who can afford a sprawling single-family home. I believe it is deeply unfair to pull the ladder up behind us and block teachers, nurses, and young families from living in the neighborhoods they serve. Supporting duplexes and triplexes is a principled commitment to inclusivity and fairness. By keeping existing height and safety standards in place, we respect the physical character of our streets while honoring our moral obligation to provide reasonable housing options for our neighbors.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": []
+          }
+        },
+        {
+          "candidate_id": "PLEX-gemini-promptB2-full-pro-ethos-02",
+          "topic_id": "PLEX",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "I respect the pride people take in their neighborhoods, but true community pride means welcoming new neighbors, not building invisible walls through exclusionary zoning. We must trust our local builders and city planners to integrate small multifamily units safely and beautifully into existing lots. Supporting this policy shows a practical, mature approach to urban growth. It demonstrates that we value human beings and their need for shelter over rigid adherence to outdated zoning laws. I firmly stand behind updating these rules because it is the right, responsible way to build a thriving, dynamic city that works for all of its residents.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": []
+          }
+        },
+        {
+          "candidate_id": "PLEX-gemini-promptB2-full-pro-ethos-03",
+          "topic_id": "PLEX",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "Good governance requires looking at the big picture and making adjustments when old systems fail. Our current housing policies are failing an entire generation. I believe we owe it to our children and essential workers to create a housing market they can actually participate in. By endorsing the construction of duplexes and triplexes, we are taking a credible, balanced step forward. This isn't about destroying neighborhood character; it's about responsibly evolving it. We can maintain our strict safety and setback requirements while finally acting with the fairness and foresight needed to sustain our community's future.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": []
+          }
+        },
+        {
+          "candidate_id": "PLEX-gemini-promptB2-full-con-ethos-01",
+          "topic_id": "PLEX",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "I completely understand the urgent need for more housing, but we must also respect the commitments made to existing homeowners. When families purchase a single-family home, they invest their life savings based on a specific set of zoning rules and community expectations. Changing those rules across the board feels like a breach of trust. It is unfair to suddenly alter the fundamental nature of a neighborhood without giving the current residents a say. We should be finding responsible ways to build affordable housing that do not involve upending the established, hard-earned communities that people have spent decades building and maintaining.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": []
+          }
+        },
+        {
+          "candidate_id": "PLEX-gemini-promptB2-full-con-ethos-02",
+          "topic_id": "PLEX",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "A community thrives on stability and mutual respect. I believe that forcing small multifamily housing into areas explicitly designed for single families undermines the fundamental trust between residents and city planners. While I deeply sympathize with those struggling to find homes, we cannot solve this crisis by imposing blanket mandates that ignore the unique character of individual neighborhoods. We have a responsibility to govern with nuance. It is an overreach of authority to strip away single-family zoning entirely, rather than doing the hard work of developing targeted, appropriate areas for high-density living.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": []
+          }
+        },
+        {
+          "candidate_id": "PLEX-gemini-promptB2-full-con-ethos-03",
+          "topic_id": "PLEX",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "Civic responsibility means protecting the quality of life for everyone, including those who have already established their lives in quiet, single-family neighborhoods. I strongly oppose this policy because it feels like a rushed, sweeping solution that disregards the careful planning that built our suburbs. We owe it to our residents to maintain the peaceful environments they worked so hard to afford. Planners should be focusing their efforts on revitalizing commercial zones or empty lots, rather than relying on a top-down mandate that disrespects the investments and lifestyle choices of established, long-term homeowners.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": []
+          }
+        },
+        {
+          "candidate_id": "PLEX-gemini-promptB2-full-pro-pathos-01",
+          "topic_id": "PLEX",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "Imagine a young couple, both working full-time, spending every weekend touring open houses only to be outbid time and time again. The crushing disappointment of realizing they can never afford a home in the city they grew up in is devastating. By allowing duplexes and triplexes, we can finally offer them a lifeline. Picture the profound relief and joy on their faces when they finally get the keys to a modest, beautiful duplex right in their hometown. We cannot let the dream of homeownership die for an entire generation. We absolutely must open our neighborhoods and give them a chance to build a life here.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Picture the profound relief and joy on their faces when they finally get the keys to a modest, beautiful duplex right in their hometown."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-gemini-promptB2-full-pro-pathos-02",
+          "topic_id": "PLEX",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "Think of the retired grandmother who wants nothing more than to downsize and stay in the neighborhood she loves, but can't find anything smaller than a four-bedroom house. She is slowly being forced out of the community where she raised her children, simply because there are no small options available. Permitting triplexes means she could move into a manageable unit right down the street from her lifelong friends. It is heartbreaking to watch our elders and our youth get pushed away. We have to embrace gentle housing options so that families can stay close, connected, and supported in the places they call home.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Permitting triplexes means she could move into a manageable unit right down the street from her lifelong friends."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-gemini-promptB2-full-pro-pathos-03",
+          "topic_id": "PLEX",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "Picture a vibrant neighborhood filled with diverse voices, where a teacher can afford to live on the same street as the school where she works. Right now, skyrocketing costs are tearing the heart out of our communities, forcing the people who serve us to endure grueling, hours-long commutes. The exhaustion and stress they face every day is entirely preventable. If we simply allow small multi-family homes, we can welcome these essential people back into our daily lives. We desperately need to restore the warmth and diversity of our streets before our neighborhoods become exclusive, empty fortresses for only the wealthiest few.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If we simply allow small multi-family homes, we can welcome these essential people back into our daily lives."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-gemini-promptB2-full-con-pathos-01",
+          "topic_id": "PLEX",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "Imagine saving every penny for years to finally buy a home on a quiet, peaceful street, a safe place for your kids to ride their bikes. Now, suppose the lot next door is bought by a developer, torn down, and replaced by a crowded triplex. Suddenly, the street is lined with overflowing trash cans, strangers' cars block your driveway, and the peace you worked your entire life to achieve is completely shattered. It is deeply unfair and profoundly upsetting to watch the sanctuary of your neighborhood be erased overnight. We cannot let a blanket policy destroy the quiet comfort our families depend on.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Suddenly, the street is lined with overflowing trash cans, strangers' cars block your driveway, and the peace you worked your entire life to achieve is completely shattered."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-gemini-promptB2-full-con-pathos-02",
+          "topic_id": "PLEX",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "Picture the magnificent, century-old trees that line our historic single-family streets. When developers rush in to maximize profit by squeezing three units onto a single lot, those beautiful green spaces are the first things to be bulldozed and paved over for parking. It is absolutely heartbreaking to watch the unique charm, history, and natural beauty of a beloved neighborhood be permanently destroyed for the sake of density. Once that character is gone, we can never get it back. We must fiercely protect the irreplaceable soul of our communities before they are turned into unrecognizable, concrete rental blocks.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Once that character is gone, we can never get it back."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-gemini-promptB2-full-con-pathos-03",
+          "topic_id": "PLEX",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "Think of the deep anxiety a family feels when they realize their quiet cul-de-sac is about to be transformed into a busy, high-traffic transit zone. The fear that their children are no longer safe playing in the front yard is real and entirely justified. When city planners force multi-family units into spaces never meant to handle them, they strip away the deep sense of security that makes a house a home. It is terrifying to feel like you have absolutely no control over the future of your own street. We shouldn't inflict this kind of chronic stress and uncertainty on hard-working families.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "When city planners force multi-family units into spaces never meant to handle them, they strip away the deep sense of security that makes a house a home."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "topic_id": "DST",
+      "topic_name": "Permanent daylight saving time",
+      "policy_statement": "U.S. communities that currently change their clocks twice a year should stop changing them and keep the summer clock setting (daylight saving time) all year.",
+      "candidates": [
+        {
+          "candidate_id": "DST-gemini-promptB2-full-pro-logos-01",
+          "topic_id": "DST",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "Consider the direct economic logic of permanent daylight saving time. When the sun stays out later in the evening, consumer behavior drastically changes. People are significantly more likely to shop, dine out, and attend local events when it is still light outside after work. Ending the biannual clock change permanently extends these profitable evening hours year-round. While opponents worry about darker mornings in the winter, the trade-off is a massive, sustained boost to local small businesses during the hours when most people are actually awake and active. It makes practical sense to align our daylight with our modern, post-work economy.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "People are significantly more likely to shop, dine out, and attend local events when it is still light outside after work."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-gemini-promptB2-full-pro-logos-02",
+          "topic_id": "DST",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "If you look at the disruption caused by changing the clocks twice a year, the toll on public safety is undeniable. The week following the 'spring forward' shift always brings a spike in traffic accidents and workplace injuries due to collective sleep deprivation. By adopting permanent daylight saving time, we eliminate this artificial, entirely preventable shock to our systems. Maintaining one consistent time year-round allows our bodies to establish a stable routine. The logical consequence is a safer, more alert society. We sacrifice a bit of morning light in December to permanently end the dangerous, chaotic transition we suffer through every single year.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "The logical consequence is a safer, more alert society."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-gemini-promptB2-full-pro-logos-03",
+          "topic_id": "DST",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "Think about how we actually use our time in the modern era. The current system of falling back was designed for a society that prioritized early morning agricultural work. Today, the vast majority of our recreational and economic activity happens in the late afternoon and evening. Keeping the summer clock setting all year simply optimizes available daylight for when most Americans can actually use it. Yes, winter sunrises will happen later, but the trade-off is gaining an extra hour of usability every winter evening for sports, errands, and family time. It is a highly efficient, logical update to an outdated system.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Keeping the summer clock setting all year simply optimizes available daylight for when most Americans can actually use it."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-gemini-promptB2-full-con-logos-01",
+          "topic_id": "DST",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "Suppose we move to permanent daylight saving time. The immediate consequence in the middle of winter is that the sun won't rise until after 8:00 AM in many parts of the country. This means millions of children will be forced to walk to school or wait at bus stops in complete, pitch-black darkness. Proponents point to brighter evenings for shopping, but the trade-off is actively compromising the physical safety of children during the morning commute. The logic of the current system is that it balances daylight, ensuring mornings are reasonably bright during the harshest months. Eliminating that balance is a dangerous miscalculation.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "This means millions of children will be forced to walk to school or wait at bus stops in complete, pitch-black darkness."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-gemini-promptB2-full-con-logos-02",
+          "topic_id": "DST",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "Consider the basic biology of the human circadian rhythm. Our bodies are naturally programmed to wake up with the sun. If we permanently adopt the summer clock setting, we are forcing our internal clocks out of sync with natural light during the entire winter. The direct result of waking up in the dark for months on end is chronic grogginess and a decrease in morning productivity. While having an extra hour of evening light might be nice for recreation, the biological cost of fighting our natural sleep cycles every single winter morning far outweighs the benefits of a later sunset.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "The direct result of waking up in the dark for months on end is chronic grogginess and a decrease in morning productivity."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-gemini-promptB2-full-con-logos-03",
+          "topic_id": "DST",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "The argument for permanent daylight saving time relies heavily on the assumption that evening sunlight drives the economy, but it ignores the very real costs to morning operations. Construction crews, farmers, and delivery drivers rely on morning light to work safely and efficiently. If the clocks never fall back, these vital industries will lose a critical hour of visible, productive time during the coldest months of the year. The trade-off for a brighter evening commute for office workers is increased danger and reduced efficiency for those who work outside at dawn. Keeping the current system is a necessary, logical compromise.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If the clocks never fall back, these vital industries will lose a critical hour of visible, productive time during the coldest months of the year."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-gemini-promptB2-full-pro-ethos-01",
+          "topic_id": "DST",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "As a society, we should be willing to adopt common-sense solutions that improve our daily lives. Changing our clocks twice a year is a confusing, outdated ritual that we only continue out of sheer habit. I firmly believe it is time to take responsibility and stop needlessly disrupting everyone's sleep schedules. By committing to permanent daylight saving time, we show that we value stability and practical well-being over clinging to an old tradition. It is a sensible, respectful move to give people a unified, unchanging clock, allowing us all to manage our time without the unnecessary biannual chaos.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": []
+          }
+        },
+        {
+          "candidate_id": "DST-gemini-promptB2-full-pro-ethos-02",
+          "topic_id": "DST",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "I respect that some people worry about darker winter mornings, but we must look at the overall health of our communities. Medical professionals continually warn us about the physical stress caused by the sudden time shifts every spring. I support permanent daylight saving time because it prioritizes our collective health and stability. It is the responsible choice to eliminate an arbitrary practice that actively harms our well-being. By maintaining the summer setting, we can establish a reliable, healthy rhythm for our lives, proving that we are capable of making smart, enduring changes for the greater good.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": []
+          }
+        },
+        {
+          "candidate_id": "DST-gemini-promptB2-full-pro-ethos-03",
+          "topic_id": "DST",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "Good governance means looking at how a policy actually affects the modern citizen and having the courage to update it. The current time-change system simply does not serve us anymore. I stand strongly behind the push for permanent daylight saving time because it is a fair, practical modernization. We owe it to our communities to maximize the usable hours of the day for family and recreation. Trusting a single, year-round system shows a commitment to simplicity and efficiency. It is a straightforward, credible step toward making everyday life just a little bit easier and a lot more predictable.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": []
+          }
+        },
+        {
+          "candidate_id": "DST-gemini-promptB2-full-con-ethos-01",
+          "topic_id": "DST",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "I completely understand the frustration of changing the clocks, but I believe our first priority must always be the safety of our children. Forcing kids to navigate busy streets and wait for buses in the pitch black of winter is a risk we simply should not take. While the inconvenience of a time change is annoying, it is an incredibly arrogant overreach to prioritize evening leisure time over basic morning safety. I strongly oppose permanent daylight saving time because I believe we have a fundamental moral obligation to protect the most vulnerable members of our community during their morning routines.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": []
+          }
+        },
+        {
+          "candidate_id": "DST-gemini-promptB2-full-con-ethos-02",
+          "topic_id": "DST",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "We must have the humility to respect the natural rhythms of the world we live in. Our bodies are designed to wake with the sun, and the current system of falling back in the winter honors that basic biological reality. I believe it is a mistake to think we can just permanently mandate summer hours and ignore the deep, natural winter darkness. It feels irresponsible to impose a rigid, artificial clock on everyone just to avoid the minor hassle of changing it twice a year. We should trust the balanced system we have, which respects the changing of the seasons.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": []
+          }
+        },
+        {
+          "candidate_id": "DST-gemini-promptB2-full-con-ethos-03",
+          "topic_id": "DST",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "While a unified, unchanging clock sounds appealing in theory, a responsible community must consider the needs of everyone, not just those who work standard office hours. I stand against permanent daylight saving time because it fundamentally disrespects the laborers, builders, and farmers who absolutely depend on morning light to do their jobs safely. It is deeply unfair to burden essential morning workers with months of dangerous, dark conditions just so the rest of us can enjoy a slightly later sunset. True fairness means maintaining the compromise we already have, which balances the needs of all citizens across the entire year.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": []
+          }
+        },
+        {
+          "candidate_id": "DST-gemini-promptB2-full-pro-pathos-01",
+          "topic_id": "DST",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "Think about the pure joy of driving home from work in the winter and actually seeing the sunset instead of being plunged into immediate, depressing darkness. The current system steals our evenings, trapping us inside and making the harsh winter months feel endlessly bleak and isolating. By locking in daylight saving time permanently, we can reclaim our lives after 5:00 PM. Imagine having the time and the light to take a walk, play with your kids in the yard, or just breathe in the evening air. We desperately need to end the gloom and give ourselves that beautiful, uplifting gift of evening light.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine having the time and the light to take a walk, play with your kids in the yard, or just breathe in the evening air."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-gemini-promptB2-full-pro-pathos-02",
+          "topic_id": "DST",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "Imagine the profound, exhausting dread we all feel during that first week of the spring time change. You drag yourself out of bed, feeling sick, tired, and entirely out of sorts, completely robbed of an hour of peace. It is incredibly punishing to put our bodies through this harsh, jarring shock twice a year for absolutely no good reason. We can finally stop this exhausting cycle. By making the summer setting permanent, we give ourselves the profound relief of stability. We absolutely must end this pointless biannual suffering and give our minds and bodies the consistent rest they so desperately crave.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "You drag yourself out of bed, feeling sick, tired, and entirely out of sorts, completely robbed of an hour of peace."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-gemini-promptB2-full-pro-pathos-03",
+          "topic_id": "DST",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "Picture a vibrant neighborhood on a crisp November evening. Right now, it is a ghost town, forced into hiding by an artificially early sunset. But if we stop changing the clocks, that same evening is alive with neighbors chatting over fences, kids finishing a game of catch, and families walking their dogs. The darkness currently isolates us, cutting our days brutally short. We have a precious opportunity to rescue our evenings from the dark. We have to seize this chance to keep our communities connected, active, and alive with light all year round before another gloomy winter steals it away.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "But if we stop changing the clocks, that same evening is alive with neighbors chatting over fences, kids finishing a game of catch, and families walking their dogs."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-gemini-promptB2-full-con-pathos-01",
+          "topic_id": "DST",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "Imagine the terrifying, heart-stopping fear of a parent watching their first-grader walk to the bus stop on a freezing January morning, completely swallowed by pitch-black darkness. Under permanent daylight saving time, the sun wouldn't even begin to rise until they were already in their classrooms. It is deeply chilling to think of thousands of little kids standing on invisible, icy corners while rushed, groggy commuters speed past in the dark. We cannot, in good conscience, subject our children to this incredibly dangerous and terrifying ordeal every single winter morning just so we can have a slightly brighter evening commute.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "It is deeply chilling to think of thousands of little kids standing on invisible, icy corners while rushed, groggy commuters speed past in the dark."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-gemini-promptB2-full-con-pathos-02",
+          "topic_id": "DST",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "Picture the crushing, heavy misery of waking up for work in mid-December. Under this proposal, you will drag yourself out of bed, shower, eat breakfast, and commute, and the sky will still be the dead, ink-black of midnight. The absolute desolation of starting your day in endless, unnatural darkness for months on end is soul-crushing. Our bodies desperately crave the morning sun to feel alive and awake. Stripping that away leaves us entirely drained and depressed before the day has even begun. We shouldn't inflict this deep, seasonal misery on ourselves just to chase an illusion of endless summer.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Under this proposal, you will drag yourself out of bed, shower, eat breakfast, and commute, and the sky will still be the dead, ink-black of midnight."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-gemini-promptB2-full-con-pathos-03",
+          "topic_id": "DST",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "Think of the deep, unsettling exhaustion that will blanket the country every winter morning if we force our clocks to ignore the reality of the season. The morning light is a precious, vital lifeline that pulls us out of the harsh winter gloom. If we permanently adopt summer hours, we are sentencing ourselves to a cold, brutal, and artificially dark existence for a quarter of the year. The thought of shivering in the dark, waiting for a sun that refuses to rise, is utterly depressing. We must fiercely protect our morning light before we lose it completely to a misguided policy.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If we permanently adopt summer hours, we are sentencing ourselves to a cold, brutal, and artificially dark existence for a quarter of the year."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "topic_id": "ORGAN",
+      "topic_name": "Soft opt-out organ donation",
+      "policy_statement": "The United States should adopt an opt-out system for organ donation after death...",
+      "candidates": [
+        {
+          "candidate_id": "ORGAN-gemini-promptB2-full-pro-logos-01",
+          "topic_id": "ORGAN",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "Consider the sheer inefficiency of our current organ donation system. Right now, thousands of people who would gladly donate simply never get around to checking the box on a form, meaning their viable organs are lost. By shifting to an opt-out system, the immediate result is a massive, life-saving expansion of the donor pool. Opponents worry about consent, but the policy explicitly maintains an accessible way to refuse and mandates family consultation. If a family strongly objects, their wishes are respected. It is a highly logical trade-off: change the default setting to save thousands of lives, while keeping all the necessary ethical safeguards firmly in place.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "By shifting to an opt-out system, the immediate result is a massive, life-saving expansion of the donor pool."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-gemini-promptB2-full-pro-logos-02",
+          "topic_id": "ORGAN",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "If you look at the statistics of patients waiting for transplants, the demand far outpaces the supply, leading to entirely preventable deaths. The direct consequence of a soft opt-out policy is removing the administrative friction of signing up. People are inherently procrastinators. By making donation the default, we capture the true will of the majority who support donation but haven't filed the paperwork. The logic is simple: when you lower the barrier to entry, participation skyrockets. Because the system still requires medical professionals to consult the family before proceeding, we achieve maximum efficiency in finding matches without violating the rights of the deceased.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "By making donation the default, we capture the true will of the majority who support donation but haven't filed the paperwork."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-gemini-promptB2-full-pro-logos-03",
+          "topic_id": "ORGAN",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "Think about the heavy burden currently placed on grieving families. In an opt-in system, if a person's wishes are unknown, the family is forced to make a sudden, agonizing decision from scratch. An opt-out system logically shifts that baseline. The default assumption becomes one of generosity, which gives families a clear, positive starting point during a crisis. While some argue this is government overreach, the policy's strict requirement to respect strong family objections ensures it is not a mandate. It is a smart, structural change that optimizes the medical system's ability to recover organs while still honoring the ultimate authority of the next of kin.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "The default assumption becomes one of generosity, which gives families a clear, positive starting point during a crisis."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-gemini-promptB2-full-con-logos-01",
+          "topic_id": "ORGAN",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "Suppose an eligible adult fundamentally opposes organ donation but lacks the digital literacy or time to navigate the 'accessible' opt-out system. The direct consequence of this policy is that the state claims their body by default. Relying on presumed consent creates a massive risk of administrative errors, where individuals who wished to remain whole are harvested because a form was lost or misunderstood. Proponents argue families can object, but placing the burden on a grieving family to fight the hospital's default assumption creates an incredibly hostile environment. The logic of bodily autonomy dictates that consent must be explicit, never assumed by the state.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Relying on presumed consent creates a massive risk of administrative errors..."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-gemini-promptB2-full-con-logos-02",
+          "topic_id": "ORGAN",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "Consider the long-term impact on public trust in the medical system. If doctors are operating under an opt-out mandate, patients may naturally begin to fear that their lives won't be saved if their organs are deemed valuable. Even though the standards for declaring death do not change, the perception of a conflict of interest is inevitable. The trade-off for a potentially larger donor pool is a deep, logical erosion of trust between marginalized communities and hospitals. When the government presumes ownership of your organs upon death unless you jump through administrative hoops, it fundamentally alters the ethical foundation of medical care.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If doctors are operating under an opt-out mandate, patients may naturally begin to fear that their lives won't be saved if their organs are deemed valuable."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-gemini-promptB2-full-con-logos-03",
+          "topic_id": "ORGAN",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "The logic of a 'soft' opt-out system is entirely contradictory. The policy claims to presume consent, but then immediately requires consulting families and respecting their strong objections. The inevitable result is absolute chaos in the ICU. If a person hasn't opted out, but the family is divided or hesitant, doctors are left in a legal and ethical gray area, wasting critical time arguing over what the deceased 'probably' wanted. Instead of streamlining the process, making donation the default while allowing family vetoes will lead to more confusion, more legal threats against hospitals, and ultimately, delays that make the organs unviable anyway.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "The inevitable result is absolute chaos in the ICU."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-gemini-promptB2-full-pro-ethos-01",
+          "topic_id": "ORGAN",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "As a compassionate society, we have a profound moral duty to save lives whenever it is reasonably in our power to do so. I believe that an opt-out organ donation system perfectly aligns with our highest ethical commitments. It honors the generosity of the human spirit by making life-saving donation the standard, not the exception. I completely respect that some individuals hold personal or religious objections, which is why the clear, accessible opt-out process is so crucial. By supporting this policy, we take a responsible, principled stand for public health, ensuring that the gift of life is given every possible chance to succeed.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": []
+          }
+        },
+        {
+          "candidate_id": "ORGAN-gemini-promptB2-full-pro-ethos-02",
+          "topic_id": "ORGAN",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "I trust the dedication and ethics of our medical professionals, and I believe we should give them the best possible framework to perform miracles. A soft opt-out system is a beautifully balanced approach. It respects the sanctity of the individual by allowing anyone to easily decline, and it honors the family by keeping them intimately involved in the final decision. I strongly support this change because it removes the bureaucratic hurdles that currently block so much goodwill. It is a fair, mature policy that demonstrates our shared responsibility to look out for one another, even after we are gone.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": []
+          }
+        },
+        {
+          "candidate_id": "ORGAN-gemini-promptB2-full-pro-ethos-03",
+          "topic_id": "ORGAN",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "True leadership requires us to look at the tragic reality of our transplant waiting lists and find the courage to implement a better way. We cannot in good conscience allow people to die simply because of a lack of paperwork. I stand behind the soft opt-out model because it represents the very best of our civic values: generosity, efficiency, and deep respect for family wishes. By making donation the default, we relieve the terrible burden of choice from grieving relatives, guiding them with a presumption of altruism. It is a deeply moral, responsible way to govern a modern, caring healthcare system.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": []
+          }
+        },
+        {
+          "candidate_id": "ORGAN-gemini-promptB2-full-con-ethos-01",
+          "topic_id": "ORGAN",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "I completely understand the desperate need for more organ donors, but I firmly believe that true generosity can only come from a place of active, willing consent. An opt-out system fundamentally shifts the relationship between the citizen and the state, implying that the government has a default claim to our bodies after death. I find this to be a massive overreach of authority. We must respect the absolute right to bodily integrity. It feels deeply unfair to burden citizens with the task of actively protecting their own bodies from a state mandate. We should inspire donation through education, not subtle coercion.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": []
+          }
+        },
+        {
+          "candidate_id": "ORGAN-gemini-promptB2-full-con-ethos-02",
+          "topic_id": "ORGAN",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "A trustworthy medical system is built on the absolute assurance that a patient's rights and beliefs are paramount. I believe that assuming consent for organ donation betrays that foundational trust. While the policy allows for family objections, placing the burden of refusal on a family in the immediate, blinding shock of grief is incredibly insensitive. It is not the hospital's place to default to harvesting. We have a profound responsibility to treat every individual with absolute respect, and that means requiring explicit, affirmative permission before making irreversible decisions about their remains. I cannot support a system that presumes to know what we want.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": []
+          }
+        },
+        {
+          "candidate_id": "ORGAN-gemini-promptB2-full-con-ethos-03",
+          "topic_id": "ORGAN",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "While the goal of saving lives is universally shared, the method we use to achieve it matters deeply. I stand against the opt-out policy because it treats the human body as a public commodity by default. True ethical medical practice requires informed, explicit consent, not just the absence of a refusal form. We owe it to our citizens to maintain a system based on mutual respect and voluntary altruism. It is a failure of our moral responsibility if we prioritize administrative efficiency over the sacred, deeply personal autonomy of the individual and their grieving family.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": []
+          }
+        },
+        {
+          "candidate_id": "ORGAN-gemini-promptB2-full-pro-pathos-01",
+          "topic_id": "ORGAN",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "Imagine a father sitting by a hospital bed, watching his little girl grow weaker every single day as they wait for a heart transplant that never comes. The crushing, agonizing despair of knowing a cure exists, but just isn't available, is unimaginable. By changing our system to an opt-out model, we can instantly turn that profound despair into incredible, life-saving hope. Picture the absolute joy and tears of relief when that family finally gets the call that a match has been found. We have a precious opportunity to be the heroes in someone else's story. We desperately need to embrace this change and give the gift of life.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Picture the absolute joy and tears of relief when that family finally gets the call that a match has been found."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-gemini-promptB2-full-pro-pathos-02",
+          "topic_id": "ORGAN",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "Think of the incredible, beautiful legacy a person leaves behind when their tragic passing becomes the literal salvation of someone else. Right now, thousands of these potential miracles are lost to simple red tape, leaving desperate patients to fade away on waiting lists. An opt-out system changes everything. It ensures that in our darkest hour of loss, a brilliant spark of hope can still emerge. It is deeply moving to know that our default state as a society would be one of profound, ultimate generosity. We absolutely must make this change so that out of terrible tragedy, new life can bloom.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "It ensures that in our darkest hour of loss, a brilliant spark of hope can still emerge."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-gemini-promptB2-full-pro-pathos-03",
+          "topic_id": "ORGAN",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "Picture a grieving mother being gently told that her son’s default choice was to help others, giving her a small, guiding light of comfort in her darkest moment. The soft opt-out system doesn't just save the lives of those on the waiting list; it offers profound peace to the families left behind, wrapping them in a legacy of assumed kindness. The heavy, terrifying burden of having to make the choice from scratch is lifted from their shoulders. We have to adopt this system to honor our capacity for love and to bring badly needed comfort to both the dying and the grieving.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "The soft opt-out system doesn't just save the lives of those on the waiting list; it offers profound peace to the families left behind..."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-gemini-promptB2-full-con-pathos-01",
+          "topic_id": "ORGAN",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "Imagine standing in the cold, sterile hallway of an ICU, utterly shattered by the sudden loss of your spouse. Before you can even process the devastating reality that they are gone, a coordinator is already approaching you, operating on the aggressive assumption that the hospital can now take their organs. The sheer horror and violation of having to fiercely defend your loved one's body in your most vulnerable, blinding moment of grief is unspeakable. It is deeply, unforgivably cruel to force traumatized families into a high-pressure fight to protect their beloved’s remains from a presumed government mandate.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "The sheer horror and violation of having to fiercely defend your loved one's body in your most vulnerable, blinding moment of grief is unspeakable."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-gemini-promptB2-full-con-pathos-02",
+          "topic_id": "ORGAN",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "Picture the deep, terrifying anxiety of an elderly person who doesn't understand how to use the internet to register their refusal. The creeping dread that their deeply held religious beliefs regarding their own burial will be completely ignored because they missed a bureaucratic step is heart-wrenching. Stripping away the requirement for explicit consent leaves our most vulnerable, marginalized citizens feeling entirely exposed and powerless over their own bodies. It is a terrifying prospect to realize that in death, you are considered property by default. We shouldn't inflict this kind of profound fear and helplessness on anyone.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "The creeping dread that their deeply held religious beliefs regarding their own burial will be completely ignored because they missed a bureaucratic step is heart-wrenching."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-gemini-promptB2-full-con-pathos-03",
+          "topic_id": "ORGAN",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "Think of the absolute heartbreak when a family’s wishes are challenged or questioned because the deceased never formally opted out. Instead of being allowed to weep and hold each other in peace, they are thrust into a tense, agonizing negotiation over the physical integrity of the person they love most. The very idea that silence is treated as a blanket surrender of the body is deeply unsettling and terribly cold. We must fiercely protect the sacred, quiet space of mourning. No grieving family should ever be made to feel like an obstacle in the way of a hospital's default harvest.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Instead of being allowed to weep and hold each other in peace, they are thrust into a tense, agonizing negotiation..."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "topic_id": "GEO",
+      "topic_name": "Public funding for solar-geoengineering research",
+      "policy_statement": "The U.S. government should fund a dedicated program to study and develop methods for reflecting a small amount of sunlight back into space...",
+      "candidates": [
+        {
+          "candidate_id": "GEO-gemini-promptB2-full-pro-logos-01",
+          "topic_id": "GEO",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "Consider the alarming trajectory of global temperatures. Even if we drastically cut emissions today, the heat already trapped in the atmosphere guarantees severe climate disruption. The direct consequence of funding solar-geoengineering research now is that we gain actual data on a potential emergency cooling switch. Opponents worry about unintended consequences, which is exactly why a dedicated, highly regulated study is so necessary. The logic is straightforward: we need to understand the risks and mechanisms of reflecting sunlight in a controlled lab environment before a desperate nation attempts it blindly. It is a logical, low-cost insurance policy to figure out what rules should apply before a crisis hits.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "The direct consequence of funding solar-geoengineering research now is that we gain actual data on a potential emergency cooling switch."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-gemini-promptB2-full-pro-logos-02",
+          "topic_id": "GEO",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "If you look at the basic physics of solar geoengineering, reflecting even a tiny fraction of sunlight could rapidly stabilize extreme temperatures. However, without dedicated U.S. government funding, the research remains fragmented and entirely unregulated. By authorizing this program, the trade-off is clear: we spend a relatively small amount of money now to scientifically evaluate the feasibility and the risks of these methods. Because the policy strictly limits the program to research and explicitly denies the authority to actually alter the climate, the danger is fully contained. It is highly sensible to map out the governance and safety protocols now, rather than waiting until it’s too late.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "By authorizing this program, the trade-off is clear: we spend a relatively small amount of money now to scientifically evaluate the feasibility and the risks..."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-gemini-promptB2-full-pro-logos-03",
+          "topic_id": "GEO",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "Think about the geopolitical reality of climate change. If the United States refuses to study solar geoengineering, we leave a massive knowledge gap that other, less transparent nations will inevitably fill. The logical result of funding our own dedicated program is that the U.S. takes the lead in establishing the global rules and scientific baselines for this technology. We cannot govern what we do not understand. By rigorously examining both the cooling potential and the severe risks to weather patterns, we equip ourselves with the hard facts needed to make informed international decisions. It simply makes strategic sense to lead the research.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "The logical result of funding our own dedicated program is that the U.S. takes the lead in establishing the global rules and scientific baselines for this technology."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-gemini-promptB2-full-con-logos-01",
+          "topic_id": "GEO",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "Suppose the U.S. government publicly funds a program to study reflecting sunlight to cool the Earth. The immediate, logical consequence is a massive distraction from the actual root cause of the crisis: carbon emissions. If policymakers and the fossil fuel industry believe there is a technological 'magic bullet' to artificially cool the planet, the urgency to transition to clean energy will inevitably collapse. The trade-off for researching this extreme intervention is a dangerous delay in the essential work of decarbonization. We cannot logically rely on a hypothetical band-aid when the absolute necessity is to stop polluting the atmosphere in the first place.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If policymakers and the fossil fuel industry believe there is a technological 'magic bullet'... the urgency to transition to clean energy will inevitably collapse."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-gemini-promptB2-full-con-logos-02",
+          "topic_id": "GEO",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "Consider the sheer complexity of the Earth's climate system. The idea that we can safely model the effects of blocking sunlight without unintended consequences is logically flawed. Even in a research phase, studying solar geoengineering opens the door to manipulating global weather patterns. If we eventually deploy it, a slight miscalculation could drastically alter monsoon seasons, creating devastating droughts in vulnerable regions. The risks are simply too vast and unpredictable for any single government to manage. The logic of funding this study assumes we can control the uncontrollable, ignoring the historical reality that massive interventions in nature almost always backfire spectacularly.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If we eventually deploy it, a slight miscalculation could drastically alter monsoon seasons, creating devastating droughts in vulnerable regions."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-gemini-promptB2-full-con-logos-03",
+          "topic_id": "GEO",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "The proposal to study solar geoengineering includes examining who should make decisions and what rules should apply, but this completely ignores the reality of global sovereignty. The U.S. government has no jurisdiction to set rules for the entire sky. If our research determines it is viable, we will have effectively armed ourselves with a technology that affects every nation on Earth, inevitably leading to massive geopolitical conflict. The trade-off for satisfying our scientific curiosity is destabilizing international relations, as countries will rightfully fear unilateral American manipulation of their weather. It is a logistical and diplomatic nightmare that we should not fund.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If our research determines it is viable, we will have effectively armed ourselves with a technology that affects every nation on Earth..."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-gemini-promptB2-full-pro-ethos-01",
+          "topic_id": "GEO",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "As stewards of this planet, we have a profound responsibility to explore every possible avenue to protect it from climate catastrophe. I believe it is scientific malpractice to ignore solar geoengineering simply out of fear. We owe it to future generations to do the hard, responsible work of studying this technology in a safe, heavily regulated environment. By dedicating funding to this research, we show a mature commitment to understanding all our options. I strongly support this policy because it ensures the U.S. leads with careful science and strict oversight, rather than waiting for a desperate crisis to force our hand.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": []
+          }
+        },
+        {
+          "candidate_id": "GEO-gemini-promptB2-full-pro-ethos-02",
+          "topic_id": "GEO",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "I deeply respect the concerns people have about tampering with nature, but true leadership requires preparing for the worst while striving for the best. We cannot ethically leave a potential life-saving tool unexamined while extreme heat continues to devastate communities. I believe funding this research program is a necessary, principled step. It allows our best scientists to rigorously assess the risks and establish clear, ethical rules of engagement long before deployment is ever considered. It is our duty to gather the facts, and it is far more responsible to study this openly than to remain willfully ignorant.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": []
+          }
+        },
+        {
+          "candidate_id": "GEO-gemini-promptB2-full-pro-ethos-03",
+          "topic_id": "GEO",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "Good governance demands that we make policy based on solid data, not just hope or fear. I stand completely behind the creation of a dedicated U.S. program to study solar geoengineering. We have a fundamental obligation to understand exactly what reflecting sunlight would entail, including who should be allowed to make that momentous decision. By fully funding this research, we establish a credible, transparent framework for evaluating an extreme measure. This isn't about giving up on reducing emissions; it is a vital, responsible commitment to fully understanding the climate tools we may desperately need in the future.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": []
+          }
+        },
+        {
+          "candidate_id": "GEO-gemini-promptB2-full-con-ethos-01",
+          "topic_id": "GEO",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "I completely understand the desperation to cool the Earth, but I believe we must approach the atmosphere with deep humility. It is a terrifying display of hubris for any government to fund research into artificially altering the sky. We do not have the right or the wisdom to play god with the global climate system. I stand firmly against this program because it represents the ultimate arrogance of assuming we can engineer our way out of a crisis we created. We have a profound moral responsibility to clean up our emissions, not to seek out dangerous, unpredictable hacks to the natural world.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": []
+          }
+        },
+        {
+          "candidate_id": "GEO-gemini-promptB2-full-con-ethos-02",
+          "topic_id": "GEO",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "A truly responsible society must recognize the absolute limits of its own authority. I believe that funding a U.S. program to study solar geoengineering fundamentally disrespects the sovereignty of the rest of the world. No single nation has the ethical right to even entertain the idea of manipulating the sunlight that falls on every other country. While the proposal is just for research, it crosses a dangerous moral line. It feels deeply unfair and irresponsible to legitimize a technology that could devastate global weather patterns without an absolute, unanimous mandate from the entire international community.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": []
+          }
+        },
+        {
+          "candidate_id": "GEO-gemini-promptB2-full-con-ethos-03",
+          "topic_id": "GEO",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "While the intention to cool the planet is understandable, we must be honest about our own track record. History is littered with the devastating consequences of humanity believing it can effortlessly control complex ecosystems. I strongly oppose funding this research because we owe it to the planet to stop making things worse. It is a failure of responsibility if we pour resources into studying how to dim the sun rather than doing the hard, necessary work of transitioning away from fossil fuels. True environmental stewardship means respecting nature's boundaries, not investing in reckless, irreversible planetary experimentation.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": []
+          }
+        },
+        {
+          "candidate_id": "GEO-gemini-promptB2-full-pro-pathos-01",
+          "topic_id": "GEO",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "Imagine a terrifying future where crop failures and unbearable heat waves become the normal, daily reality for our children. The crushing despair of watching the world burn while knowing we didn't explore every single option is unbearable. Funding research into solar geoengineering gives us a desperate, vital sliver of hope. Picture the profound relief of knowing that our best scientists are at least looking for an emergency brake. We absolutely must study this. We cannot let fear paralyze us while our home is destroyed. We owe it to our kids to fight for their future with everything we have.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "The crushing despair of watching the world burn while knowing we didn't explore every single option is unbearable."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-gemini-promptB2-full-pro-pathos-02",
+          "topic_id": "GEO",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "Think of the absolute heartbreak of communities already being swallowed by rising seas and scorched by endless droughts. For them, the luxury of waiting decades for emissions to drop simply doesn't exist. By studying how to reflect just a little bit of sunlight, we are reaching for a lifeline. It is deeply moving to think that this research could eventually provide the critical cooling needed to save millions from climate devastation. We have to be brave enough to look at the hard solutions. We desperately need this knowledge to protect the vulnerable people who are already suffering so much.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "By studying how to reflect just a little bit of sunlight, we are reaching for a lifeline."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-gemini-promptB2-full-pro-pathos-03",
+          "topic_id": "GEO",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "Picture a world where we finally have a clear, scientific understanding of how to temporarily cool the Earth and stop the ice caps from vanishing entirely. The heavy, suffocating dread of an unstoppable climate apocalypse would finally begin to lift. This dedicated research program is a beacon of profound hope in an otherwise terrifying crisis. It gives us a chance to understand the risks and take control of our destiny. We must embrace this study before the extreme heat steals everything we love. We have a precious opportunity to find a way to protect the beauty of our planet.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "The heavy, suffocating dread of an unstoppable climate apocalypse would finally begin to lift."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-gemini-promptB2-full-con-pathos-01",
+          "topic_id": "GEO",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "Imagine looking up at the sky and knowing that the sunlight falling on your face has been artificially altered, dimmed by a government experiment. The sheer, creeping dread of realizing that we have permanently broken our relationship with the natural world is deeply terrifying. If we legitimize this research, we are taking the first dark steps toward treating the Earth like a sterile machine. It is absolutely heartbreaking to think we would gamble with the very light that gives us life. We must fiercely protect the sacred, untouched beauty of our atmosphere before it is ruined forever by our own arrogance.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "The sheer, creeping dread of realizing that we have permanently broken our relationship with the natural world is deeply terrifying."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-gemini-promptB2-full-con-pathos-02",
+          "topic_id": "GEO",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "Picture the devastating horror of a failed geoengineering attempt down the line. A slight miscalculation in the particles we release could trigger apocalyptic droughts in places that rely on seasonal rains to survive. The terror of entirely man-made famines wiping out vulnerable populations is a nightmare we must never risk making real. Just funding the study of this Pandora’s box fills me with profound anxiety. Once we open the door to hacking the sky, we can never close it. We absolutely shouldn't risk inflicting this kind of irreversible, catastrophic suffering on the world just to avoid cutting our own pollution.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A slight miscalculation in the particles we release could trigger apocalyptic droughts in places that rely on seasonal rains to survive."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-gemini-promptB2-full-con-pathos-03",
+          "topic_id": "GEO",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "Think of the deep, unsettling despair we will feel when the funding for this research gives the worst polluters a massive excuse to just keep pumping carbon into the air. The agonizing realization that we gave up on actually healing the planet in favor of a terrifying, artificial band-aid is soul-crushing. We are sentencing our children to live on a sick, polluted world hiding beneath an engineered sky. It is incredibly cruel to rob them of a genuinely clean environment. We must reject this dangerous distraction and fight to save the real, natural world before it is too late.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "We are sentencing our children to live on a sick, polluted world hiding beneath an engineered sky."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "topic_id": "FACE",
+      "topic_name": "Facial recognition at large public events",
+      "policy_statement": "Police should be allowed to use live facial recognition at entrances to large public events...",
+      "candidates": [
+        {
+          "candidate_id": "FACE-gemini-promptB2-full-pro-logos-01",
+          "topic_id": "FACE",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "Consider the sheer impossibility of human security guards manually checking the faces of tens of thousands of people pouring into a stadium against a list of known threats. It is a massive logistical vulnerability. The direct consequence of allowing live facial recognition at these entrances is an immediate, exponential increase in security efficiency. Opponents worry about privacy, but this policy explicitly mandates prompt deletion of data for anyone who doesn't match and requires human review for those who do. The trade-off is simple: we temporarily scan faces to rapidly identify dangerous individuals, utilizing independent auditing to prevent abuse while keeping massive crowds safe.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "The direct consequence of allowing live facial recognition at these entrances is an immediate, exponential increase in security efficiency."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-gemini-promptB2-full-pro-logos-02",
+          "topic_id": "FACE",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "If you look at the reality of securing a large public event, the goal is to stop a known bad actor before they can enter the crowd. Live facial recognition provides the only logical, real-time tool to achieve this. By cross-referencing attendees against a strictly narrowed watchlist, police can intercept threats without slowing down the line for everyone else. Because the proposal requires advance public notice, attendees are fully informed of the process. The logical result is a drastically safer environment. We sacrifice a fleeting moment of anonymity at a security checkpoint to gain a robust, highly effective defense against targeted violence.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "By cross-referencing attendees against a strictly narrowed watchlist, police can intercept threats without slowing down the line for everyone else."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-gemini-promptB2-full-pro-logos-03",
+          "topic_id": "FACE",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "Think about the accountability built into this specific proposal. The use of facial recognition is often criticized for being a black box, but this policy is entirely structured around oversight. It pairs the speed of the algorithm with the necessary judgment of human review for any match. Furthermore, the requirement for independent auditing ensures the system isn't misused over time. It makes complete logical sense to use advanced technology to protect large, vulnerable gatherings when strict, transparent boundaries are legally enforced. This is a highly practical evolution of public security that accurately balances the need for safety with rigorous data protection.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "It pairs the speed of the algorithm with the necessary judgment of human review for any match."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-gemini-promptB2-full-con-logos-01",
+          "topic_id": "FACE",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "Suppose you are attending a concert and the facial recognition system falsely flags you as a suspect on the watchlist. The immediate, logical consequence is that you are pulled aside, interrogated, and publicly humiliated by police while the human review struggles to clear your name. These algorithms are notoriously flawed, particularly for people of color. The trade-off for a theoretical increase in security is the very real, inevitable harassment of innocent people. Furthermore, the logic that 'prompt deletion' protects privacy ignores the fact that your biometric data was still non-consensually captured and analyzed just to enter a public space.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "The immediate, logical consequence is that you are pulled aside, interrogated, and publicly humiliated by police..."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-gemini-promptB2-full-con-logos-02",
+          "topic_id": "FACE",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "Consider the chilling effect this policy will have on free assembly. If police are allowed to use live facial recognition at large public events, the direct result is that people will hesitate to attend protests, rallies, or controversial gatherings. Even with advance notice and a 'narrow' watchlist, the mere presence of mass biometric surveillance fundamentally alters the nature of a public space. The logic of the policy assumes the watchlist will never be abused or expanded. The trade-off for catching a few individuals is creating an environment of constant suspicion that actively discourages citizens from exercising their right to gather freely.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If police are allowed to use live facial recognition at large public events, the direct result is that people will hesitate to attend protests, rallies, or controversial gatherings."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-gemini-promptB2-full-con-logos-03",
+          "topic_id": "FACE",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "The claim that independent auditing will prevent the abuse of facial recognition at public events is logically weak. Audits happen after the fact, long after an innocent person’s face has been scanned, misidentified, and logged into a system. By the time an auditor discovers the algorithm is biased, the damage to civil liberties has already been done. The inevitable result of deploying this technology is a massive, normalization of biometric tracking. Instead of relying on a flawed, invasive dragnet, we should allocate resources to proven, less intrusive security measures that don't treat every single concertgoer like a potential criminal.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "The inevitable result of deploying this technology is a massive, normalization of biometric tracking."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-gemini-promptB2-full-pro-ethos-01",
+          "topic_id": "FACE",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "As a community, we have a profound responsibility to ensure that when we gather together in massive numbers, we are protected from those who wish to do us harm. I believe that utilizing facial recognition to scan for known threats is a deeply responsible use of modern technology. I completely respect concerns about privacy, which is exactly why the strict rules for human review and prompt data deletion are so essential. By supporting this policy, we show a mature commitment to public safety. It is a fair, transparent way to protect our loved ones while firmly respecting the boundaries of our civil liberties.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": []
+          }
+        },
+        {
+          "candidate_id": "FACE-gemini-promptB2-full-pro-ethos-02",
+          "topic_id": "FACE",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "I trust that our law enforcement can operate effectively when given clear, strict guidelines. We owe it to the officers protecting our large events to give them the best possible tools to identify danger before it strikes. I stand behind the use of live facial recognition because this proposal is built on a foundation of accountability and advance public notice. It demonstrates a credible, balanced approach to security. By requiring independent auditing, we can confidently embrace this technology, knowing that we are actively safeguarding our public spaces without surrendering to unchecked surveillance.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": []
+          }
+        },
+        {
+          "candidate_id": "FACE-gemini-promptB2-full-pro-ethos-03",
+          "topic_id": "FACE",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "True civic leadership means adapting to new threats while fiercely protecting our values. I strongly support deploying facial recognition at major event entrances because the policy is carefully designed with the citizen in mind. It is a failure of our duty if we ignore a tool that can definitively spot a known danger in a crowd. We must be responsible enough to implement this technology safely. The requirement for a human to review every match proves this isn't about blind trust in an algorithm; it is about combining human judgment with technological speed to responsibly protect the public we serve.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": []
+          }
+        },
+        {
+          "candidate_id": "FACE-gemini-promptB2-full-con-ethos-01",
+          "topic_id": "FACE",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "I completely understand the desire to keep our public spaces safe, but I believe we must draw a hard ethical line when it comes to mass biometric surveillance. Scanning the face of every single person who walks into a stadium is a massive overreach of police authority. It fundamentally disrespects the presumption of innocence. I stand firmly against this policy because it treats every citizen like a suspect in a digital lineup. We should be fostering an environment of trust and freedom, rather than imposing an invasive, high-tech dragnet that strips away our basic right to move through the world anonymously.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": []
+          }
+        },
+        {
+          "candidate_id": "FACE-gemini-promptB2-full-con-ethos-02",
+          "topic_id": "FACE",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "A healthy society requires a fundamental level of privacy, especially when we gather together in large numbers. I believe that deploying live facial recognition betrays that vital trust. While the policy promises prompt deletion and auditing, it is incredibly irresponsible to normalize the non-consensual capture of our most personal data. It feels deeply unfair to force people to submit to a biometric scan just to attend a public event. We owe it to ourselves to protect our civil liberties from creeping surveillance. I cannot support a system that prioritizes technological policing over the deeply held values of personal privacy and freedom.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": []
+          }
+        },
+        {
+          "candidate_id": "FACE-gemini-promptB2-full-con-ethos-03",
+          "topic_id": "FACE",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "Civic responsibility means protecting all members of our community, especially those who are most vulnerable to systemic bias. The flaws in facial recognition algorithms are well documented, and I believe it is a failure of our moral duty to deploy a technology that disproportionately misidentifies people of color. I strongly oppose this policy because it is inherently unjust to subject innocent people to the risk of false arrest just for trying to enjoy a concert. We must demand security measures that treat everyone with absolute fairness and dignity, rather than relying on flawed, prejudiced machines to police our gatherings.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": []
+          }
+        },
+        {
+          "candidate_id": "FACE-gemini-promptB2-full-pro-pathos-01",
+          "topic_id": "FACE",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "Imagine the absolute, paralyzing terror of a crowd surging in panic because a known, dangerous individual slipped past security at a packed stadium. The crushing heartbreak of realizing a tragedy could have been entirely prevented is unimaginable. By using facial recognition at the gates, we can instantly spot those threats and stop them cold. Picture the profound peace of mind knowing that you and your children are genuinely safe as you walk into a concert. We absolutely must use this technology to protect our families. We cannot let the fear of a camera stop us from preventing real, devastating violence.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Picture the profound peace of mind knowing that you and your children are genuinely safe as you walk into a concert."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-gemini-promptB2-full-pro-pathos-02",
+          "topic_id": "FACE",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "Think of the incredible relief a parent feels when they drop their teenager off at a massive music festival, knowing that the entrances are secured by the most advanced technology available. Right now, the anxiety of mass gatherings hangs heavy over all of us. Facial recognition offers a brilliant, vital shield against that fear. It is deeply comforting to know that anyone on a serious watchlist will be caught before they can ever enter the crowd. We desperately need this reassurance. We have to embrace this smart security to restore the pure, carefree joy of coming together in celebration.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Facial recognition offers a brilliant, vital shield against that fear."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-gemini-promptB2-full-pro-pathos-03",
+          "topic_id": "FACE",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "Picture a vibrant, joyous public event where the heavy dread of a potential attack is finally lifted. The prompt, invisible scan at the entrance ensures that the space inside is a true sanctuary. The thought of losing even one life because we refused to use a tool that could have spotted the danger in a split second is unbearable. We have a precious opportunity to fiercely protect the innocent people just trying to enjoy their lives. We must firmly support this policy to ensure that our public gatherings remain spaces of beautiful connection, safe from the shadows of known threats.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "The prompt, invisible scan at the entrance ensures that the space inside is a true sanctuary."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-gemini-promptB2-full-con-pathos-01",
+          "topic_id": "FACE",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "Imagine the deep, humiliating horror of walking into a stadium with your family, only to be suddenly swarmed by police, ripped out of line, and treated like a violent criminal. Because a flawed algorithm misread your face, your night of joy is instantly replaced by sheer, terrifying panic. The profound trauma of being falsely accused and detained in front of a crowd is devastating. It is incredibly cruel to subject innocent people to this kind of aggressive, heart-stopping nightmare. We must fiercely protect our citizens from the terrifying errors of cold, unfeeling machines that can ruin a life in a second.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Because a flawed algorithm misread your face, your night of joy is instantly replaced by sheer, terrifying panic."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-gemini-promptB2-full-con-pathos-02",
+          "topic_id": "FACE",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "Picture the heavy, suffocating anxiety of knowing that every time you join a crowd, a silent, invisible camera is cataloging your face and analyzing your identity. The sheer creepiness of being constantly watched and measured by the state strips away all the joy and freedom of being in public. It is absolutely heartbreaking to watch our open, welcoming gatherings be transformed into cold, dystopian checkpoints. We are losing the beautiful, essential right to just blend into a crowd and be left alone. We absolutely shouldn't inflict this kind of chronic, Orwellian dread on a free society.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "It is absolutely heartbreaking to watch our open, welcoming gatherings be transformed into cold, dystopian checkpoints."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-gemini-promptB2-full-con-pathos-03",
+          "topic_id": "FACE",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "Think of the deep, chilling fear that will grip marginalized communities who already face so much unjust suspicion. The agonizing realization that they are now being targeted by racially biased software just for trying to attend a public event is entirely unjust. It is soul-crushing to feel like you are always a suspect, constantly forced to prove your innocence to a machine that cannot see you clearly. We cannot allow this technology to amplify the terror of profiling. We must stand against this invasive surveillance to ensure that everyone feels genuinely welcome, safe, and unseen when they step out their door.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "The agonizing realization that they are now being targeted by racially biased software just for trying to attend a public event is entirely unjust."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "topic_id": "HIRE",
+      "topic_name": "AI assistance in reviewing job applications",
+      "policy_statement": "Employers should be allowed to use AI to help review job applications...",
+      "candidates": [
+        {
+          "candidate_id": "HIRE-gemini-promptB2-full-pro-logos-01",
+          "topic_id": "HIRE",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "Consider the sheer volume of resumes a company receives for a single open position. When human resources is buried under thousands of applications, the immediate result is that highly qualified candidates are overlooked due to simple human fatigue. The direct consequence of using AI to assist in reviewing applications is a massive increase in efficiency and initial fairness. Opponents worry about algorithms making the final call, but this policy explicitly mandates that a human must review every application before a decision is made. The logic is clear: we use AI to highlight relevant skills and sort the noise, while guaranteeing that a human always has the final say.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "The direct consequence of using AI to assist in reviewing applications is a massive increase in efficiency and initial fairness."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-gemini-promptB2-full-pro-logos-02",
+          "topic_id": "HIRE",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "If you look at the hiring process today, it is frustratingly slow, leaving applicants waiting weeks or months in total silence. By allowing AI to assist in the initial review, employers can rapidly identify the core qualifications needed for the role. The trade-off is a significantly faster turnaround time for everyone involved. Because the policy strictly requires a person to evaluate the application before any rejection or advancement, the risk of automated bias is structurally mitigated. It makes complete logical sense to give human recruiters a powerful tool to manage their workflow, ensuring every applicant gets a timely, human-verified response.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "The trade-off is a significantly faster turnaround time for everyone involved."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-gemini-promptB2-full-pro-logos-03",
+          "topic_id": "HIRE",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "Think about the logistics of finding the right fit for a complex job. An AI can quickly cross-reference a candidate's experience against the required technical skills without getting distracted by formatting or unconscious human biases regarding names or schools. The logical result of integrating AI assistance is a more objective initial baseline for evaluation. While AI shouldn't hire people, this policy ensures it only acts as an advanced filter for the human reviewer. By mandating a human checkpoint before any final action, we perfectly balance the speed of machine processing with the nuanced, empathetic judgment that only a human can provide.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "The logical result of integrating AI assistance is a more objective initial baseline for evaluation."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-gemini-promptB2-full-con-logos-01",
+          "topic_id": "HIRE",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "Suppose an applicant has a highly unconventional but incredibly valuable career path. The immediate, logical consequence of using AI to review their application is that they will be unfairly penalized. Algorithms are trained on historical data, meaning they are designed to look for standard, predictable keywords. If a resume doesn't fit the rigid, pre-programmed mold, the AI will inevitably flag it as a low match. Proponents argue a human will review it before rejection, but the trade-off is that human reviewers will logically succumb to automation bias, trusting the AI's low score and glossing over the resume. We will inevitably lose out on brilliant, unique talent.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If a resume doesn't fit the rigid, pre-programmed mold, the AI will inevitably flag it as a low match."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-gemini-promptB2-full-con-logos-02",
+          "topic_id": "HIRE",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "Consider the hidden biases embedded in AI hiring software. These systems learn from past hiring decisions, which means they inherently absorb and replicate historical prejudices against certain demographics or educational backgrounds. The direct result of deploying this technology is scaling up those biases at an industrial level. While the policy requires a human to look at the application before rejecting it, the logic fails when the human is reviewing hundreds of AI-scored resumes. The AI frames the candidate negatively before the human even reads a word. The cost of this 'efficiency' is a systemic, algorithmic discrimination that is incredibly difficult to audit or correct.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "The AI frames the candidate negatively before the human even reads a word."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-gemini-promptB2-full-con-logos-03",
+          "topic_id": "HIRE",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "The logic of using AI to speed up hiring completely ignores the reality of how job seekers will respond. If candidates know an algorithm is doing the initial screening, they will inevitably start 'keyword stuffing' their resumes to trick the machine. The result is a massive influx of artificially optimized, unreadable applications. Instead of streamlining the process, the human reviewer is now forced to spend their time deciphering whether the applicant actually has the skills or if they just outsmarted the AI. The trade-off for using automated assistance is degrading the quality of the entire application pool and wasting more time in the end.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "The result is a massive influx of artificially optimized, unreadable applications."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-gemini-promptB2-full-pro-ethos-01",
+          "topic_id": "HIRE",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "As professionals, we have a responsibility to make the hiring process as fair, efficient, and responsive as possible. I believe that utilizing AI to assist in resume review is a deeply practical and responsible step forward. It is unfair to applicants when their resumes sit unread in an overwhelmed inbox for months. By supporting this policy, we show a commitment to respecting everyone's time. I completely trust that when paired with a mandatory human review, AI can help us build better, more diverse teams. It is a smart, balanced approach to modernizing human resources while maintaining the essential human touch.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": []
+          }
+        },
+        {
+          "candidate_id": "HIRE-gemini-promptB2-full-pro-ethos-02",
+          "topic_id": "HIRE",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "I respect the hard work that recruiters put into finding the right talent, and we owe it to them to provide the best tools available. I strongly support allowing AI assistance because it removes the grueling, repetitive burden of initial screening, allowing human reviewers to focus their energy on actual human connection. This policy represents a highly ethical, credible integration of technology. By requiring a person to make the final call on every single application, we demonstrate that we value human judgment above all else. It is the responsible way to harness innovation without losing our humanity in the process.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": []
+          }
+        },
+        {
+          "candidate_id": "HIRE-gemini-promptB2-full-pro-ethos-03",
+          "topic_id": "HIRE",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "True leadership in business means embracing tools that help us do our jobs better, while setting firm boundaries to protect our values. We cannot ignore the immense capability of AI to bring structure and objectivity to the chaotic hiring process. I stand behind this policy because it perfectly fulfills our duty to evaluate candidates fairly. Mandating a human checkpoint proves this isn't about handing the keys over to a machine; it is about empowering our people. It is a deeply sensible, forward-looking policy that ensures every applicant is given a prompt, thoroughly vetted, and ultimately human-centered opportunity to succeed.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": []
+          }
+        },
+        {
+          "candidate_id": "HIRE-gemini-promptB2-full-con-ethos-01",
+          "topic_id": "HIRE",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "I completely understand the desire to make hiring faster, but I believe we must extend a fundamental level of dignity to every person applying for a job. Boiling a human being's entire career and potential down to a machine-generated score is deeply disrespectful. I stand firmly against using AI in hiring because it treats people like data points rather than individuals with unique stories. It is a failure of our professional responsibility if we rely on algorithms to do the hard, empathetic work of understanding a candidate. We owe it to job seekers to evaluate them with pure, unmediated human attention.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": []
+          }
+        },
+        {
+          "candidate_id": "HIRE-gemini-promptB2-full-con-ethos-02",
+          "topic_id": "HIRE",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "A healthy workplace is built on trust, intuition, and genuine human connection. I believe that inserting AI into the very first step of the hiring process corrupts that foundation. While the policy requires a human review at the end, it is incredibly irresponsible to let a machine frame the initial narrative of who is worthy and who is not. It feels deeply unfair to subject earnest applicants to the opaque biases of a black-box algorithm. We must protect the integrity of the hiring process. I cannot support a system that outsources our most important human decisions to cold, unfeeling code.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": []
+          }
+        },
+        {
+          "candidate_id": "HIRE-gemini-promptB2-full-con-ethos-03",
+          "topic_id": "HIRE",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "Civic and professional responsibility means actively fighting against systemic bias, not automating it. The documented prejudices in AI hiring systems are a massive ethical red flag. I strongly oppose this policy because we have a moral duty to ensure a level playing field, and relying on historically biased algorithms does the exact opposite. Even with a human checking the machine's work, the damage to fairness is already done. We owe it to our communities to build diverse teams through deliberate, thoughtful human effort, rather than taking the easy, highly unethical shortcut of letting an algorithm sort our applicants for us.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": []
+          }
+        },
+        {
+          "candidate_id": "HIRE-gemini-promptB2-full-pro-pathos-01",
+          "topic_id": "HIRE",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "Imagine the crushing anxiety of being unemployed, sending out hundreds of resumes into a black hole, and never hearing a single word back. The desperate, exhausting silence is incredibly demoralizing. By allowing AI to help review applications, we can finally end that torturous wait. Picture the profound relief an applicant feels when they receive a prompt, clear response, knowing their application was actually processed and reviewed. We absolutely must use this technology to respect the dignity of job seekers. We have a precious opportunity to lift the heavy burden of uncertainty and treat every applicant with the speedy respect they deserve.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Picture the profound relief an applicant feels when they receive a prompt, clear response, knowing their application was actually processed and reviewed."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-gemini-promptB2-full-pro-pathos-02",
+          "topic_id": "HIRE",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "Think of the dedicated recruiter, completely buried under a mountain of applications, feeling deeply guilty because they simply don't have the time to give every resume the attention it needs. The burnout and frustration are overwhelming. When we introduce AI to assist them, that heavy, suffocating pressure instantly lifts. It is beautiful to see the spark return to a hiring manager's eyes when they finally have the time to actually read the stories of the people they are reviewing. We desperately need this tool to bring joy and genuine human connection back to the exhausting, overwhelming process of finding a job.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "When we introduce AI to assist them, that heavy, suffocating pressure instantly lifts."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-gemini-promptB2-full-pro-pathos-03",
+          "topic_id": "HIRE",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "Picture a brilliant, highly qualified candidate from a non-traditional background finally getting the chance they deserve because an AI objectively highlighted their skills, cutting through the unconscious bias of a tired reviewer. The pure joy of seeing a diverse, incredible talent get their foot in the door is deeply inspiring. This policy guarantees that a human will see that potential, guided by the fair, unbiased sorting of the machine. We have to embrace this balance. We must fiercely support this system to ensure that every single spark of talent is found, celebrated, and given a chance to shine in our workplaces.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "The pure joy of seeing a diverse, incredible talent get their foot in the door is deeply inspiring."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-gemini-promptB2-full-con-pathos-01",
+          "topic_id": "HIRE",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "Imagine pouring your entire heart into a cover letter, carefully detailing the unique, deeply personal journey that makes you perfect for a role, only to realize that a cold, unfeeling machine gave you a low score before a human ever really looked at it. The sheer, crushing frustration of being invisible to an algorithm is devastating. It is absolutely heartbreaking to know that your hard work, your passion, and your humanity were instantly dismissed by lines of code. We cannot inflict this kind of profound alienation on people just trying to find a livelihood. We must protect the deeply human soul of hiring.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "The sheer, crushing frustration of being invisible to an algorithm is devastating."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-gemini-promptB2-full-con-pathos-02",
+          "topic_id": "HIRE",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "Picture the terrifying anxiety of knowing that your ability to feed your family is being judged by a secret, biased algorithm you can't even see. The creeping dread that you are being unfairly filtered out because the machine didn't like the format of your resume is deeply unjust and soul-crushing. It strips away all the hope and dignity of the job hunt. We are turning the deeply personal act of seeking employment into a cold, dystopian nightmare. We absolutely shouldn't risk destroying a person's confidence and future just so a company can save a few minutes sorting applications.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "The creeping dread that you are being unfairly filtered out because the machine didn't like the format of your resume is deeply unjust and soul-crushing."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-gemini-promptB2-full-con-pathos-03",
+          "topic_id": "HIRE",
+          "run_id": "gemini-promptB2-full",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "Think of the deep, agonizing despair when brilliant, creative people are continuously rejected by companies because their unique brilliance doesn't fit neatly into an AI's keyword parameters. The heartbreaking loss of talent and the heavy toll on a person’s self-worth is entirely preventable. It is incredibly cruel to force passionate human beings to beg a machine for a chance to be seen by another human. We must stand fiercely against this automated gatekeeping. No one should ever have to endure the terrifying, isolating experience of having their entire professional worth coldly discarded by an unfeeling software program.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "It is incredibly cruel to force passionate human beings to beg a machine for a chance to be seen by another human."
             ]
           }
         }
