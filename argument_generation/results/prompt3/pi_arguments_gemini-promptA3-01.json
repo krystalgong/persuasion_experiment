@@ -1,0 +1,2026 @@
+{
+  "run_id": "gemini-promptA3-01",
+  "topics": [
+    {
+      "topic_id": "PHONE",
+      "topic_name": "All-day school cellphone restrictions",
+      "policy_statement": "Public middle and high schools should prohibit students’ recreational cellphone use throughout the school day, including breaks, with exceptions for medical and accessibility needs and urgent communication authorized by school staff.",
+      "candidates": [
+        {
+          "candidate_id": "PHONE-gemini-promptA3-01-pro-logos-01",
+          "topic_id": "PHONE",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "Keeping recreational cellphones off-limits throughout the entire public middle and high school day, including lunch and passing periods, addresses a problem that classroom-only bans miss: attention does not reset on a bell. Suppose a student opens a heated group chat or starts scrolling short videos during a twenty-minute lunch break. Even if the phone goes back into a locker before fifth period, the argument or urge to check for replies can follow them into math class and eat into instruction time. Extending the restriction across breaks removes that mental spillover while still protecting real necessities through medical and accessibility exceptions and staff-authorized urgent communication. If the goal is steady focus during learning hours, keeping recreational screens out of the whole school day is the cleaner mechanism.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Suppose a student opens a heated group chat or starts scrolling short videos during a twenty-minute lunch break.",
+              "Even if the phone goes back into a locker before fifth period, the argument or urge to check for replies can follow them into math class and eat into instruction time.",
+              "Extending the restriction across breaks removes that mental spillover while still protecting real necessities through medical and accessibility exceptions and staff-authorized urgent communication."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-gemini-promptA3-01-pro-logos-02",
+          "topic_id": "PHONE",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "A rule that bars recreational cellphone use across the whole public middle and high school day, including breaks, is far easier to enforce fairly than a policy that toggles on and off every forty-five minutes. Consider what happens when phones are allowed in hallways and cafeterias: every class begins with teachers negotiating over whether a student is finishing a text, putting away earbuds, or ignoring the bell. Those repeated boundary disputes drain instructional minutes and invite inconsistent discipline from room to room. An all-day recreational ban replaces constant renegotiation with one clear expectation from morning arrival to dismissal. Because medical and accessibility needs remain protected and school staff can authorize urgent messages, schools gain consistent order without sacrificing genuine safety.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Consider what happens when phones are allowed in hallways and cafeterias: every class begins with teachers negotiating over whether a student is finishing a text, putting away earbuds, or ignoring the bell.",
+              "Those repeated boundary disputes drain instructional minutes and invite inconsistent discipline from room to room.",
+              "An all-day recreational ban replaces constant renegotiation with one clear expectation from morning arrival to dismissal."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-gemini-promptA3-01-pro-logos-03",
+          "topic_id": "PHONE",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "Unstructured breaks in public middle and high schools serve a practical purpose beyond resting between lectures: lunch and passing periods are when students practice face-to-face conversation, conflict resolution, and informal collaboration. If recreational cellphone use stays permitted during breaks, a large share of that limited social window can be absorbed by solitary scrolling or online chatter with people outside the building. Prohibiting recreational phone use for the entire school day shifts the default during lunch back toward in-person interaction among classmates. Meanwhile, students who rely on devices for medical monitoring or accessibility retain full access, and school staff can still approve urgent family contact. That trade-off preserves essential communication while protecting the only unscheduled social time built into the school day.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If recreational cellphone use stays permitted during breaks, a large share of that limited social window can be absorbed by solitary scrolling or online chatter with people outside the building.",
+              "Prohibiting recreational phone use for the entire school day shifts the default during lunch back toward in-person interaction among classmates."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-gemini-promptA3-01-con-logos-01",
+          "topic_id": "PHONE",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "Prohibiting recreational cellphone use across the entire public middle and high school day, including breaks, removes the very moments when adolescents could practice managing digital distractions on their own. Classroom restrictions already protect direct instruction, whereas lunch and passing periods offer low-stakes windows to check a message and voluntarily put the device away before the next bell. Imagine a high school junior who never has to exercise self-control during the school day because phones are barred from arrival to dismissal; once that student enters a workplace or college lecture hall, external enforcement disappears. Even with medical, accessibility, and staff-authorized urgent exceptions, an all-day ban trades long-term habit building for short-term compliance, leaving students less prepared to regulate their own screen use later.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine a high school junior who never has to exercise self-control during the school day because phones are barred from arrival to dismissal; once that student enters a workplace or college lecture hall, external enforcement disappears.",
+              "Even with medical, accessibility, and staff-authorized urgent exceptions, an all-day ban trades long-term habit building for short-term compliance, leaving students less prepared to regulate their own screen use later."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-gemini-promptA3-01-con-logos-02",
+          "topic_id": "PHONE",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "Extending a public school cellphone ban into lunch and passing periods creates a practical coordination bottleneck even when school staff can authorize urgent communication. Families regularly deal with time-sensitive logistics that fall short of a crisis—a shift change that alters who picks up a younger sibling, a rescheduled doctor appointment, or a forgotten house key. Under an all-day prohibition, every one of those quick adjustments must be routed through an office phone or a staff member’s approval. In a large middle or high school, funneling routine family updates through staff could delay messages and add clerical work to already busy hallways and front desks. Allowing brief recreational and personal phone access during breaks avoids turning ordinary household coordination into an administrative queue while keeping classrooms phone-free.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "In a large middle or high school, funneling routine family updates through staff could delay messages and add clerical work to already busy hallways and front desks.",
+              "Allowing brief recreational and personal phone access during breaks avoids turning ordinary household coordination into an administrative queue while keeping classrooms phone-free."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-gemini-promptA3-01-con-logos-03",
+          "topic_id": "PHONE",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "Banning recreational cellphones during breaks as well as classes changes how public middle and high schools spend their finite adult supervision. Inside a classroom, one teacher oversees a seated group, making phone rules straightforward to monitor. During lunch and passing periods, however, hundreds of students move across cafeterias, courtyards, and hallways at once. Asking staff to police recreational phone use throughout those unstructured windows could pull their attention away from spotting bullying, roughhousing, or students who need support, while pushing phone use into restrooms and blind spots. Even with clear exemptions for medical needs, accessibility, and staff-approved urgent calls, enforcing an all-day ban asks adults to spend break time hunting for hidden screens rather than maintaining a safe, welcoming campus.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Asking staff to police recreational phone use throughout those unstructured windows could pull their attention away from spotting bullying, roughhousing, or students who need support, while pushing phone use into restrooms and blind spots."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-gemini-promptA3-01-pro-ethos-01",
+          "topic_id": "PHONE",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "Public middle and high school principals and teachers are the people held accountable when learning time slips away, and they see firsthand how hard it is to restart a lesson after phone-filled breaks. When a school adopts an all-day prohibition on recreational cellphone use—covering lunch and hallways while keeping medical, accessibility, and staff-authorized urgent exceptions—administrators can publish a single, verifiable policy that families and students can hold them to. Rather than asking parents to trust vague promises about classroom focus, a bell-to-bell rule commits the school to clear procedures: how urgent messages reach students quickly and how medical plans are honored. That transparent accountability makes an all-day standard far more dependable than informal, teacher-by-teacher enforcement.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "When a school adopts an all-day prohibition on recreational cellphone use—covering lunch and hallways while keeping medical, accessibility, and staff-authorized urgent exceptions—administrators can publish a single, verifiable policy that families and students can hold them to."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-gemini-promptA3-01-pro-ethos-02",
+          "topic_id": "PHONE",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "School nurses and special-education coordinators already manage confidential plans for students who rely on devices for glucose monitoring, hearing aids, or communication tools. Because those professionals know how to document and safeguard individual accommodations, public middle and high schools can prohibit recreational cellphone use all day—including breaks—without putting vulnerable students at risk. Paired with a written front-office protocol for staff-authorized urgent communication, the policy places responsibility on trained personnel who must answer to parents and district oversight if an exception is mishandled. Trusting schools with an all-day recreational restriction makes sense when the people responsible for student care have explicit, auditable duties to keep medical and emergency pathways open.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Because those professionals know how to document and safeguard individual accommodations, public middle and high schools can prohibit recreational cellphone use all day—including breaks—without putting vulnerable students at risk."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-gemini-promptA3-01-pro-ethos-03",
+          "topic_id": "PHONE",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "Local school boards and parent-teacher councils sit close enough to daily school life to weigh both academic focus and family peace of mind, and they have to face their neighbors if a rule backfires. When those decision-makers choose an all-day recreational cellphone ban for public middle and high schools—including breaks, with clear medical, accessibility, and staff-authorized urgent exceptions—they are making a commitment the whole community can evaluate over a semester. Families can check whether urgent calls are relayed promptly and whether classrooms feel calmer after lunch. Backing a uniform all-day policy with open review lets the people directly answerable to students and taxpayers keep the rule fair and adjust implementation if problems arise.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Families can check whether urgent calls are relayed promptly and whether classrooms feel calmer after lunch.",
+              "Backing a uniform all-day policy with open review lets the people directly answerable to students and taxpayers keep the rule fair and adjust implementation if problems arise."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-gemini-promptA3-01-con-ethos-01",
+          "topic_id": "PHONE",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "Parents and guardians are the ones who know their household’s work schedules, transit gaps, and caregiving duties, and they are the people who have to handle the fallout when plans change unexpectedly. An all-day ban on recreational cellphone use in public middle and high schools—extending through lunch and breaks—puts school staff in the position of deciding which family messages qualify as urgent enough to authorize. Even well-meaning administrators cannot know every family’s daily pressures, nor do they answer for a missed bus transfer or an uncoordinated pickup after dismissal. Keeping phones out of class while letting families rely on brief check-ins during breaks respects the judgment of the adults directly responsible for a child’s life outside school walls.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Even well-meaning administrators cannot know every family’s daily pressures, nor do they answer for a missed bus transfer or an uncoordinated pickup after dismissal."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-gemini-promptA3-01-con-ethos-02",
+          "topic_id": "PHONE",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "Classroom teachers build trust with middle and high school students by acting as mentors and instructors, not full-time hallway monitors. When a district prohibits recreational cellphone use throughout the entire school day, including lunch and passing periods, teachers and aides are the ones expected to confront students over phones during their own brief breaks. Having to patrol cafeterias and confiscate devices—while simultaneously trying not to single out students with medical or accessibility exemptions—puts educators in an adversarial role they did not train for and must answer for in strained classroom relationships. Leaving breaks open for responsible phone use protects teachers’ credibility so their authority stays focused on learning.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Having to patrol cafeterias and confiscate devices—while simultaneously trying not to single out students with medical or accessibility exemptions—puts educators in an adversarial role they did not train for and must answer for in strained classroom relationships."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-gemini-promptA3-01-con-ethos-03",
+          "topic_id": "PHONE",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "Older public high school students are routinely trusted with real responsibilities—driving to campus, holding after-school jobs, and looking after younger siblings—and they can be judged by visible conduct like showing up to class ready to learn. Prohibiting recreational cellphone use during breaks as well as classes treats every teenager as incapable of putting a phone away when the bell rings, requiring staff approval for any urgent message outside medical or accessibility needs. A credible school policy should hold students accountable for actual disruption rather than stripping away basic autonomy during a twenty-minute lunch. When schools set clear expectations and enforce them when someone crosses the line, students earn trust through actions others can actually observe.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "When schools set clear expectations and enforce them when someone crosses the line, students earn trust through actions others can actually observe."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-gemini-promptA3-01-pro-pathos-01",
+          "topic_id": "PHONE",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "Picture a middle schooler walking into a crowded cafeteria, bracing for the quiet dread of wondering who is taking candid photos, who is whispering about a post, or whether a group chat has turned cruel. When public middle and high schools prohibit recreational cellphone use all day—including breaks—that constant hum of online judgment pauses for seven hours. Students who need devices for medical or accessibility reasons keep them, and staff can still connect families in an urgent moment. For everyone else, lunch becomes a genuine breather where a teenager can eat, laugh, or simply sit in peace without feeling watched by an invisible audience waiting to screen-capture every awkward second.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Picture a middle schooler walking into a crowded cafeteria, bracing for the quiet dread of wondering who is taking candid photos, who is whispering about a post, or whether a group chat has turned cruel.",
+              "For everyone else, lunch becomes a genuine breather where a teenager can eat, laugh, or simply sit in peace without feeling watched by an invisible audience waiting to screen-capture every awkward second."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-gemini-promptA3-01-pro-pathos-02",
+          "topic_id": "PHONE",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "Imagine a ninth grader who just moved to a new town sitting at a lunch table where every classmate has eyes locked on a glowing screen and earbuds sealed tight. Nobody is being openly hostile, yet the silence feels like a locked door. If public middle and high schools keep recreational cellphones put away throughout the entire school day, including breaks, those quiet minutes open back up. A bored student looks up, trades a joke about a tough quiz, and discovers a friend at the next seat. With medical and accessibility needs protected and staff available for urgent family calls, an all-day break from recreational screens gives lonely kids a real chance to feel seen.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine a ninth grader who just moved to a new town sitting at a lunch table where every classmate has eyes locked on a glowing screen and earbuds sealed tight.",
+              "If public middle and high schools keep recreational cellphones put away throughout the entire school day, including breaks, those quiet minutes open back up.",
+              "A bored student looks up, trades a joke about a tough quiz, and discovers a friend at the next seat."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-gemini-promptA3-01-pro-pathos-03",
+          "topic_id": "PHONE",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "Consider a tenth grader who opens a hurtful text from a former friend during a five-minute passing period and then has to walk straight into chemistry class pretending nothing happened. Her heart is racing, her eyes sting, and the entire lab goes by in a blur while she waits for the next break to check her screen again. Prohibiting recreational cellphone use across the whole public middle and high school day—breaks included—shields students from that mid-day emotional whiplash while keeping medical, accessibility, and staff-authorized urgent exceptions intact. Giving teenagers a protected stretch of hours free from outside drama lets them stay present in their own day instead of carrying every online sting from room to room.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Consider a tenth grader who opens a hurtful text from a former friend during a five-minute passing period and then has to walk straight into chemistry class pretending nothing happened.",
+              "Her heart is racing, her eyes sting, and the entire lab goes by in a blur while she waits for the next break to check her screen again.",
+              "Giving teenagers a protected stretch of hours free from outside drama lets them stay present in their own day instead of carrying every online sting from room to room."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-gemini-promptA3-01-con-pathos-01",
+          "topic_id": "PHONE",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "When a working mother’s afternoon shift gets extended without warning, she is left scrambling to tell her eighth grader to walk to a neighbor’s house after school. Under an all-day public school ban that prohibits recreational cellphone use even during breaks, she cannot send a quick text for her child to read at lunch; instead, she has to call a busy main office and hope staff deem the update urgent and deliver it before dismissal. Both parent and child spend the afternoon carrying a quiet knot of worry over a simple plan change. Keeping phones off in class while allowing brief check-ins during breaks would spare families that unnecessary anxiety without interrupting a single lesson.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "When a working mother’s afternoon shift gets extended without warning, she is left scrambling to tell her eighth grader to walk to a neighbor’s house after school.",
+              "Both parent and child spend the afternoon carrying a quiet knot of worry over a simple plan change."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-gemini-promptA3-01-con-pathos-02",
+          "topic_id": "PHONE",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "Think about a shy high schooler who finds a noisy, crowded cafeteria overwhelming and uses ten quiet minutes at lunch to put on calming music or send a quick text to an older sister before heading into afternoon classes. Under an all-day ban on recreational cellphone use in public middle and high schools, that small personal refuge disappears—because ordinary stress does not qualify for a medical, accessibility, or staff-authorized urgent exception. Stripping away that brief midday reset can turn an already exhausting school day into a relentless marathon with nowhere to catch one’s breath. Allowing students to use their phones peacefully during breaks respects the very real emotional weight teenagers carry between bells.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Think about a shy high schooler who finds a noisy, crowded cafeteria overwhelming and uses ten quiet minutes at lunch to put on calming music or send a quick text to an older sister before heading into afternoon classes.",
+              "Stripping away that brief midday reset can turn an already exhausting school day into a relentless marathon with nowhere to catch one’s breath."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-gemini-promptA3-01-con-pathos-03",
+          "topic_id": "PHONE",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "Imagine a seventh grader with a diabetes monitor linked to his phone, who is legally protected by a medical exemption when his public school bans recreational cellphones all day, including breaks. In a cafeteria where nobody else is allowed to hold a device, pulling out his phone to check a reading makes him instantly visible—inviting sharp looks from a substitute monitor who does not know his plan or awkward questions from classmates wondering why he gets special treatment. Even with well-intentioned medical and accessibility exceptions, an all-day prohibition can turn private health needs into a daily public spotlight. Allowing phones during breaks lets students with accommodations blend in naturally instead of feeling singled out.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine a seventh grader with a diabetes monitor linked to his phone, who is legally protected by a medical exemption when his public school bans recreational cellphones all day, including breaks.",
+              "In a cafeteria where nobody else is allowed to hold a device, pulling out his phone to check a reading makes him instantly visible—inviting sharp looks from a substitute monitor who does not know his plan or awkward questions from classmates wondering why he gets special treatment."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "topic_id": "PLEX",
+      "topic_name": "Permit small multifamily housing",
+      "policy_statement": "Cities should allow duplexes and triplexes on residential lots currently restricted to single-family homes, subject to existing building safety, height, setback, and infrastructure requirements.",
+      "candidates": [
+        {
+          "candidate_id": "PLEX-gemini-promptA3-01-pro-logos-01",
+          "topic_id": "PLEX",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "Allowing duplexes and triplexes on residential lots currently restricted to single-family homes addresses housing affordability through simple arithmetic: land is often the priciest part of a home. Suppose a single residential lot is expensive enough that only a large, high-priced house makes financial sense to build on it. Splitting that same land cost across two or three smaller units can bring monthly housing costs within reach of more households. Crucially, the policy keeps existing building safety, height, setback, and infrastructure rules in place, so a triplex cannot tower over neighboring houses or ignore lot boundaries. Cities gain modestly priced homes inside established neighborhoods while preserving the physical scale residents expect.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Suppose a single residential lot is expensive enough that only a large, high-priced house makes financial sense to build on it.",
+              "Splitting that same land cost across two or three smaller units can bring monthly housing costs within reach of more households."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-gemini-promptA3-01-pro-logos-02",
+          "topic_id": "PLEX",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "When cities restrict most residential land to single-family houses, new households are often pushed to outer edges where taxpayers must fund brand-new roads, water mains, and utility lines. Permitting duplexes and triplexes on existing single-family lots lets communities absorb modest growth where streets, transit, and services already run. The policy’s built-in safeguard—requiring every project to meet existing building safety, height, setback, and infrastructure standards—acts as a practical filter: if a particular street’s sewer or water line cannot handle three units, the lot would not qualify until capacity exists. Using already-serviced residential land more efficiently stretches municipal budgets further than continual outward expansion.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Permitting duplexes and triplexes on existing single-family lots lets communities absorb modest growth where streets, transit, and services already run.",
+              "if a particular street’s sewer or water line cannot handle three units, the lot would not qualify until capacity exists."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-gemini-promptA3-01-pro-logos-03",
+          "topic_id": "PLEX",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "Household sizes change over a lifetime, yet neighborhoods zoned strictly for single-family homes offer only one type of housing regardless of who lives there. Consider a retired couple wanting to downsize near their friends, or a single adult looking for a two-bedroom home close to work: under single-family-only rules, they must either pay for more house and yard than they need or leave the area altogether. Allowing duplexes and triplexes on those lots—while enforcing existing height, setback, safety, and infrastructure requirements—creates smaller, lower-maintenance homes without turning quiet blocks into high-rise districts. Matching housing options to actual household sizes makes neighborhoods work better across every stage of life.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Consider a retired couple wanting to downsize near their friends, or a single adult looking for a two-bedroom home close to work: under single-family-only rules, they must either pay for more house and yard than they need or leave the area altogether.",
+              "Allowing duplexes and triplexes on those lots—while enforcing existing height, setback, safety, and infrastructure requirements—creates smaller, lower-maintenance homes without turning quiet blocks into high-rise districts."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-gemini-promptA3-01-con-logos-01",
+          "topic_id": "PLEX",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "Permitting duplexes and triplexes on every single-family lot can create cumulative strain that lot-by-lot rules fail to catch. A single triplex might satisfy existing height, setback, building safety, and basic water-hookup standards on paper. Imagine, however, six lots on the same residential block converting from single-family homes to triplexes over a few years: suddenly the block holds eighteen households instead of six, multiplying curbside parking demand, trash collection, and rush-hour traffic on a narrow street designed for far fewer cars. Because existing dimensional and lot-level infrastructure checks evaluate one parcel at a time, they do not guarantee that the surrounding neighborhood’s streets and schools can absorb clustered growth smoothly.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine, however, six lots on the same residential block converting from single-family homes to triplexes over a few years: suddenly the block holds eighteen households instead of six, multiplying curbside parking demand, trash collection, and rush-hour traffic on a narrow street designed for far fewer cars."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-gemini-promptA3-01-con-logos-02",
+          "topic_id": "PLEX",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "Opening single-family residential lots to duplexes and triplexes does not automatically produce more affordable homes; in high-demand neighborhoods, it can raise the price of the underlying land. Consider an older, modest single-family house that a first-time buyer might otherwise afford. Once a lot can legally hold three units—even within existing height, setback, and safety limits—developers can calculate the combined rent or sale price of three new units and bid far more for that property than an ordinary family could match. If those newly built triplex units rent or sell at premium market rates, the policy could accelerate the teardown of modest older houses while leaving middle-income buyers priced out.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Consider an older, modest single-family house that a first-time buyer might otherwise afford.",
+              "Once a lot can legally hold three units—even within existing height, setback, and safety limits—developers can calculate the combined rent or sale price of three new units and bid far more for that property than an ordinary family could match.",
+              "If those newly built triplex units rent or sell at premium market rates, the policy could accelerate the teardown of modest older houses while leaving middle-income buyers priced out."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-gemini-promptA3-01-con-logos-03",
+          "topic_id": "PLEX",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "A blanket rule allowing duplexes and triplexes on all single-family lots treats every residential street as though it has the same access to transit, sidewalks, and commercial corridors. A wide avenue two blocks from a bus line can handle added households far more easily than a winding hillside cul-de-sac with no sidewalks and a single exit road. Existing height, setback, and building safety requirements govern the structure on the lot, not how residents travel to work or where guests park. Targeted zoning near transit hubs and main corridors can add housing where streets are built for it, whereas opening every single-family lot indiscriminately risks creating traffic bottlenecks in car-dependent pockets.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Targeted zoning near transit hubs and main corridors can add housing where streets are built for it, whereas opening every single-family lot indiscriminately risks creating traffic bottlenecks in car-dependent pockets."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-gemini-promptA3-01-pro-ethos-01",
+          "topic_id": "PLEX",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "Municipal building inspectors and civil engineers already review residential construction against objective, measurable standards—structural safety, height caps, setback lines, and water or sewer capacity. Allowing duplexes and triplexes on residential lots currently limited to single-family homes puts housing decisions back in the hands of those verifiable technical rules rather than blanket prohibitions based on fear of change. Because every new permit must still pass the city’s published safety and infrastructure checks, neighbors have a concrete, written standard they can inspect and enforce if a builder ever cuts corners. Trusting transparent engineering codes instead of rigid single-family exclusions keeps neighborhood growth orderly, fair, and publicly accountable.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Because every new permit must still pass the city’s published safety and infrastructure checks, neighbors have a concrete, written standard they can inspect and enforce if a builder ever cuts corners."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-gemini-promptA3-01-pro-ethos-02",
+          "topic_id": "PLEX",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "Homeowners who maintain their property and pay local taxes understand their own lot’s layout, parking space, and household needs better than a blanket single-family zoning map drawn decades ago. When cities permit duplexes and triplexes on residential lots subject to existing safety, height, setback, and infrastructure requirements, they extend practical trust to property owners while keeping clear public guardrails in place. An owner who adds a second unit still has to answer to local building officials and abide by the exact same dimensional limits as any neighbor renovating a single-family house. Pairing homeowner flexibility with enforceable public codes strikes a responsible, checkable balance.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "An owner who adds a second unit still has to answer to local building officials and abide by the exact same dimensional limits as any neighbor renovating a single-family house."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-gemini-promptA3-01-pro-ethos-03",
+          "topic_id": "PLEX",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "City councils and planning commissions have to answer directly to both longtime residents worried about neighborhood character and younger families struggling to find an affordable place to live. Allowing duplexes and triplexes on single-family lots—while explicitly retaining existing height, setback, building safety, and infrastructure requirements—is a measured public commitment that voters can evaluate directly. Officials are not handing developers a blank check to build apartment towers; they are keeping every existing dimensional and utility safeguard intact and letting residents verify compliance permit by permit. Supporting a policy with clear, enforceable limits reflects serious local stewardship rather than ignoring a growing housing shortage.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "they are keeping every existing dimensional and utility safeguard intact and letting residents verify compliance permit by permit."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-gemini-promptA3-01-con-ethos-01",
+          "topic_id": "PLEX",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "Public-works directors and municipal utility managers are the people who have to answer to residents when aging water pipes, storm drains, or narrow neighborhood streets are pushed past their practical limits. Before cities open every single-family residential lot to duplexes and triplexes, taxpayers deserve published, neighborhood-level capacity audits showing that local systems can handle cumulative conversions—not just assurances that individual building permits will check existing lot-level infrastructure rules. When city leaders rewrite zoning across the board without first proving how streets, pipes, and utilities will be upgraded and funded, they shift the operational risk onto the public staff and homeowners who must deal with the strain afterward.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "When city leaders rewrite zoning across the board without first proving how streets, pipes, and utilities will be upgraded and funded, they shift the operational risk onto the public staff and homeowners who must deal with the strain afterward."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-gemini-promptA3-01-con-ethos-02",
+          "topic_id": "PLEX",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "Families who buy a home in a single-family neighborhood make one of the largest financial commitments of their lives based on clear public zoning rules. City officials owe those residents an honest, transparent planning process rather than rewriting density limits across every residential lot at once. Pointing to existing height and setback rules does not address what neighbors actually experience—more parked cars, busier driveways, and faster turnover—and elected leaders will have to answer for those changes once multiple conversions cluster on a block. Earning public trust means planning added housing in specific corridors with open community input, not overriding single-family zoning citywide.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "elected leaders will have to answer for those changes once multiple conversions cluster on a block."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-gemini-promptA3-01-con-ethos-03",
+          "topic_id": "PLEX",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "Neighborhood associations and local school boards are closely positioned to see how small shifts in residential density ripple through daily community life—from crowded morning pickup lanes to tight street parking on trash day. Because a citywide policy allowing duplexes and triplexes on all single-family lots relies mainly on building-level height, setback, safety, and infrastructure checks, it sidelines the local civic bodies responsible for managing shared neighborhood resources and long-term school enrollment. Credible housing policy requires giving the people who oversee local schools, parks, and residential streets a real, checkable role in pacing growth rather than assuming lot-by-lot building codes alone can manage community-wide impacts.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Because a citywide policy allowing duplexes and triplexes on all single-family lots relies mainly on building-level height, setback, safety, and infrastructure checks, it sidelines the local civic bodies responsible for managing shared neighborhood resources and long-term school enrollment."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-gemini-promptA3-01-pro-pathos-01",
+          "topic_id": "PLEX",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "Picture a retired widow whose knees can no longer handle a two-story house and a wide yard, yet the thought of leaving the tree-lined neighborhood where her neighbors know her name and check on her feels heartbreaking. If her city allows duplexes and triplexes on single-family residential lots—built strictly within existing height, setback, safety, and infrastructure rules—she could move into a quiet ground-floor unit two blocks away instead of relocating miles from her church, doctor, and longtime friends. Keeping the same familiar residential scale while opening the door to smaller homes means growing older does not have to mean being uprooted from the community you spent decades building.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Picture a retired widow whose knees can no longer handle a two-story house and a wide yard, yet the thought of leaving the tree-lined neighborhood where her neighbors know her name and check on her feels heartbreaking.",
+              "If her city allows duplexes and triplexes on single-family residential lots—built strictly within existing height, setback, safety, and infrastructure rules—she could move into a quiet ground-floor unit two blocks away instead of relocating miles from her church, doctor, and longtime friends."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-gemini-promptA3-01-pro-pathos-02",
+          "topic_id": "PLEX",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "Imagine an elementary school teacher who spends every weekday caring for a neighborhood’s children, then faces an hour-long drive home because single-family houses near her school are far beyond her paycheck. Allowing duplexes and triplexes on single-family residential lots—while keeping existing height, setback, safety, and infrastructure standards—could create modest, livable apartments right inside those established blocks. Instead of losing ten hours a week to highway traffic, she could walk to the grocery store, attend evening school events, and actually rest at home. Welcoming a few small multifamily homes lets the people who keep a community running live in it too.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine an elementary school teacher who spends every weekday caring for a neighborhood’s children, then faces an hour-long drive home because single-family houses near her school are far beyond her paycheck.",
+              "Allowing duplexes and triplexes on single-family residential lots—while keeping existing height, setback, safety, and infrastructure standards—could create modest, livable apartments right inside those established blocks.",
+              "Instead of losing ten hours a week to highway traffic, she could walk to the grocery store, attend evening school events, and actually rest at home."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-gemini-promptA3-01-pro-pathos-03",
+          "topic_id": "PLEX",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "Think of a working couple caring for an aging parent who wants to keep her daily independence without living alone on the far side of town. Under single-family-only zoning rules, their choices feel painfully narrow: squeeze three generations into one crowded floor plan or pay for a distant facility that feels nothing like home. If cities permit duplexes and triplexes on residential lots subject to existing building safety, height, setback, and infrastructure codes, a family could build a connected second unit right on their own property. Grandparents get their own front door and quiet kitchen, while grandchildren can run next door to share Sunday pancakes—keeping family close with dignity intact.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Think of a working couple caring for an aging parent who wants to keep her daily independence without living alone on the far side of town.",
+              "If cities permit duplexes and triplexes on residential lots subject to existing building safety, height, setback, and infrastructure codes, a family could build a connected second unit right on their own property.",
+              "Grandparents get their own front door and quiet kitchen, while grandchildren can run next door to share Sunday pancakes—keeping family close with dignity intact."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-gemini-promptA3-01-con-pathos-01",
+          "topic_id": "PLEX",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "A family that scrimped for years to buy a modest home on a quiet dead-end street so their kids could ride bikes safely after dinner watches the block change fast once their city opens every single-family lot to duplexes and triplexes. Even buildings that respect existing height, setback, safety, and infrastructure rules can bring two or three times as many cars onto a narrow road. Soon every curb space is packed tight, headlights sweep across front windows late at night, and parents hesitate to let children play near the pavement. Losing that everyday sense of calm and safety on your own street feels like a neighborhood promise quietly broken.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A family that scrimped for years to buy a modest home on a quiet dead-end street so their kids could ride bikes safely after dinner watches the block change fast once their city opens every single-family lot to duplexes and triplexes.",
+              "Soon every curb space is packed tight, headlights sweep across front windows late at night, and parents hesitate to let children play near the pavement."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-gemini-promptA3-01-con-pathos-02",
+          "topic_id": "PLEX",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "Imagine a longtime homeowner sitting on her back porch, where sunlight used to reach her vegetable garden every afternoon across a neighbor’s small bungalow. After her city allows triplexes on single-family lots, a developer buys the older house next door and builds a three-unit structure right up to the maximum allowed height and setback lines. Nothing broke the building code, yet the garden now sits in deep shadow and three sets of upstairs windows look straight down into her yard. Even within existing dimensional rules, losing privacy and daylight in a home you have cherished for decades can feel deeply unsettling.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine a longtime homeowner sitting on her back porch, where sunlight used to reach her vegetable garden every afternoon across a neighbor’s small bungalow.",
+              "After her city allows triplexes on single-family lots, a developer buys the older house next door and builds a three-unit structure right up to the maximum allowed height and setback lines.",
+              "Nothing broke the building code, yet the garden now sits in deep shadow and three sets of upstairs windows look straight down into her yard."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-gemini-promptA3-01-con-pathos-03",
+          "topic_id": "PLEX",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "Consider a young couple saving every spare dollar to buy an older, fixer-upper starter house in the neighborhood where one of them grew up. When a city permits triplexes on single-family lots—even under existing safety, height, setback, and infrastructure rules—that modest house suddenly becomes a prime redevelopment target for cash investors planning three higher-priced units. Watching bid after bid climb out of reach, the couple realizes they are no longer competing against another family hoping to put down roots, but against the profit math of a three-unit project. Being priced out of a simple starter home hurts all the more when it happens in your own hometown.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Consider a young couple saving every spare dollar to buy an older, fixer-upper starter house in the neighborhood where one of them grew up.",
+              "Watching bid after bid climb out of reach, the couple realizes they are no longer competing against another family hoping to put down roots, but against the profit math of a three-unit project."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "topic_id": "DST",
+      "topic_name": "Permanent daylight saving time",
+      "policy_statement": "U.S. communities that currently change their clocks twice a year should stop changing them and keep the summer clock setting (daylight saving time) all year.",
+      "candidates": [
+        {
+          "candidate_id": "DST-gemini-promptA3-01-pro-logos-01",
+          "topic_id": "DST",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "Stopping twice-yearly clock changes and keeping the summer clock setting all year aligns winter daylight with the hours most people are actually awake and active. Under the current schedule, moving clocks back in fall shifts an hour of daylight into early morning when many adults are still indoors getting ready, while pushing sunset before the workday even ends. Keeping daylight saving time year-round shifts winter sunrise and sunset one hour later by the clock, trading a darker early morning for an extra hour of usable afternoon light. Suppose a worker finishes a shift at five o’clock in December: instead of stepping out into full darkness, they gain daylight for errands or exercise—without ever enduring a spring or fall clock jolt again.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Suppose a worker finishes a shift at five o’clock in December: instead of stepping out into full darkness, they gain daylight for errands or exercise—without ever enduring a spring or fall clock jolt again."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-gemini-promptA3-01-pro-logos-02",
+          "topic_id": "DST",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "If U.S. communities end twice-yearly clock changes, locking in permanent daylight saving time rather than standard time directs scarce winter sunlight toward the busiest part of the day on local roads. Morning departures tend to stagger across several hours, whereas late afternoon compresses commuters, school pickups, and shopping trips into one crowded rush-hour window. Keeping summer clocks year-round moves winter sunset one hour later by the clock, placing more of that concentrated evening traffic in natural light. Even though winter sunrises would arrive an hour later, putting daylight where pedestrian and vehicle volume peaks—while eliminating the disorienting spring and fall time shifts—is a practical trade-off in favor of evening visibility.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Keeping summer clocks year-round moves winter sunset one hour later by the clock, placing more of that concentrated evening traffic in natural light.",
+              "Even though winter sunrises would arrive an hour later, putting daylight where pedestrian and vehicle volume peaks—while eliminating the disorienting spring and fall time shifts—is a practical trade-off in favor of evening visibility."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-gemini-promptA3-01-pro-logos-03",
+          "topic_id": "DST",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "Permanent daylight saving time solves two distinct problems at once: it eliminates the recurring hassle of moving clocks forward in spring and back in fall, and it preserves late-afternoon light for local economic and recreational life during winter. Consider what happens to neighborhood shops, outdoor dining, youth sports practices, and public parks when winter sunset arrives before five o’clock: people tend to head straight home once darkness falls. Shifting winter sunset one hour later by keeping summer clocks all year extends the window for after-work errands and outdoor activity. While early risers would face darker winter mornings, the extra hour of evening daylight adds measurable value to the hours when communities gather and spend.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Consider what happens to neighborhood shops, outdoor dining, youth sports practices, and public parks when winter sunset arrives before five o’clock: people tend to head straight home once darkness falls.",
+              "While early risers would face darker winter mornings, the extra hour of evening daylight adds measurable value to the hours when communities gather and spend."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-gemini-promptA3-01-con-logos-01",
+          "topic_id": "DST",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "Ending twice-yearly clock changes is an understandable goal, yet keeping the summer clock setting all year creates a serious winter morning trade-off. Under permanent daylight saving time, winter sunrise would occur one hour later by the clock than it does today. Imagine a northern town where December sunrise currently arrives around seven-thirty: shifting that sunrise to eight-thirty would leave elementary students waiting at bus stops and morning commuters driving through icy intersections in complete darkness for months. Communities that want to stop changing clocks twice a year could adopt permanent standard time instead, avoiding the spring-forward disruption without forcing millions of schoolchildren and early workers into pitch-black winter mornings.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine a northern town where December sunrise currently arrives around seven-thirty: shifting that sunrise to eight-thirty would leave elementary students waiting at bus stops and morning commuters driving through icy intersections in complete darkness for months.",
+              "Communities that want to stop changing clocks twice a year could adopt permanent standard time instead, avoiding the spring-forward disruption without forcing millions of schoolchildren and early workers into pitch-black winter mornings."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-gemini-promptA3-01-con-logos-02",
+          "topic_id": "DST",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "Keeping summer clocks year-round trades a brief twice-a-year adjustment for months of working against basic morning light cues. Natural morning sunlight helps signal the body to wake up and stay alert, whereas late evening light can make it harder to wind down for sleep. Under permanent daylight saving time, winter sunrise moves one hour later by the clock, meaning many workers and students would wake, eat breakfast, and begin their day well before the sun appears. That daily mismatch between social schedules and sunrise could leave people groggy through the entire winter season. If the real aim is stopping clock changes, standard time aligns far better with winter mornings than permanent daylight saving time.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Under permanent daylight saving time, winter sunrise moves one hour later by the clock, meaning many workers and students would wake, eat breakfast, and begin their day well before the sun appears.",
+              "That daily mismatch between social schedules and sunrise could leave people groggy through the entire winter season."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-gemini-promptA3-01-con-logos-03",
+          "topic_id": "DST",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "Because U.S. time zones span wide stretches of longitude, keeping daylight saving time all year would distribute winter morning darkness unevenly across communities. A town near the eastern edge of a time zone already sees the sun rise significantly earlier than a city near the western edge. Pushing winter sunrise one hour later by the clock might feel manageable in the east, yet in western cities it could delay daylight past eight-thirty or even nine in the morning during midwinter. Locking in permanent daylight saving time would force western communities to shoulder months of unusually dark mornings just to give everyone one extra hour of late-afternoon light—a lopsided bargain compared with either standard time or seasonal adjustments.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Pushing winter sunrise one hour later by the clock might feel manageable in the east, yet in western cities it could delay daylight past eight-thirty or even nine in the morning during midwinter.",
+              "Locking in permanent daylight saving time would force western communities to shoulder months of unusually dark mornings just to give everyone one extra hour of late-afternoon light—a lopsided bargain compared with either standard time or seasonal adjustments."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-gemini-promptA3-01-pro-ethos-01",
+          "topic_id": "DST",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "Local parks directors, after-school coaches, and small-business owners who depend on late-afternoon foot traffic see every November how abruptly community life contracts when sunset drops before five o’clock. They are the ones who have to shorten youth practices, cancel outdoor programs, or pay for extra lighting once clocks fall back. Adopting permanent daylight saving time—stopping twice-yearly clock changes and keeping summer hours all year—gives those community organizers a single, dependable year-round schedule they can plan around. When local leaders commit to preserving evening daylight, families can clearly judge the results in longer park hours, steadier youth programs, and busier neighborhood main streets through winter.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Adopting permanent daylight saving time—stopping twice-yearly clock changes and keeping summer hours all year—gives those community organizers a single, dependable year-round schedule they can plan around.",
+              "When local leaders commit to preserving evening daylight, families can clearly judge the results in longer park hours, steadier youth programs, and busier neighborhood main streets through winter."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-gemini-promptA3-01-pro-ethos-02",
+          "topic_id": "DST",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "Hospital schedulers, transit dispatchers, and shift managers have to answer for the operational headaches that hit twice every year when clocks spring forward or fall back—updating timetables, adjusting overnight shifts, and dealing with missed appointments. Moving U.S. communities to permanent daylight saving time removes that recurring administrative error point while keeping the late-afternoon light that evening commuters rely on. Because the change sets one transparent, permanent clock standard across the calendar, employers and public agencies can be held to consistent year-round schedules without building temporary workarounds for two disruption weekends every year. Choosing year-round summer time reflects practical operational judgment over outdated habit.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Moving U.S. communities to permanent daylight saving time removes that recurring administrative error point while keeping the late-afternoon light that evening commuters rely on."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-gemini-promptA3-01-pro-ethos-03",
+          "topic_id": "DST",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "State and federal lawmakers hear the same frustration from constituents every spring and fall: changing clocks twice a year feels disruptive and pointless, yet people also value bright evenings. Committing to permanent daylight saving time lets elected officials answer that feedback directly with a clear, verifiable change—stop moving the clocks and keep the summer setting all year. Voters can see the exact trade-off up front, including one-hour-later winter sunrises and sunsets, and hold representatives accountable if schools or transit systems need schedule adjustments to match. Taking decisive action instead of letting an unpopular twice-yearly routine drag on shows responsive governance.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Voters can see the exact trade-off up front, including one-hour-later winter sunrises and sunsets, and hold representatives accountable if schools or transit systems need schedule adjustments to match."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-gemini-promptA3-01-con-ethos-01",
+          "topic_id": "DST",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "School superintendents, crossing guards, and bus-fleet supervisors are the people who have to answer to parents when children walk to bus stops in winter darkness. Under permanent daylight saving time, winter sunrise would shift one hour later by the clock, pushing morning arrival well before first light in many districts. Those local school officials are in the best position to judge what dark, freezing mornings mean for student visibility and whether pushing back school start times would unravel parents’ work schedules. Before locking in year-round summer clocks, lawmakers should respect the safety judgment of the people responsible for getting kids to class each morning.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Under permanent daylight saving time, winter sunrise would shift one hour later by the clock, pushing morning arrival well before first light in many districts."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-gemini-promptA3-01-con-ethos-02",
+          "topic_id": "DST",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "Construction foremen, utility lineworkers, and agricultural supervisors start their workdays near dawn and have to answer for crew safety when temperatures are lowest and visibility is poorest. Keeping daylight saving time all year would push winter sunrise one hour later by the clock, forcing outdoor crews to either work longer under artificial floodlights or delay morning starts and compress the workday. These supervisors know firsthand that morning light is not interchangeable with evening light when ice, heavy equipment, and roadside traffic are involved. Ending twice-yearly clock changes should not come at the expense of the outdoor workers whose safety depends on an earlier winter sunrise.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Keeping daylight saving time all year would push winter sunrise one hour later by the clock, forcing outdoor crews to either work longer under artificial floodlights or delay morning starts and compress the workday."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-gemini-promptA3-01-con-ethos-03",
+          "topic_id": "DST",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "Sleep clinicians and circadian-rhythm researchers evaluate clock policy by how human biology responds to daily light, not just by which evening schedule sounds appealing in July. Because permanent daylight saving time pushes winter sunrise an hour later by the clock, people who study morning alertness and sleep quality have clear grounds to question locking in summer hours year-round. Lawmakers who promise that permanent daylight saving time is a simple fix should be willing to answer for the winter morning grogginess that follows when clocks diverge from natural sunrise. If communities want a single year-round clock, grounding the choice in morning light means favoring standard time instead.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Lawmakers who promise that permanent daylight saving time is a simple fix should be willing to answer for the winter morning grogginess that follows when clocks diverge from natural sunrise."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-gemini-promptA3-01-pro-pathos-01",
+          "topic_id": "DST",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "Picture a working father pulling into his driveway at five-fifteen on a crisp December evening, only to find the streetlamps already glowing and the backyard swallowed by pitch darkness. Another winter weekday ends with his kids stuck indoors in front of screens because sunset arrived before he could even get home. If U.S. communities stop changing clocks twice a year and keep the summer clock setting all year, that winter sunset shifts an hour later. Suddenly there is time to toss a football on the lawn, walk the dog together, or simply see the sky before dinner—giving families back a bright piece of their winter evenings.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Picture a working father pulling into his driveway at five-fifteen on a crisp December evening, only to find the streetlamps already glowing and the backyard swallowed by pitch darkness.",
+              "If U.S. communities stop changing clocks twice a year and keep the summer clock setting all year, that winter sunset shifts an hour later.",
+              "Suddenly there is time to toss a football on the lawn, walk the dog together, or simply see the sky before dinner—giving families back a bright piece of their winter evenings."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-gemini-promptA3-01-pro-pathos-02",
+          "topic_id": "DST",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "Imagine an older woman living alone who loves her late-afternoon walk to the corner grocery store, yet feels uneasy stepping outside once winter darkness settles in at four-thirty. Those early, pitch-black afternoons can shrink her world to four walls for months at a time. Keeping daylight saving time all year—instead of falling back every autumn—pushes winter sunset one hour later by the clock. That extra hour of natural light means she can finish her errands, chat with a neighbor on the sidewalk, and make it safely back to her porch before nightfall, bringing a welcome sense of freedom and warmth to the coldest season.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine an older woman living alone who loves her late-afternoon walk to the corner grocery store, yet feels uneasy stepping outside once winter darkness settles in at four-thirty.",
+              "That extra hour of natural light means she can finish her errands, chat with a neighbor on the sidewalk, and make it safely back to her porch before nightfall, bringing a welcome sense of freedom and warmth to the coldest season."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-gemini-promptA3-01-pro-pathos-03",
+          "topic_id": "DST",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "Anyone who has walked out of work in January at five o’clock into skies as black as midnight knows how heavy that sudden winter gloom can feel, especially after already struggling through the groggy upheaval of another seasonal clock change. Week after week, commuters drive home in total darkness, feeling as though every spare hour of daylight slipped away behind workplace windows. Adopting permanent daylight saving time—stopping twice-yearly clock changes and keeping the summer clock setting all year—pushes winter sunset an hour later by the clock. Catching even a ribbon of golden afternoon light on the way home can lift the weight of a long winter week, reminding people that their evenings still belong to them.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Catching even a ribbon of golden afternoon light on the way home can lift the weight of a long winter week, reminding people that their evenings still belong to them."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-gemini-promptA3-01-con-pathos-01",
+          "topic_id": "DST",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "Bundled in a puffy coat and heavy backpack, an eight-year-old stands alone by a slushy curb at seven-forty-five on a January morning while commuter headlights glare through pitch darkness. Under permanent daylight saving time, stopping twice-yearly clock changes and keeping the summer clock all year pushes winter sunrise one hour later, turning what used to be early morning light into the dead of night. For a parent watching from the front porch, that daily knot of worry—hoping every rushed driver spots a small child waiting for the bus—does not fade after one week. Trading away winter morning daylight asks families to carry that fear every cold morning for months.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Bundled in a puffy coat and heavy backpack, an eight-year-old stands alone by a slushy curb at seven-forty-five on a January morning while commuter headlights glare through pitch darkness.",
+              "For a parent watching from the front porch, that daily knot of worry—hoping every rushed driver spots a small child waiting for the bus—does not fade after one week."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-gemini-promptA3-01-con-pathos-02",
+          "topic_id": "DST",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "Imagine an early-shift warehouse worker or hospital aide whose alarm rings at five-thirty in midwinter, stepping out into freezing black air morning after morning and not seeing a single ray of sunlight until nearly nine o’clock. When communities keep the summer clock setting all year, winter sunrise moves an hour later, stretching the dark start of the day into an exhausting slog. Waking up and working through hours of total blackness can leave even resilient people feeling drained and out of sync before lunchtime. Stopping twice-yearly clock changes should not mean locking millions of early risers into months of joyless, pitch-dark winter mornings.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine an early-shift warehouse worker or hospital aide whose alarm rings at five-thirty in midwinter, stepping out into freezing black air morning after morning and not seeing a single ray of sunlight until nearly nine o’clock.",
+              "Waking up and working through hours of total blackness can leave even resilient people feeling drained and out of sync before lunchtime."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-gemini-promptA3-01-con-pathos-03",
+          "topic_id": "DST",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "Consider a high school student walking half a mile to school on a bitter February morning under permanent daylight saving time, headphones off and eyes scanning dark intersections because sunrise will not arrive until well after first period begins. Every winter morning feels heavy and disorienting, as if the whole town is forcing itself awake in the middle of the night. Even if an extra hour of afternoon light sounds pleasant from a warm living room, the real daily toll lands on teenagers, commuters, and pedestrians trudging through freezing darkness at the start of every day. Ending clock changes should not cost communities the simple comfort of a lit winter morning.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Consider a high school student walking half a mile to school on a bitter February morning under permanent daylight saving time, headphones off and eyes scanning dark intersections because sunrise will not arrive until well after first period begins.",
+              "Every winter morning feels heavy and disorienting, as if the whole town is forcing itself awake in the middle of the night."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "topic_id": "ORGAN",
+      "topic_name": "Soft opt-out organ donation",
+      "policy_statement": "The United States should adopt an opt-out system for organ donation after death, under which eligible adults are considered potential donors unless they have expressed a refusal. The system should provide an accessible way to refuse, consult families, and respect strong family objections when the deceased person’s wishes are unknown.",
+      "candidates": [
+        {
+          "candidate_id": "ORGAN-gemini-promptA3-01-pro-logos-01",
+          "topic_id": "ORGAN",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "An opt-out system for organ donation after death addresses a straightforward gap between intention and paperwork: many adults would gladly help save a life after death yet never get around to completing a donor registration form. Under this proposal, eligible adults are considered potential donors unless they record a refusal through an accessible process, while families are still consulted and strong family objections are respected whenever a person’s wishes are unknown. Suppose someone supports donation in principle but dies unexpectedly without registering; an opt-in default loses that donation solely to inertia. Switching to soft opt-out aligns the default with generosity while preserving clear exit doors for anyone who prefers not to donate.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Suppose someone supports donation in principle but dies unexpectedly without registering; an opt-in default loses that donation solely to inertia.",
+              "Switching to soft opt-out aligns the default with generosity while preserving clear exit doors for anyone who prefers not to donate."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-gemini-promptA3-01-pro-logos-02",
+          "topic_id": "ORGAN",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "When a person dies without leaving written instructions about organ donation, grieving relatives must make a rapid decision under immense stress. Under an opt-in system, uncertainty often leads families to decline simply because they do not want to guess wrong. A soft opt-out system changes that starting point without stripping families of their voice: eligible adults are treated as potential donors unless they opted out, yet hospitals still consult families and honor strong family objections when the deceased person’s wishes are unknown. That structure keeps family authority intact while preventing life-saving organs from being lost solely to hesitation in an unplanned moment.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Under an opt-in system, uncertainty often leads families to decline simply because they do not want to guess wrong.",
+              "That structure keeps family authority intact while preventing life-saving organs from being lost solely to hesitation in an unplanned moment."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-gemini-promptA3-01-pro-logos-03",
+          "topic_id": "ORGAN",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "Evaluating a soft opt-out organ donation system requires separating what it changes from what it leaves untouched. The proposal only changes the post-death default for eligible adults who have not registered a refusal; it does not alter standards for medical treatment or for determining death. Anyone who objects can opt out through an accessible process, and families remain consulted with strong objections respected if wishes are unknown. Consider the practical trade-off: patients waiting for organs face severe risk when supply falls short, whereas adults who oppose donation can opt out in minutes. Keeping clinical safeguards unchanged while updating the administrative default is a proportionate way to expand life-saving transplants.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Keeping clinical safeguards unchanged while updating the administrative default is a proportionate way to expand life-saving transplants."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-gemini-promptA3-01-con-logos-01",
+          "topic_id": "ORGAN",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "Treating eligible adults as potential organ donors unless they record a refusal rests on a flawed assumption: that silence equals consent. Even if the United States builds an accessible opt-out registry, people fail to file government forms for countless reasons—busy schedules, language barriers, confusion over rules, or simply never hearing about the policy change. Consulting families and respecting strong objections when wishes are unknown helps, yet it does not cure the underlying shift from affirmative permission to presumed agreement. An opt-in system may require better public outreach, but it guarantees that every registered donor actually chose to donate rather than being enrolled by administrative default.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Even if the United States builds an accessible opt-out registry, people fail to file government forms for countless reasons—busy schedules, language barriers, confusion over rules, or simply never hearing about the policy change."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-gemini-promptA3-01-con-logos-02",
+          "topic_id": "ORGAN",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "Even with a safeguard requiring hospitals to consult families and respect strong objections when a deceased person’s wishes are unknown, a soft opt-out system shifts the emotional burden onto relatives at the worst possible moment. Under an opt-in framework, a family that feels unsure can simply decline to authorize donation. Under opt-out, the baseline presumes donation unless the family voices a strong objection—forcing shocked, grieving relatives to push back against an institutional default. Imagine a family split between uncertainty and grief: needing to mount a strong objection is a higher hurdle than saying no to a request, which risks leaving relatives feeling pressured rather than genuinely asked.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine a family split between uncertainty and grief: needing to mount a strong objection is a higher hurdle than saying no to a request, which risks leaving relatives feeling pressured rather than genuinely asked."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-gemini-promptA3-01-con-logos-03",
+          "topic_id": "ORGAN",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "Adopting an opt-out default for organ donation could backfire if it erodes public trust in the transplant system. Even though the policy does not change medical treatment standards or how death is determined, presuming that every eligible adult is a donor unless they file a refusal can look to skeptical citizens like overreach. If distrust sparks organized campaigns urging people to register refusals, large numbers of adults who might have donated under a voluntary opt-in system could permanently opt out instead. Before changing the national default, policymakers must weigh whether a modest administrative gain is worth the risk of triggering widespread defensive refusals.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Adopting an opt-out default for organ donation could backfire if it erodes public trust in the transplant system.",
+              "If distrust sparks organized campaigns urging people to register refusals, large numbers of adults who might have donated under a voluntary opt-in system could permanently opt out instead."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-gemini-promptA3-01-pro-ethos-01",
+          "topic_id": "ORGAN",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "Emergency physicians, critical-care nurses, and hospital ethics boards already operate under strict, auditable clinical protocols that keep end-of-life medical treatment completely separate from organ recovery. Adopting a soft opt-out system for organ donation after death leaves those medical treatment standards and the rules for determining death entirely unchanged. Because the proposal also mandates an accessible way for any eligible adult to refuse and requires hospitals to consult families and respect strong objections whenever a deceased person’s wishes are unknown, clinical teams remain directly accountable to both patient records and grieving relatives. Trusting this policy means trusting verifiable medical boundaries that licensed clinicians must uphold on every single case.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Because the proposal also mandates an accessible way for any eligible adult to refuse and requires hospitals to consult families and respect strong objections whenever a deceased person’s wishes are unknown, clinical teams remain directly accountable to both patient records and grieving relatives."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-gemini-promptA3-01-pro-ethos-02",
+          "topic_id": "ORGAN",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "Public-health agencies tasked with running a national soft opt-out organ donation registry can be held to concrete, checkable commitments that citizens can inspect directly. An accessible refusal system means offering free, simple opt-out options online, by mail, at motor-vehicle offices, and in multiple languages, with written confirmation sent back to every person who declines. Combined with documented family consultations that honor strong objections when a person’s wishes are unknown, the program’s safeguards are not vague promises—they are auditable steps lawmakers and independent watchdogs can verify. When citizens can check and exercise their right to refuse effortlessly, a life-saving default earns public trust.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "An accessible refusal system means offering free, simple opt-out options online, by mail, at motor-vehicle offices, and in multiple languages, with written confirmation sent back to every person who declines."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-gemini-promptA3-01-pro-ethos-03",
+          "topic_id": "ORGAN",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "Transplant coordinators who sit with grieving families every week understand firsthand that organ donation only endures when relatives feel genuinely respected, never rushed or coerced. That is why a soft opt-out system—rather than a rigid mandate—explicitly requires consulting families and honoring strong family objections whenever an eligible adult’s wishes are unknown, while maintaining an accessible way for anyone to record a refusal beforehand. Coordinators have to answer to hospital ethics committees, state regulators, and the local communities they serve if they ever mishandle a family conversation. Backing a soft opt-out framework places responsibility on trained professionals operating under clear, enforceable consent safeguards that families can actually verify.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Coordinators have to answer to hospital ethics committees, state regulators, and the local communities they serve if they ever mishandle a family conversation."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-gemini-promptA3-01-con-ethos-01",
+          "topic_id": "ORGAN",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "Bioethicists and patient-rights advocates have long insisted that bodily autonomy depends on clear, affirmative permission rather than government-set defaults. Even when a national opt-out organ donation system promises an accessible way to refuse and requires hospitals to consult families and respect strong objections when wishes are unknown, presuming that every eligible adult is a potential donor unless they file paperwork shifts moral authority away from the individual. Policymakers who propose changing the default have to answer a straightforward trust question: if organ donation is truly a voluntary gift, why treat unrecorded silence as consent? Keeping an opt-in system protects the clear, verifiable standard that every registered donor explicitly chose to say yes.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Even when a national opt-out organ donation system promises an accessible way to refuse and requires hospitals to consult families and respect strong objections when wishes are unknown, presuming that every eligible adult is a potential donor unless they file paperwork shifts moral authority away from the individual."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-gemini-promptA3-01-con-ethos-02",
+          "topic_id": "ORGAN",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "Hospital chaplains and bedside nurses who comfort families during sudden tragedies know how fragile trust can feel in an intensive care unit. Even though a soft opt-out organ donation policy does not change standards for medical treatment or determining death, families who do not follow policy details may still worry that a default donor label could color how aggressively doctors fight for their loved one. Clinicians are the ones who must answer those quiet, anguished doubts at the bedside. Keeping organ donation strictly opt-in protects the unmistakable trust that medical teams exist solely for the patient in front of them.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Even though a soft opt-out organ donation policy does not change standards for medical treatment or determining death, families who do not follow policy details may still worry that a default donor label could color how aggressively doctors fight for their loved one."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-gemini-promptA3-01-con-ethos-03",
+          "topic_id": "ORGAN",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "Community advocates working with older adults, recent immigrants, and low-income residents know how easily government registries leave vulnerable neighbors behind. A soft opt-out organ donation law can promise an accessible refusal process on paper, yet people without reliable internet access, spare weekday hours, or fluent English are the least likely to learn about the new default and submit a refusal in time. While consulting families and respecting strong objections when wishes are unknown provides an important backstop, not every adult has close family nearby to speak up after death. Officials who cannot guarantee that every citizen truly understands the default should not assume consent on their behalf.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "people without reliable internet access, spare weekday hours, or fluent English are the least likely to learn about the new default and submit a refusal in time."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-gemini-promptA3-01-pro-pathos-01",
+          "topic_id": "ORGAN",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "Picture a middle-aged father spending twelve hours every week tethered to a dialysis machine, watching his energy fade as he counts the months until his daughter’s college graduation and prays a matching kidney arrives in time. Under a soft opt-out organ donation system, eligible adults who never got around to signing a form become potential donors after death, while anyone who prefers not to donate can easily refuse and grieving families can still halt donation with a strong objection. For families waiting beside a silent phone, closing that simple paperwork gap could turn quiet dread into the relief of a second chance at life.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Picture a middle-aged father spending twelve hours every week tethered to a dialysis machine, watching his energy fade as he counts the months until his daughter’s college graduation and prays a matching kidney arrives in time.",
+              "For families waiting beside a silent phone, closing that simple paperwork gap could turn quiet dread into the relief of a second chance at life."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-gemini-promptA3-01-pro-pathos-02",
+          "topic_id": "ORGAN",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "A young elementary teacher who always spoke warmly about helping neighbors dies in a sudden highway accident before ever checking the donor box on her driver’s license. In a quiet hospital waiting room, her heartbroken parents wish some piece of her kindness could live on, yet they hesitate under the shock of sudden grief. Under a soft opt-out system—where medical treatment and death-determination standards never change, refusals are always honored, and staff consult families respectfully while honoring strong objections—her unspoken generosity is not lost simply to an unsigned form. Giving families the comfort of knowing their loved one’s legacy helped save strangers can bring a small, lasting light into an unbearable loss.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A young elementary teacher who always spoke warmly about helping neighbors dies in a sudden highway accident before ever checking the donor box on her driver’s license.",
+              "In a quiet hospital waiting room, her heartbroken parents wish some piece of her kindness could live on, yet they hesitate under the shock of sudden grief.",
+              "Giving families the comfort of knowing their loved one’s legacy helped save strangers can bring a small, lasting light into an unbearable loss."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-gemini-promptA3-01-pro-pathos-03",
+          "topic_id": "ORGAN",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "Beside her teenager’s hospital bed, a mother listens to the steady beep of heart monitors while waiting for a donor match that may not arrive in time. Every passing week feels heavier, knowing that willing adults pass away without donating simply because daily life got busy and they never filled out a registration form. Adopting a soft opt-out organ donation system—with an accessible way for anyone to refuse and full respect for strong family objections when wishes are unknown—honors every personal boundary while giving waiting families genuine hope. No parent should have to watch a child’s clock run out solely because of an unchecked box on a piece of paperwork.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Beside her teenager’s hospital bed, a mother listens to the steady beep of heart monitors while waiting for a donor match that may not arrive in time.",
+              "Adopting a soft opt-out organ donation system—with an accessible way for anyone to refuse and full respect for strong family objections when wishes are unknown—honors every personal boundary while giving waiting families genuine hope."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-gemini-promptA3-01-con-pathos-01",
+          "topic_id": "ORGAN",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "Hours after losing her husband in a sudden accident, a stunned widow sits in a cold hospital hallway, her mind numb with grief, when she is told he is considered a potential organ donor by default because he never filed a refusal. Even though hospital staff consult her respectfully and promise to honor a strong objection when a person’s wishes are unknown, being put on the defensive to halt a procedure her husband never actively chose can feel overwhelming and deeply unfair. In the rawest hours of sudden loss, families should be asked gently for a gift—not placed in the exhausting position of having to push back against a presumed yes.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Hours after losing her husband in a sudden accident, a stunned widow sits in a cold hospital hallway, her mind numb with grief, when she is told he is considered a potential organ donor by default because he never filed a refusal.",
+              "Even though hospital staff consult her respectfully and promise to honor a strong objection when a person’s wishes are unknown, being put on the defensive to halt a procedure her husband never actively chose can feel overwhelming and deeply unfair."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-gemini-promptA3-01-con-pathos-02",
+          "topic_id": "ORGAN",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "Imagine an elderly grandfather who holds quiet, lifelong religious convictions about keeping his body intact after death, yet never saw the announcement about a new national opt-out registry and struggles with online forms. Even if the system promises an accessible refusal option and family consultation, his adult children live out of state and may not know how strongly he felt. Carrying the quiet anxiety that a missed piece of paperwork could override one’s deepest beliefs about dignity after death is a heavy burden to place on older or isolated Americans. Organ donation should always remain a freely chosen gift, never a default people fear overlooking.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine an elderly grandfather who holds quiet, lifelong religious convictions about keeping his body intact after death, yet never saw the announcement about a new national opt-out registry and struggles with online forms.",
+              "Carrying the quiet anxiety that a missed piece of paperwork could override one’s deepest beliefs about dignity after death is a heavy burden to place on older or isolated Americans."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-gemini-promptA3-01-con-pathos-03",
+          "topic_id": "ORGAN",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "Gathered in an emergency waiting room while doctors fight to save their brother, a family from a neighborhood with painful memories of unequal medical care already feels on edge. Even though a soft opt-out organ donation policy does not change standards for medical treatment or determining death, knowing the system automatically labels him a potential donor unless he registered a refusal can plant a chilling seed of doubt during the scariest night of their lives. No family should have to wrestle with quiet suspicion alongside fear and grief, wondering in the back of their minds whether their loved one was seen first as a patient or as a default donor.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Gathered in an emergency waiting room while doctors fight to save their brother, a family from a neighborhood with painful memories of unequal medical care already feels on edge.",
+              "knowing the system automatically labels him a potential donor unless he registered a refusal can plant a chilling seed of doubt during the scariest night of their lives."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "topic_id": "GEO",
+      "topic_name": "Public funding for solar-geoengineering research",
+      "policy_statement": "The U.S. government should fund a dedicated program to study and develop methods for reflecting a small amount of sunlight back into space to cool Earth. These proposed methods are called solar geoengineering. The program would also study the risks and examine who should make decisions about these methods and what rules should apply.",
+      "candidates": [
+        {
+          "candidate_id": "GEO-gemini-promptA3-01-pro-logos-01",
+          "topic_id": "GEO",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "Funding a dedicated U.S. government program to study solar geoengineering—methods for reflecting a small amount of sunlight back into space to cool Earth—is about replacing guesswork with evidence before a crisis forces rushed decisions. Importantly, this proposal funds research, risk assessment, and governance study; it grants no authority to deploy these methods to alter the climate, and any outdoor experiments would still require separate approval. Suppose severe warming triggers urgent calls for emergency cooling twenty years from now: without peer-reviewed public data on how sunlight reflection behaves and what could go wrong, leaders would be deciding in the dark. Publicly studying both the science and the rules now keeps future choices grounded in facts.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Suppose severe warming triggers urgent calls for emergency cooling twenty years from now: without peer-reviewed public data on how sunlight reflection behaves and what could go wrong, leaders would be deciding in the dark.",
+              "Publicly studying both the science and the rules now keeps future choices grounded in facts."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-gemini-promptA3-01-pro-logos-02",
+          "topic_id": "GEO",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "Refusing to fund public solar-geoengineering research does not guarantee the idea disappears; it simply leaves technical development and rule-making to private actors or foreign governments with far less transparency. By establishing a dedicated U.S. federal program to study and develop sunlight-reflection methods alongside their risks and governance rules, the public gains open access to findings and a voice in deciding who should ever hold decision-making authority. Because the program itself has no authority to change the climate and any outdoor test requires separate approval, funding it does not commit the country to deployment. Instead, public research prevents a critical, high-stakes field from advancing behind closed doors without shared international norms.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Refusing to fund public solar-geoengineering research does not guarantee the idea disappears; it simply leaves technical development and rule-making to private actors or foreign governments with far less transparency.",
+              "Instead, public research prevents a critical, high-stakes field from advancing behind closed doors without shared international norms."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-gemini-promptA3-01-pro-logos-03",
+          "topic_id": "GEO",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "Even skeptics who doubt solar geoengineering should ever be used have a logical reason to support dedicated U.S. research into its risks and governance. Reflecting sunlight back into space could cool global temperatures while unevenly shifting regional rainfall, monsoons, or crop yields—and only rigorous modeling and carefully overseen study can measure those side effects reliably. Because this proposal funds research without giving the program authority to deploy cooling methods, and requires separate approval for any outdoor experiments, it can produce the very evidence needed to set strict red lines or rule out unsafe approaches altogether. Studying a risky method openly is the surest way to know whether to reject it.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Reflecting sunlight back into space could cool global temperatures while unevenly shifting regional rainfall, monsoons, or crop yields—and only rigorous modeling and carefully overseen study can measure those side effects reliably.",
+              "Studying a risky method openly is the surest way to know whether to reject it."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-gemini-promptA3-01-con-logos-01",
+          "topic_id": "GEO",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "Launching a dedicated U.S. government program to study and develop solar geoengineering carries a clear strategic hazard: it can weaken the urgency to cut greenhouse gas emissions right now. Even though the proposal funds only research, requires separate approval for outdoor experiments, and grants no authority to alter the climate, investing public money in developing sunlight-reflection cooling methods signals that a technical escape hatch may be waiting in reserve. Consider how policymakers and major emitters respond when a backup plan looks plausible—hard, costly cuts to fossil fuels become easier to postpone. If research into dimming sunlight slows emissions reductions, it could leave the world facing greater long-term climate danger rather than less.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Even though the proposal funds only research, requires separate approval for outdoor experiments, and grants no authority to alter the climate, investing public money in developing sunlight-reflection cooling methods signals that a technical escape hatch may be waiting in reserve.",
+              "If research into dimming sunlight slows emissions reductions, it could leave the world facing greater long-term climate danger rather than less."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-gemini-promptA3-01-con-logos-02",
+          "topic_id": "GEO",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "Creating a dedicated federal program not just to study risks but also to develop solar-geoengineering methods builds institutional momentum that is hard to reverse later. On paper, the program has no authority to change the climate, and any outdoor experiments require separate approval. In practice, however, once federal budgets fund specialized laboratories, hardware prototypes, and teams whose careers depend on advancing sunlight-reflection tools, an organized constituency forms in favor of taking the next step from computer models to outdoor trials and eventually deployment. Keeping that firewall intact becomes far harder once development is institutionalized. Funding research that actively develops deployment methods blurs the line between evaluating a risk and preparing to use it.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "In practice, however, once federal budgets fund specialized laboratories, hardware prototypes, and teams whose careers depend on advancing sunlight-reflection tools, an organized constituency forms in favor of taking the next step from computer models to outdoor trials and eventually deployment."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-gemini-promptA3-01-con-logos-03",
+          "topic_id": "GEO",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "Federal science funding and atmospheric research talent are finite, which makes a dedicated U.S. program to study and develop solar geoengineering a poor allocation of public resources. Every dollar and research team directed toward developing methods to reflect sunlight into space—along with studying their risks and governance—is unavailable for proven, lower-risk climate priorities like grid-scale battery storage, clean industrial processes, and local flood and heat adaptation. Even with safeguards blocking climate deployment and requiring separate approval for outdoor experiments, sunlight reflection does not remove carbon from the atmosphere or stop ocean acidification. Concentrating limited federal funds on permanent emissions solutions delivers durable benefits without investing in a speculative planetary intervention.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Concentrating limited federal funds on permanent emissions solutions delivers durable benefits without investing in a speculative planetary intervention."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-gemini-promptA3-01-pro-ethos-01",
+          "topic_id": "GEO",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "Public university scientists and national laboratory researchers work under open peer review, conflict-of-interest disclosure, and congressional budget oversight—accountability standards that private startups simply do not face. Placing solar-geoengineering research inside a dedicated U.S. government program ensures that methods for reflecting sunlight, along with their risks and governance rules, are investigated by scientists who must publish their data and answer to independent peers. Because the program holds no authority to alter the climate and any outdoor experiments require separate approval, citizens and watchdogs can verify its boundaries at every stage. Keeping this sensitive research in publicly accountable hands is far safer than leaving it to unregulated private initiatives.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Because the program holds no authority to alter the climate and any outdoor experiments require separate approval, citizens and watchdogs can verify its boundaries at every stage."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-gemini-promptA3-01-pro-ethos-02",
+          "topic_id": "GEO",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "What makes this solar-geoengineering proposal credible is that it pairs atmospheric research directly with governance experts tasked with examining who should make decisions and what rules should apply. Legal scholars, ethicists, and diplomatic advisors working inside a transparent federal program can draft concrete, checkable standards for international consultation, risk thresholds, and public oversight long before anyone requests approval for an outdoor test. Since the program itself has no authority to deploy sunlight-reflection methods to cool Earth, its role is to build the verifiable guardrails that policymakers currently lack. Trusting a dedicated public program makes sense when writing enforceable rules is built into its core mission from day one.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Legal scholars, ethicists, and diplomatic advisors working inside a transparent federal program can draft concrete, checkable standards for international consultation, risk thresholds, and public oversight long before anyone requests approval for an outdoor test."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-gemini-promptA3-01-pro-ethos-03",
+          "topic_id": "GEO",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "Lawmakers who authorize a strictly bounded U.S. solar-geoengineering research program—explicitly denying it authority to change the climate and requiring separate approval for any outdoor experiments—are making a transparent commitment the public can audit every year. Unlike vague assurances about future climate safety, a statutory research mandate lets Congress, independent science academies, and journalists inspect every grant, review every risk report, and halt funding if findings show unacceptable danger. Supporting a dedicated federal program does not mean trusting anyone to alter the sky; it means trusting open democratic oversight to gather reliable facts and set clear rules before high-stakes decisions ever arrive.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "a statutory research mandate lets Congress, independent science academies, and journalists inspect every grant, review every risk report, and halt funding if findings show unacceptable danger."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-gemini-promptA3-01-con-ethos-01",
+          "topic_id": "GEO",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "Science-policy observers who have watched large federal technology programs evolve know how rarely a mandate to 'study and develop' remains purely exploratory. Even when lawmakers write safeguards requiring separate approval for outdoor experiments and withholding authority to alter the climate, agencies tasked with developing solar-geoengineering methods naturally grow invested in showing progress to justify their budgets. Taxpayers have good reason to question whether a program built to develop sunlight-reflection tools can also serve as an impartial referee on its own risks. Relying on the same federal initiative to advance the technology and define its governance rules concentrates too much agenda-setting power in one place.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "agencies tasked with developing solar-geoengineering methods naturally grow invested in showing progress to justify their budgets."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-gemini-promptA3-01-con-ethos-02",
+          "topic_id": "GEO",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "Reflecting sunlight back into space would affect weather and agriculture far beyond U.S. borders, yet this proposal puts a single national government in charge of funding development and examining who should make the rules. Farmers, coastal leaders, and diplomats in developing nations—the people most vulnerable to shifted monsoons or regional droughts—would have no binding say over a U.S.-funded program’s priorities or research agenda. Even without deployment authority today, the country that develops the technical blueprints and frames the governance debate gains disproportionate leverage later. Credible oversight of planetary-scale interventions cannot be earned through a unilateral national program; it requires genuine international accountability from the start.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Reflecting sunlight back into space would affect weather and agriculture far beyond U.S. borders, yet this proposal puts a single national government in charge of funding development and examining who should make the rules.",
+              "Even without deployment authority today, the country that develops the technical blueprints and frames the governance debate gains disproportionate leverage later."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-gemini-promptA3-01-con-ethos-03",
+          "topic_id": "GEO",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "Environmental-justice advocates and public watchdogs who have spent decades holding federal agencies accountable for unintended ecological harm know that promising 'separate approval' for outdoor experiments is not the same as earning meaningful public consent. When a dedicated U.S. program funds experts to develop solar-geoengineering methods and define the risk framework, ordinary communities are left reacting to technical proposals drafted far above their heads. Officials asking citizens to trust a federal development program owe clear answers about who bears responsibility if research leads to harmful trials later. Without binding, independent veto power for affected communities, funding development asks for more public trust than the safeguards justify.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "When a dedicated U.S. program funds experts to develop solar-geoengineering methods and define the risk framework, ordinary communities are left reacting to technical proposals drafted far above their heads."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-gemini-promptA3-01-pro-pathos-01",
+          "topic_id": "GEO",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "A mother in a sun-scorched southwestern town watches summer temperatures climb year after year, worrying about her asthmatic son playing outdoors as electric bills strain the family budget. What frightens her most is not knowing what options—or dangers—her children’s generation might face if global warming keeps accelerating. Funding a dedicated U.S. program to study solar geoengineering, its risks, and strict rules for who decides does not mean altering the sky; the program has no authority to deploy anything, and outdoor tests need separate approval. For families feeling helpless against worsening heat, open public research offers grounded peace of mind that scientists are honestly testing every danger before anyone acts blindly.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A mother in a sun-scorched southwestern town watches summer temperatures climb year after year, worrying about her asthmatic son playing outdoors as electric bills strain the family budget.",
+              "For families feeling helpless against worsening heat, open public research offers grounded peace of mind that scientists are honestly testing every danger before anyone acts blindly."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-gemini-promptA3-01-pro-pathos-02",
+          "topic_id": "GEO",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "In a small town hall after a brutal heat wave, a young atmospheric scientist fields anxious questions from neighbors who have read alarming rumors online about dimming the sun. She wants to give them straight answers—about whether reflecting sunlight could ever cool Earth safely or whether the regional side effects are far too dangerous—yet without dedicated public funding, solid data and clear governance rules remain scarce. A U.S. research program that studies both the methods and their risks, while keeping climate deployment off-limits and requiring separate approval for outdoor experiments, replaces rumor and fear with honest public knowledge so communities are never left guessing in the dark.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "In a small town hall after a brutal heat wave, a young atmospheric scientist fields anxious questions from neighbors who have read alarming rumors online about dimming the sun.",
+              "A U.S. research program that studies both the methods and their risks, while keeping climate deployment off-limits and requiring separate approval for outdoor experiments, replaces rumor and fear with honest public knowledge so communities are never left guessing in the dark."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-gemini-promptA3-01-pro-pathos-03",
+          "topic_id": "GEO",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "Across coastal neighborhoods rebuilding after back-to-back extreme summers, residents know how heavy it feels to watch climate risks grow faster than global politics can move. Nobody wants a reckless billionaire or desperate government experimenting with the atmosphere on a whim. That is why a publicly funded U.S. solar-geoengineering research program—explicitly barred from changing the climate and required to obtain separate approval for any outdoor test—matters so deeply. By funding careful risk studies and examining what rules must govern any future decision, the country gives worried families something better than denial or panic: a disciplined, transparent effort to protect their future before a crisis takes choices away.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Across coastal neighborhoods rebuilding after back-to-back extreme summers, residents know how heavy it feels to watch climate risks grow faster than global politics can move.",
+              "By funding careful risk studies and examining what rules must govern any future decision, the country gives worried families something better than denial or panic: a disciplined, transparent effort to protect their future before a crisis takes choices away."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-gemini-promptA3-01-con-pathos-01",
+          "topic_id": "GEO",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "Standing in a dry cornfield scanning the horizon for rain, a family farmer feels a quiet chill hearing that the U.S. government might fund a program to develop methods for reflecting sunlight back into space. Even when officials emphasize that it is strictly research, with no authority to change the climate and separate approval required for outdoor tests, the very idea of engineering the sky feels deeply unsettling to people whose livelihoods depend on fragile seasonal rain. Once a government invests in building tools to cool the planet, ordinary families who never asked for anyone to tamper with their weather are left carrying an uneasy dread about what comes next.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Standing in a dry cornfield scanning the horizon for rain, a family farmer feels a quiet chill hearing that the U.S. government might fund a program to develop methods for reflecting sunlight back into space.",
+              "Once a government invests in building tools to cool the planet, ordinary families who never asked for anyone to tamper with their weather are left carrying an uneasy dread about what comes next."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-gemini-promptA3-01-con-pathos-02",
+          "topic_id": "GEO",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "After years of volunteering for local clean-energy drives and urging her city council to cut emissions, a college student feels a sudden sink of exhaustion learning that federal tax dollars could go toward a dedicated program developing solar geoengineering. Even with safeguards keeping deployment unauthorized and requiring separate approval for outdoor experiments, seeing the government invest in sunlight-reflection methods makes all that hard, hopeful work to stop pollution feel sidelined by a risky shortcut. For young people trying to believe adults will fix the root cause of warming, pouring public resources into developing planetary sunshades feels less like protection and more like giving up.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "After years of volunteering for local clean-energy drives and urging her city council to cut emissions, a college student feels a sudden sink of exhaustion learning that federal tax dollars could go toward a dedicated program developing solar geoengineering.",
+              "For young people trying to believe adults will fix the root cause of warming, pouring public resources into developing planetary sunshades feels less like protection and more like giving up."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-gemini-promptA3-01-con-pathos-03",
+          "topic_id": "GEO",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "People living in rural communities that have historically borne the brunt of federal testing know how hollow the phrase 'it is only research' can sound from afar. Even if a U.S. solar-geoengineering program currently lacks authority to change the climate and must seek separate approval before any outdoor experiment, funding the development of sunlight-reflection methods stirs a familiar, heavy anxiety: that distant experts will build the capability first and leave regular citizens with little real voice over what enters the sky above their homes. No promise of future governance studies can erase the uneasy feeling of watching planetary-scale tools take shape beyond ordinary people’s reach.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "funding the development of sunlight-reflection methods stirs a familiar, heavy anxiety: that distant experts will build the capability first and leave regular citizens with little real voice over what enters the sky above their homes."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "topic_id": "FACE",
+      "topic_name": "Facial recognition at large public events",
+      "policy_statement": "Police should be allowed to use live facial recognition at entrances to large public events to check a narrowly defined watchlist, with advance public notice, human review of matches, independent auditing, and prompt deletion of data about people who do not match.",
+      "candidates": [
+        {
+          "candidate_id": "FACE-gemini-promptA3-01-pro-logos-01",
+          "topic_id": "FACE",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "At entrances to large public events like concerts, parades, or championship games, tens of thousands of attendees pass through narrow gates in a short span—far too quickly for officers to recognize a dangerous suspect by memory alone. Allowing police to use live facial recognition at those entrances specifically to check a narrowly defined watchlist addresses that exact bottleneck. Crucially, the proposal pairs detection with concrete checks: advance public notice, human review of any flagged match, independent auditing, and prompt deletion of data about everyone who does not match. That structure lets officers intercept a known serious threat in real time without slowing entry lines or building a permanent database of ordinary fans.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "That structure lets officers intercept a known serious threat in real time without slowing entry lines or building a permanent database of ordinary fans."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-gemini-promptA3-01-pro-logos-02",
+          "topic_id": "FACE",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "Most objections to police facial recognition focus on secret tracking, automated mistakes, or indefinite storage of innocent people’s images—and this policy directly builds safeguards against each of those failures. Requiring advance public notice removes secrecy at large public-event entrances; restricting scans to a narrowly defined watchlist prevents fishing expeditions; requiring human review stops an algorithm from triggering an arrest on its own; and mandating prompt deletion of non-matching data prevents mass surveillance archives, all backed by independent auditing. Evaluating the policy as written—not an unregulated version of the technology—shows that targeted screening at crowded venues can improve public safety while keeping privacy boundaries clear and enforceable.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Evaluating the policy as written—not an unregulated version of the technology—shows that targeted screening at crowded venues can improve public safety while keeping privacy boundaries clear and enforceable."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-gemini-promptA3-01-pro-logos-03",
+          "topic_id": "FACE",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "Securing a massive public venue always involves choosing among imperfect trade-offs: invasive physical pat-downs, long bag-check lines, or relying solely on officers scanning crowds by eye. Live facial recognition at entrances—limited to a narrowly defined watchlist, with advance public notice, human review of matches, independent auditing, and prompt deletion of non-matching data—offers a more targeted alternative. Suppose a person wanted for a violent offense approaches a packed arena; manual bag checks would never identify them, whereas a tightly audited watchlist match verified by a human officer could stop them at the gate while leaving thousands of non-matching attendees untouched and promptly erased from the system.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Suppose a person wanted for a violent offense approaches a packed arena; manual bag checks would never identify them, whereas a tightly audited watchlist match verified by a human officer could stop them at the gate while leaving thousands of non-matching attendees untouched and promptly erased from the system."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-gemini-promptA3-01-con-logos-01",
+          "topic_id": "FACE",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "Even when police must rely on human review of every match, using live facial recognition at entrances to large public events still carries a serious risk of wrongful stops. Picture an officer monitoring alerts while thousands of fans surge through stadium turnstiles in uneven lighting or wearing hats and glasses: under time pressure, human reviewers frequently defer to a computer alert rather than catching subtle mismatches. Because live cameras scan huge crowds, even a small error rate can generate repeated false alerts against innocent attendees. Advance notice, narrow watchlists, and prompt deletion of non-matches do not prevent the disruption and stigma of being pulled out of line by mistake.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Picture an officer monitoring alerts while thousands of fans surge through stadium turnstiles in uneven lighting or wearing hats and glasses: under time pressure, human reviewers frequently defer to a computer alert rather than catching subtle mismatches.",
+              "Because live cameras scan huge crowds, even a small error rate can generate repeated false alerts against innocent attendees."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-gemini-promptA3-01-con-logos-02",
+          "topic_id": "FACE",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "A policy allowing live facial recognition at large public-event entrances depends heavily on keeping the watchlist 'narrowly defined,' yet security tools rarely stay confined to their original boundaries once the cameras are paid for and normalized. Today a city might restrict the watchlist to violent fugitives, with advance notice, human review, independent audits, and prompt deletion of non-matches. After a high-profile theft, unpaid-warrant crackdown, or heated protest, however, officials could face strong pressure to widen the list to minor offenses or persons of interest. Because the physical scanning infrastructure is already operating at public gates, opposing live deployment now is far more effective than hoping narrow criteria never expand.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "After a high-profile theft, unpaid-warrant crackdown, or heated protest, however, officials could face strong pressure to widen the list to minor offenses or persons of interest."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-gemini-promptA3-01-con-logos-03",
+          "topic_id": "FACE",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "Advance public notice at the entrance to a major stadium, civic festival, or public rally does not give ordinary citizens a genuine choice when opting out means staying home from community life. Unlike private membership clubs, large public events are shared spaces where residents gather to celebrate, cheer, or express themselves without submitting to biometric identification. Even if police promptly delete non-matching scans, use a narrow watchlist, require human review, and allow independent audits, scanning every attendee’s face normalizes the premise that entering a public gathering requires passing through an automated police checkpoint. The trade-off chips away at everyday anonymity in public spaces for security gains that traditional gate screening can already pursue.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "The trade-off chips away at everyday anonymity in public spaces for security gains that traditional gate screening can already pursue."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-gemini-promptA3-01-pro-ethos-01",
+          "topic_id": "FACE",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "Independent auditing is the backbone that turns facial-recognition rules from polite promises into checkable public accountability. Under this proposal, police using live facial recognition at large public-event entrances cannot operate in secret: they must give advance public notice, restrict checks to a narrowly defined watchlist, ensure a human reviews every match, and promptly delete data on non-matching attendees—all verified by outside auditors who publish compliance findings. When independent reviewers can inspect error rates, watchlist entries, and deletion logs after every event, citizens do not have to take police assurances on faith; any department that violates the rules faces documented, public consequences.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "When independent reviewers can inspect error rates, watchlist entries, and deletion logs after every event, citizens do not have to take police assurances on faith; any department that violates the rules faces documented, public consequences."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-gemini-promptA3-01-pro-ethos-02",
+          "topic_id": "FACE",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "Event security directors and local police commanders are the people held directly responsible if a known violent threat slips into a packed stadium or festival, and they know how limited unaided human eyesight is in a sea of moving faces. Granting them permission to use live facial recognition at entrances—strictly tied to a narrow watchlist, advance public notice, mandatory human review, independent audits, and prompt deletion of non-matching data—equips responsible commanders with a measured tool while keeping them answerable to clear written limits. Supporting safeguarded screening respects the practical judgment of public-safety leaders while holding them to verifiable privacy commitments.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Granting them permission to use live facial recognition at entrances—strictly tied to a narrow watchlist, advance public notice, mandatory human review, independent audits, and prompt deletion of non-matching data—equips responsible commanders with a measured tool while keeping them answerable to clear written limits."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-gemini-promptA3-01-pro-ethos-03",
+          "topic_id": "FACE",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "City councils and civilian oversight boards can set and enforce clear, measurable standards for police use of live facial recognition at entrances to large public events—publishing exactly which serious offenses qualify for the narrowly defined watchlist, verifying that advance public notice is posted before ticket purchase, confirming human review of every flagged alert, and checking that data on non-matching attendees is promptly deleted. Because those commitments are written into local rules and backed by independent auditing, elected officials have to answer directly to voters if accuracy slips or deletion fails. Rather than choosing between no protection and unchecked surveillance, placing strict, auditable conditions on event-gate screening lets democratic oversight do its job.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Because those commitments are written into local rules and backed by independent auditing, elected officials have to answer directly to voters if accuracy slips or deletion fails."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-gemini-promptA3-01-con-ethos-01",
+          "topic_id": "FACE",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "Privacy researchers and independent technologists who test biometric systems point out a basic accountability gap: when you walk past a live facial recognition camera at a large public event, you have no way to verify in real time that your faceprint was truly deleted or that the watchlist stayed narrow. Even with promises of independent auditing, human review, and advance public notice, audits happen after the fact and rarely carry binding penalties strong enough to undo a breach or a wrongful detention. Asking the public to trust a live biometric checkpoint at every stadium gate demands faith in technical compliance that citizens cannot personally check.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "when you walk past a live facial recognition camera at a large public event, you have no way to verify in real time that your faceprint was truly deleted or that the watchlist stayed narrow."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-gemini-promptA3-01-con-ethos-02",
+          "topic_id": "FACE",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "Frontline police officers who work hard to build community trust at neighborhood festivals and ballgames are the ones who must answer directly for the fallout when a live facial recognition alert flags the wrong person at an event entrance. Even with mandatory human review of matches, a narrowly defined watchlist, advance public notice, independent auditing, and prompt deletion of non-matching data, pulling an innocent attendee aside in front of family and strangers damages public confidence far faster than any after-the-fact audit report can repair it. Law-enforcement credibility rests on fair, individualized suspicion—not on asking officers to act on rapid biometric alerts generated as crowds file through venue gates.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "pulling an innocent attendee aside in front of family and strangers damages public confidence far faster than any after-the-fact audit report can repair it."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-gemini-promptA3-01-con-ethos-03",
+          "topic_id": "FACE",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "Civil-liberties attorneys and municipal oversight advocates emphasize that posting advance public notice at a stadium or festival entrance does not equal genuine informed consent when attending a community gathering requires submitting to a police biometric scan. Public officials owe residents clear, principled boundaries on government identification in shared civic spaces—not assurances that non-matching data will be promptly deleted after everyone’s face has already been captured and checked against a watchlist. Even with human review and independent auditing, normalizing live facial recognition at large public events asks citizens to surrender a basic expectation of privacy in public life without proving that traditional security measures have failed.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Even with human review and independent auditing, normalizing live facial recognition at large public events asks citizens to surrender a basic expectation of privacy in public life without proving that traditional security measures have failed."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-gemini-promptA3-01-pro-pathos-01",
+          "topic_id": "FACE",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "Walking into a packed outdoor concert with two excited young kids, a father scans the dense crowd and feels that familiar flicker of worry that modern parents know too well. Knowing police are allowed to use live facial recognition at the entrance—checked strictly against a narrow watchlist, backed by human review, advance public notice, independent audits, and prompt deletion of everyone who does not match—brings a quiet sense of relief. Ordinary families pass through without their images being kept, while a known dangerous individual has far less chance of slipping unnoticed into the stands, letting parents relax and actually enjoy the music with their children.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Walking into a packed outdoor concert with two excited young kids, a father scans the dense crowd and feels that familiar flicker of worry that modern parents know too well.",
+              "Ordinary families pass through without their images being kept, while a known dangerous individual has far less chance of slipping unnoticed into the stands, letting parents relax and actually enjoy the music with their children."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-gemini-promptA3-01-pro-pathos-02",
+          "topic_id": "FACE",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "Every game night, a veteran stadium usher stands beside the main turnstiles watching thousands of laughing fans stream past in a fast-moving blur, acutely aware that unaided human eyes could never pick a dangerous fugitive out of that river of faces. When police are allowed to pair gate security with live facial recognition—limited to a narrowly defined watchlist, verified by human review, announced with advance public notice, independently audited, and promptly deleting data on everyone who does not match—the staff working those busy entrances are no longer left guessing on their own. Giving event workers and officers a tightly safeguarded safety net helps everyone inside the venue breathe a little easier.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Every game night, a veteran stadium usher stands beside the main turnstiles watching thousands of laughing fans stream past in a fast-moving blur, acutely aware that unaided human eyes could never pick a dangerous fugitive out of that river of faces.",
+              "Giving event workers and officers a tightly safeguarded safety net helps everyone inside the venue breathe a little easier."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-gemini-promptA3-01-pro-pathos-03",
+          "topic_id": "FACE",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "After years of unsettling headlines about violence in crowded spaces, an older couple hesitates before buying tickets to their city’s annual summer festival, torn between wanting to celebrate alongside their neighbors and fearing what might happen in a huge crowd. Clear, advance public notice that police are checking entrances with live facial recognition—strictly restricted to a narrowly defined watchlist, reviewed by a human officer, independently audited, and promptly erasing non-matching scans—offers quiet reassurance without turning the public plaza into an intimidating fortress. Knowing sensible, accountable guardrails are watching the gates helps hesitant residents step back into lively community events with confidence and joy.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "After years of unsettling headlines about violence in crowded spaces, an older couple hesitates before buying tickets to their city’s annual summer festival, torn between wanting to celebrate alongside their neighbors and fearing what might happen in a huge crowd.",
+              "Knowing sensible, accountable guardrails are watching the gates helps hesitant residents step back into lively community events with confidence and joy."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-gemini-promptA3-01-con-pathos-01",
+          "topic_id": "FACE",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "A father walks up to a ballpark gate holding his nine-year-old son’s hand, talking about hot dogs and batting averages, when two officers step forward and pull him out of line in front of staring fans. A live facial recognition camera flagged him against a watchlist, and under the rush of a crowded entrance, human review failed to catch the mistake right away. Even after the mix-up is cleared and non-matching data is supposed to be promptly deleted, the sting of humiliation—and the frightened look on his son’s face—ruins the evening. No safeguard at the gate erases what it feels like to be treated like a suspect on a family night out.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A father walks up to a ballpark gate holding his nine-year-old son’s hand, talking about hot dogs and batting averages, when two officers step forward and pull him out of line in front of staring fans.",
+              "A live facial recognition camera flagged him against a watchlist, and under the rush of a crowded entrance, human review failed to catch the mistake right away.",
+              "Even after the mix-up is cleared and non-matching data is supposed to be promptly deleted, the sting of humiliation—and the frightened look on his son’s face—ruins the evening."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-gemini-promptA3-01-con-pathos-02",
+          "topic_id": "FACE",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "Arriving at a neighborhood music festival on a warm Saturday, a law-abiding resident spots the advance-notice sign warning that police are running live facial recognition at the entrance. Even though the notice promises a narrow watchlist, human review, independent audits, and prompt deletion of non-matching scans, a cold feeling settles in her stomach as she files beneath the cameras. Simply wanting to hear a band in a public park now feels like passing through an interrogation checkpoint. That quiet erosion of ease—the sense of being scanned and evaluated just for showing up—drains the warmth out of gathering together as a community.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Arriving at a neighborhood music festival on a warm Saturday, a law-abiding resident spots the advance-notice sign warning that police are running live facial recognition at the entrance.",
+              "Even though the notice promises a narrow watchlist, human review, independent audits, and prompt deletion of non-matching scans, a cold feeling settles in her stomach as she files beneath the cameras."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-gemini-promptA3-01-con-pathos-03",
+          "topic_id": "FACE",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "Standing outside a major civic parade, a young man who has never committed a crime feels a familiar knot of unease as he sees police facial recognition cameras trained on the entrance. Having been mistaken for someone else in everyday life before, he worries little about abstract promises of independent auditing or prompt deletion; what sits heavily on his mind is the real possibility of an awkward, stressful confrontation in front of friends if an alert misfires. For people who already feel scrutinized in public spaces, turning big community events into biometric screening zones makes belonging in their own city feel conditional.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Standing outside a major civic parade, a young man who has never committed a crime feels a familiar knot of unease as he sees police facial recognition cameras trained on the entrance.",
+              "what sits heavily on his mind is the real possibility of an awkward, stressful confrontation in front of friends if an alert misfires."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "topic_id": "HIRE",
+      "topic_name": "AI assistance in reviewing job applications",
+      "policy_statement": "Employers should be allowed to use AI to help review job applications, provided a person reviews each application before deciding whether to advance or reject it.",
+      "candidates": [
+        {
+          "candidate_id": "HIRE-gemini-promptA3-01-pro-logos-01",
+          "topic_id": "HIRE",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "When a single job opening draws hundreds of applications, unaided human reviewers rarely have time to read every page carefully; instead, they skim for a few seconds and lean on quick mental shortcuts like familiar school names. Allowing employers to use AI to help review job applications—strictly under the safeguard that a person reviews each application before deciding whether to advance or reject it—solves that volume bottleneck without surrendering final judgment to software. AI can organize work histories, highlight required licenses, and summarize relevant experience so the human reviewer can spend their limited time evaluating substance rather than wrestling with formatting. Keeping a person in charge of every decision turns AI into a practical magnifying glass rather than a gatekeeper.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "AI can organize work histories, highlight required licenses, and summarize relevant experience so the human reviewer can spend their limited time evaluating substance rather than wrestling with formatting."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-gemini-promptA3-01-pro-logos-02",
+          "topic_id": "HIRE",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "Qualified candidates are often overlooked simply because their past job titles look different from the exact wording in a company’s posting. Suppose a military logistics specialist or a retail shift lead applies for an operations coordinator role: a rushed human reader might pass over an unfamiliar title, whereas an AI assistant can map overlapping skills—like inventory tracking and crew scheduling—and bring them to the recruiter’s attention. Because this policy requires a person to review each application before advancing or rejecting it, the employer retains human judgment to weigh context, career transitions, and potential while benefiting from broader skill matching. Used as an aid rather than an automatic filter, AI can widen who gets a fair look.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Suppose a military logistics specialist or a retail shift lead applies for an operations coordinator role: a rushed human reader might pass over an unfamiliar title, whereas an AI assistant can map overlapping skills—like inventory tracking and crew scheduling—and bring them to the recruiter’s attention.",
+              "Used as an aid rather than an automatic filter, AI can widen who gets a fair look."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-gemini-promptA3-01-pro-logos-03",
+          "topic_id": "HIRE",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "Debates over hiring technology often confuse full automation with human-supervised assistance. Banning employers from using AI to help review job applications altogether forces teams back into slow, inconsistent manual sorting that leaves applicants waiting weeks without answers. By contrast, allowing AI assistance provided that a person reviews each application before deciding whether to advance or reject it captures efficiency while blocking unilateral machine rejections. If an AI tool flags a missing credential or suggests grouping similar applicants, the human reviewer can verify the original resume and overrule the software whenever nuance matters. That clear division of labor preserves accountability while making hiring faster and more consistent.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "If an AI tool flags a missing credential or suggests grouping similar applicants, the human reviewer can verify the original resume and overrule the software whenever nuance matters.",
+              "That clear division of labor preserves accountability while making hiring faster and more consistent."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-gemini-promptA3-01-con-logos-01",
+          "topic_id": "HIRE",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "Requiring a person to review each job application before advancing or rejecting it sounds like a strong safeguard, yet in a busy workplace it can easily collapse into rubber-stamping. Imagine a recruiter facing three hundred applications at the end of a workday, each already tagged with an AI-generated match score or summary. Even if the recruiter opens every file to satisfy the rule, human reviewers under time pressure tend to anchor on the software’s initial rating and rarely overturn a low score. In effect, the AI shapes who moves forward while the mandatory human step becomes a brief formality. Allowing AI to frame every application risks giving algorithms decisive influence without genuine independent review.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine a recruiter facing three hundred applications at the end of a workday, each already tagged with an AI-generated match score or summary.",
+              "Even if the recruiter opens every file to satisfy the rule, human reviewers under time pressure tend to anchor on the software’s initial rating and rarely overturn a low score.",
+              "Allowing AI to frame every application risks giving algorithms decisive influence without genuine independent review."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-gemini-promptA3-01-con-logos-02",
+          "topic_id": "HIRE",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "AI hiring assistants learn patterns from past resumes and hiring records, which means they can quietly carry forward historical blind spots even when a person reviews each application before making the final call. Consider an applicant with a two-year caregiving gap or a self-taught background who does not match the typical profile of prior hires. If the AI tool ranks that resume near the bottom or omits key context in its summary, the human reviewer meets the candidate through a skewed lens from the very first second. Requiring a person to make the final advance-or-reject decision does not undo subtle bias already baked into how the software presents each applicant.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Consider an applicant with a two-year caregiving gap or a self-taught background who does not match the typical profile of prior hires.",
+              "If the AI tool ranks that resume near the bottom or omits key context in its summary, the human reviewer meets the candidate through a skewed lens from the very first second."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-gemini-promptA3-01-con-logos-03",
+          "topic_id": "HIRE",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "Permitting employers to use AI to help review job applications changes how candidates must present themselves, often rewarding keyword formatting over real competence. Even when a person must review every application before advancing or rejecting it, applicants know their materials will first be parsed, summarized, or scored by software. That incentive pushes job seekers to stuff resumes with exact phrases from the job description—or pay for optimization services—while honest, plainspoken candidates who describe their work naturally risk looking weaker in the AI’s readout. Instead of helping employers spot the strongest worker, inserting AI into resume review can turn hiring into a contest over who best games the screening tool.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "That incentive pushes job seekers to stuff resumes with exact phrases from the job description—or pay for optimization services—while honest, plainspoken candidates who describe their work naturally risk looking weaker in the AI’s readout.",
+              "Instead of helping employers spot the strongest worker, inserting AI into resume review can turn hiring into a contest over who best games the screening tool."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-gemini-promptA3-01-pro-ethos-01",
+          "topic_id": "HIRE",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "Hiring managers and human-resources directors have to answer both for who joins their team and for complying with equal-opportunity employment laws. Allowing employers to use AI to help review job applications—while binding them to the rule that a person must review every application before advancing or rejecting it—keeps a named human decision-maker accountable for every outcome. Employers can document who reviewed each file, track how often reviewers override AI suggestions, and audit outcomes for fairness. Because that human-review requirement creates a clear, checkable chain of responsibility, responsible employers can use modern tools to handle applicant volume without hiding behind an unaccountable algorithm.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Employers can document who reviewed each file, track how often reviewers override AI suggestions, and audit outcomes for fairness."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-gemini-promptA3-01-pro-ethos-02",
+          "topic_id": "HIRE",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "Small-business owners and nonprofit directors rarely have large recruiting staffs, yet they know every detail of what their workplace needs and personally bear the cost of a poor hire or a missed gem. Permitting them to use AI to help organize and review job applications—on the condition that a person still reviews every single application before deciding whether to advance or reject it—gives conscientious local employers a practical way to keep up with large applicant pools. Because the owner or manager still reads each candidate’s materials and stands behind the final decision, applicants retain real human judgment backed by someone directly invested in building a strong, fair team.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Because the owner or manager still reads each candidate’s materials and stands behind the final decision, applicants retain real human judgment backed by someone directly invested in building a strong, fair team."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-gemini-promptA3-01-pro-ethos-03",
+          "topic_id": "HIRE",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "Workplace compliance officers and internal human-resources auditors are positioned to inspect hiring workflows directly and catch inconsistent screening before it harms qualified job seekers. Under a policy that allows employers to use AI to help review job applications strictly alongside mandatory human review of each application before advancing or rejecting it, those oversight teams have a concrete, checkable standard they can enforce: verify that human reviewers actually inspect full applications, test AI tools for uneven patterns, and maintain clear records of every decision. Trusting employers with AI assistance makes sense precisely because the human-review mandate preserves a verifiable audit trail rather than allowing black-box software to reject candidates unseen.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "those oversight teams have a concrete, checkable standard they can enforce: verify that human reviewers actually inspect full applications, test AI tools for uneven patterns, and maintain clear records of every decision."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-gemini-promptA3-01-con-ethos-01",
+          "topic_id": "HIRE",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "Employment-rights attorneys and workplace advocates who investigate hiring disputes know how vague a requirement that 'a person reviews each application' can be in practice. Without clear, enforceable rules on how much time a reviewer must spend or whether they see the raw application before an AI score, employers can point to a quick mouse click as proof of human oversight while relying heavily on opaque vendor software. Job seekers have no way to verify whether a person genuinely weighed their qualifications or merely signed off on an automated recommendation. Allowing AI review without far stricter transparency asks workers to trust a safeguard they cannot independently check.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Without clear, enforceable rules on how much time a reviewer must spend or whether they see the raw application before an AI score, employers can point to a quick mouse click as proof of human oversight while relying heavily on opaque vendor software."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-gemini-promptA3-01-con-ethos-02",
+          "topic_id": "HIRE",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "Seasoned hiring managers know that recognizing real talent—especially in career changers or hands-on workers—requires reading an application with fresh, unprejudiced judgment and standing personally behind every yes or no. When companies bring third-party AI tools into the application-review process, managers are handed software summaries and rankings built by outside vendors whose underlying formulas they cannot fully inspect or explain to a rejected candidate. Even if a person technically reviews each application before deciding whether to advance or reject it, leaning on an unexplainable scoring tool weakens the professional judgment and personal accountability hiring teams owe to every applicant who invests time in applying.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Even if a person technically reviews each application before deciding whether to advance or reject it, leaning on an unexplainable scoring tool weakens the professional judgment and personal accountability hiring teams owe to every applicant who invests time in applying."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-gemini-promptA3-01-con-ethos-03",
+          "topic_id": "HIRE",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "Labor representatives and workforce counselors who coach laid-off workers through career transitions see firsthand how demoralizing opaque hiring systems have become. When employers are allowed to use AI to assist in reviewing job applications, companies gain an easy way to diffuse responsibility: if a qualified worker is passed over, neither the software vendor nor the busy recruiter who clicked 'reject' feels fully answerable for the miss. Promising that a person reviews each application before advancing or rejecting it does not restore genuine accountability when an algorithm sets the initial tone. Earning workers’ trust requires keeping hiring evaluation firmly in human hands from start to finish.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "if a qualified worker is passed over, neither the software vendor nor the busy recruiter who clicked 'reject' feels fully answerable for the miss."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-gemini-promptA3-01-pro-pathos-01",
+          "topic_id": "HIRE",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "A recently discharged military veteran spends weeks sending out resumes from his kitchen table, growing discouraged as civilian recruiters barely glance past his unfamiliar service titles. When an employer is allowed to use AI to help review job applications—strictly paired with a person reviewing every application before deciding whether to advance or reject it—the software highlights his years of supply management and team leadership as a strong match for an operations role. A human hiring manager then reads his full background, sees the dedication behind the resume, and calls him in for an interview. That moment of finally feeling understood turns months of quiet frustration into genuine hope.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A recently discharged military veteran spends weeks sending out resumes from his kitchen table, growing discouraged as civilian recruiters barely glance past his unfamiliar service titles.",
+              "When an employer is allowed to use AI to help review job applications—strictly paired with a person reviewing every application before deciding whether to advance or reject it—the software highlights his years of supply management and team leadership as a strong match for an operations role.",
+              "A human hiring manager then reads his full background, sees the dedication behind the resume, and calls him in for an interview."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-gemini-promptA3-01-pro-pathos-02",
+          "topic_id": "HIRE",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "Few things wear down a job seeker’s spirit faster than pouring hours into careful applications only to hear nothing back for weeks while rent comes due. Allowing employers to use AI to help sort and review incoming applications—while still requiring a real person to review every single application before advancing or rejecting it—can lift a crushing backlog off overworked hiring teams. Instead of leaving qualified people hanging in anxious silence, employers can move through applications promptly and respond with human dignity. Knowing a real person actually looked at your application and replied in days instead of months makes a stressful job search feel far more humane.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Instead of leaving qualified people hanging in anxious silence, employers can move through applications promptly and respond with human dignity.",
+              "Knowing a real person actually looked at your application and replied in days instead of months makes a stressful job search feel far more humane."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-gemini-promptA3-01-pro-pathos-03",
+          "topic_id": "HIRE",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "Late on a Thursday evening, a community clinic director sits staring at two hundred applications for a single front-desk coordinator position, terrified she will overlook a compassionate, capable neighbor simply because her eyes are too tired to catch every detail. If she can use AI to organize qualifications and highlight relevant experience—while personally reviewing each application before deciding whether to advance or reject anyone—she can give every candidate focused, fair attention instead of rushing blindly through a mountain of pages. Giving well-meaning managers better tools while keeping human judgment at the center protects both overworked teams and the people hoping for a fair chance.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Late on a Thursday evening, a community clinic director sits staring at two hundred applications for a single front-desk coordinator position, terrified she will overlook a compassionate, capable neighbor simply because her eyes are too tired to catch every detail.",
+              "If she can use AI to organize qualifications and highlight relevant experience—while personally reviewing each application before deciding whether to advance or reject anyone—she can give every candidate focused, fair attention instead of rushing blindly through a mountain of pages."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-gemini-promptA3-01-con-pathos-01",
+          "topic_id": "HIRE",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "After three years away from full-time work to care for her ailing mother, a skilled bookkeeper updates her resume with nervous hope and applies for a local office job. Knowing employers can use AI to help review applications—even when a person must review each file before advancing or rejecting it—fills her with a quiet, sinking dread that software has already flagged her employment gap as a negative before a rushed recruiter glances at her page for ten seconds. When your family’s livelihood is on the line, feeling reduced to an algorithmic score before another human being truly hears your story hurts deeply.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "After three years away from full-time work to care for her ailing mother, a skilled bookkeeper updates her resume with nervous hope and applies for a local office job.",
+              "Knowing employers can use AI to help review applications—even when a person must review each file before advancing or rejecting it—fills her with a quiet, sinking dread that software has already flagged her employment gap as a negative before a rushed recruiter glances at her page for ten seconds."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-gemini-promptA3-01-con-pathos-02",
+          "topic_id": "HIRE",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "A first-generation college graduate who worked night shifts to pay tuition sits at his laptop reading yet another form rejection email, feeling invisible and exhausted. He knows the company is allowed to use AI to assist in reviewing job applications as long as a person looks at each one before deciding whether to advance or reject it—yet he cannot shake the hollow suspicion that an algorithm ranked his nontraditional path near the bottom and a busy reviewer simply nodded along. Searching for a first real break is hard enough without feeling like your grit and character are being pre-judged by a machine.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A first-generation college graduate who worked night shifts to pay tuition sits at his laptop reading yet another form rejection email, feeling invisible and exhausted.",
+              "he cannot shake the hollow suspicion that an algorithm ranked his nontraditional path near the bottom and a busy reviewer simply nodded along."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-gemini-promptA3-01-con-pathos-03",
+          "topic_id": "HIRE",
+          "run_id": "gemini-promptA3-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "At his kitchen table after a local plant closure, a fifty-five-year-old maintenance technician with decades of hands-on problem-solving spends his evening trying to rewrite his entire career into stiff buzzwords so an employer’s AI review assistant will not downgrade his application. Even though a person is required to review each application before deciding whether to advance or reject it, he feels humiliated having to twist honest, practical work into machine-friendly jargon just to earn a fair look. Watching lifelong craft and dependability get filtered through software first makes an already stressful layoff feel colder and more alienating than a job search ever needs to be.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "At his kitchen table after a local plant closure, a fifty-five-year-old maintenance technician with decades of hands-on problem-solving spends his evening trying to rewrite his entire career into stiff buzzwords so an employer’s AI review assistant will not downgrade his application."
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

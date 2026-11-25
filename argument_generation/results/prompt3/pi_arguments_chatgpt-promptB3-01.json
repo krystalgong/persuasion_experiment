@@ -1,0 +1,1944 @@
+{
+  "run_id": "chatgpt-promptB3-01",
+  "topics": [
+    {
+      "topic_id": "PHONE",
+      "topic_name": "All-day school cellphone restrictions",
+      "policy_statement": "Public middle and high schools should prohibit students’ recreational cellphone use throughout the school day, including breaks, with exceptions for medical and accessibility needs and urgent communication authorized by school staff.",
+      "candidates": [
+        {
+          "candidate_id": "PHONE-chatgpt-promptB3-01-pro-logos-01",
+          "topic_id": "PHONE",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "A school phone rule ought to match where the problem can occur. Public middle and high schools should consider a full-day ban on recreational cellphone use, including breaks, with exceptions for medical and accessibility needs and urgent contact approved by staff. Suppose someone posts a photo of a classmate during recess, and the audience is the same people who will sit with that classmate in the next lesson. A class-only rule leaves the moment of taking and sharing the photo untouched. The broader rule cannot prevent every incident, but it gives staff a direct basis to interrupt the recreational use before the photo gets around. That is a reason to cover breaks.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Suppose someone posts a photo of a classmate during recess, and the audience is the same people who will sit with that classmate in the next lesson. A class-only rule leaves the moment of taking and sharing the photo untouched."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-chatgpt-promptB3-01-pro-logos-02",
+          "topic_id": "PHONE",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "A shared expectation during lunch can change what students have to negotiate. The proposal would keep recreational cellphone use off limits at public middle and high schools during class and breaks, while allowing medical and accessibility uses and staff-authorized urgent communication. Imagine that four students want to talk at the same table, but each expects the others to be busy on a phone. If only one puts their device down, the others may never notice. When recreational use is paused across the room, any one of them can start a conversation with a reachable audience. Students can still choose what to do with their break. The rule changes whether a social option is easy to choose together.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine that four students want to talk at the same table, but each expects the others to be busy on a phone. If only one puts their device down, the others may never notice. When recreational use is paused across the room, any one of them can start a conversation with a reachable audience."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-chatgpt-promptB3-01-pro-logos-03",
+          "topic_id": "PHONE",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "An all-day phone boundary makes sense when the interruption is tied to the next class. Under an all-day restriction at public middle and high schools, students could still use phones for medical or accessibility needs or urgent contact authorized by staff. Breaks would no longer be open for recreational use. Suppose a student starts a game during a short passing period and needs another minute to finish when the bell rings. A class-only ban allows the game until the very moment the student is meant to put it away. A broader rule carries the same boundary through the transition. Even if some students end a game without difficulty, keeping it out of the passing period removes a specific source of delay for the students who do have trouble stopping.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Suppose a student starts a game during a short passing period and needs another minute to finish when the bell rings. A class-only ban allows the game until the very moment the student is meant to put it away."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-chatgpt-promptB3-01-con-logos-01",
+          "topic_id": "PHONE",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "A break gives students a chance to handle a boundary with some independence. Public middle and high schools should consider a full-day ban on recreational cellphone use, including breaks, with exceptions for medical and accessibility needs and urgent contact approved by staff. Suppose students in a supervised lunch area can set an alarm and put away a game when their break ends. When that works, extending a classroom ban leaves them fewer chances to practice ending an enjoyable activity on time. Some students would need reminders, and a school could apply its classroom rule when the break ends. I would keep a limited recreation period where adults can help them learn the transition.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Suppose students in a supervised lunch area can set an alarm and put away a game when their break ends. When that works, extending a classroom ban leaves them fewer chances to practice ending an enjoyable activity on time."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-chatgpt-promptB3-01-con-logos-02",
+          "topic_id": "PHONE",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "A reasonable classroom rule can become harder to apply when it follows students outside. The proposal would keep recreational cellphone use off limits at public middle and high schools during class and breaks, while allowing medical and accessibility uses and staff-authorized urgent communication. Picture a supervisor trying to distinguish a health-related phone use from a game during recess. Both can involve a student looking down at a screen, and asking each time takes attention away from the rest of the yard. An exception protects the permitted use after it is recognized. Keeping recreational use available in a designated supervised break would reduce the number of encounters that call for that distinction.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Picture a supervisor trying to distinguish a health-related phone use from a game during recess. Both can involve a student looking down at a screen, and asking each time takes attention away from the rest of the yard."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-chatgpt-promptB3-01-con-logos-03",
+          "topic_id": "PHONE",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "Extending a phone ban into breaks can remove the setting in which a narrower rule would work best. Under an all-day restriction at public middle and high schools, students could still use phones for medical or accessibility needs or urgent contact authorized by staff. Breaks would no longer be open for recreational use. Imagine a school where the recurring problem is students watching videos with sound at lunch. A rule against playing sound aloud could address the disruption while leaving a student free to do a quiet puzzle. An all-day recreation ban would take both activities away. If the school can address the actual disturbance directly, the broader rule has to justify what it does to the quiet use too. I would keep the wider ban out of breaks.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine a school where the recurring problem is students watching videos with sound at lunch. A rule against playing sound aloud could address the disruption while leaving a student free to do a quiet puzzle. An all-day recreation ban would take both activities away."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-chatgpt-promptB3-01-pro-ethos-01",
+          "topic_id": "PHONE",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "A school asking students to put their phones away owes families a clear plan for reaching them. Public middle and high schools should consider a full-day ban on recreational cellphone use, including breaks, with exceptions for medical and accessibility needs and urgent contact approved by staff. Imagine a principal who backs the rule and puts their name on a notice showing where families can call during every break and who can authorize a student to respond. If the number goes unanswered, families can raise it directly with the person who made the promise. That is a responsibility the school can own. I would give the principal's case for a full-day rule weight when families can test that commitment.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine a principal who backs the rule and puts their name on a notice showing where families can call during every break and who can authorize a student to respond. If the number goes unanswered, families can raise it directly with the person who made the promise."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-chatgpt-promptB3-01-pro-ethos-02",
+          "topic_id": "PHONE",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "I understand why a family hesitates before giving up a familiar way to stay in touch during lunch. The proposal would keep recreational cellphone use off limits at public middle and high schools during class and breaks, while allowing medical and accessibility uses and staff-authorized urgent communication. Suppose a counselor asks families to walk through a situation that worries them and shows how a request would reach the staff member on duty. The counselor has to be honest about which calls require approval and where families can raise a concern about a decision. I would consider the rule on those terms. Taking questions seriously is part of earning the trust needed to extend it to breaks.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Suppose a counselor asks families to walk through a situation that worries them and shows how a request would reach the staff member on duty. The counselor has to be honest about which calls require approval and where families can raise a concern about a decision."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-chatgpt-promptB3-01-pro-ethos-03",
+          "topic_id": "PHONE",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "The people who know when students need assistive tools should help write the phone procedures. Under an all-day restriction at public middle and high schools, students could still use phones for medical or accessibility needs or urgent contact authorized by staff. Breaks would no longer be open for recreational use. Imagine an accessibility lead showing a student how their permission carries from class to lunch and agreeing to follow up if someone challenges it. The lead can check the plan with the staff on duty and answer for any gap between rooms. I would trust a recommendation for the wider rule from someone who demonstrates that the exception can work throughout the day.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine an accessibility lead showing a student how their permission carries from class to lunch and agreeing to follow up if someone challenges it. The lead can check the plan with the staff on duty and answer for any gap between rooms."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-chatgpt-promptB3-01-con-ethos-01",
+          "topic_id": "PHONE",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "A school should invite its break supervisors to explain what they could enforce consistently. Public middle and high schools should consider a full-day ban on recreational cellphone use, including breaks, with exceptions for medical and accessibility needs and urgent contact approved by staff. Imagine a supervisor who walks a principal through two places students can sit at lunch and shows how differently staff can see what is happening in each. They would have to answer for applying the same rule in both places, including honoring permitted uses. If they say a narrower classroom restriction is the one they can uphold fairly, I would take that professional judgment seriously.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine a supervisor who walks a principal through two places students can sit at lunch and shows how differently staff can see what is happening in each. They would have to answer for applying the same rule in both places, including honoring permitted uses."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-chatgpt-promptB3-01-con-ethos-02",
+          "topic_id": "PHONE",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "The people who hear about mistakes in discipline should help decide where a phone rule applies. The proposal would keep recreational cellphone use off limits at public middle and high schools during class and breaks, while allowing medical and accessibility uses and staff-authorized urgent communication. Suppose a school counselor proposes keeping the recreational ban in class and offers to review complaints about the rule with students and staff. The counselor can explain which mistakes would be harder to sort out if the same rule reached a playground or busy lunch line. I would trust that narrower recommendation when the counselor is willing to put their name on the review and explain what would make them change their mind.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Suppose a school counselor proposes keeping the recreational ban in class and offers to review complaints about the rule with students and staff. The counselor can explain which mistakes would be harder to sort out if the same rule reached a playground or busy lunch line."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-chatgpt-promptB3-01-con-ethos-03",
+          "topic_id": "PHONE",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "Before tightening a rule, a principal should say what would count as a reason to loosen it again. Under an all-day restriction at public middle and high schools, students could still use phones for medical or accessibility needs or urgent contact authorized by staff. Breaks would no longer be open for recreational use. Suppose a principal cannot give students an example of a break-time problem the wider restriction would address and cannot explain how a student could challenge an unfair encounter. Those are questions the principal would have to answer once the rule is operating. I would give more weight to a leader who commits to enforcing a clear classroom boundary and can show families how that boundary is working before asking for a larger one.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Suppose a principal cannot give students an example of a break-time problem the wider restriction would address and cannot explain how a student could challenge an unfair encounter. Those are questions the principal would have to answer once the rule is operating."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-chatgpt-promptB3-01-pro-pathos-01",
+          "topic_id": "PHONE",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "Remember trying to work up the nerve to sit with someone new at lunch. Public middle and high schools should consider a full-day ban on recreational cellphone use, including breaks, with exceptions for medical and accessibility needs and urgent contact approved by staff. Imagine the student at the end of the bench putting a phone down because the entire table has to take a break from scrolling. They might notice you standing with your tray and make room before you have to ask. The rule cannot make anybody kind. It can leave a little more room for someone to notice what is happening next to them, when a gesture as small as moving a backpack matters.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine the student at the end of the bench putting a phone down because the entire table has to take a break from scrolling. They might notice you standing with your tray and make room before you have to ask."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-chatgpt-promptB3-01-pro-pathos-02",
+          "topic_id": "PHONE",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "There is a relief in knowing a bad minute can stay in the room where it happened. The proposal would keep recreational cellphone use off limits at public middle and high schools during class and breaks, while allowing medical and accessibility uses and staff-authorized urgent communication. Suppose a student gets upset over a messy lunch spill and sees someone reach for a phone to record it. A staff member can use a break-time recreational restriction to ask them to put it away before an embarrassing moment becomes a clip. The student could go to the next lesson having had a bad lunch and nothing more. That small bit of dignity is worth protecting between classes too.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Suppose a student gets upset over a messy lunch spill and sees someone reach for a phone to record it. A staff member can use a break-time recreational restriction to ask them to put it away before an embarrassing moment becomes a clip."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-chatgpt-promptB3-01-pro-pathos-03",
+          "topic_id": "PHONE",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "Lunch can be tiring when being available to friends feels like part of the job. Under an all-day restriction at public middle and high schools, students could still use phones for medical or accessibility needs or urgent contact authorized by staff. Breaks would no longer be open for recreational use. Picture a student who sees the group chat light up and wants to wait until home, but worries that everyone at the table will reply before them. If everyone has the same pause, they can enjoy the company in front of them without staying caught up on screen. Giving up a few minutes of scrolling is easier when friends give up the same thing. A common break-time boundary can make that relief possible.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Picture a student who sees the group chat light up and wants to wait until home, but worries that everyone at the table will reply before them. If everyone has the same pause, they can enjoy the company in front of them without staying caught up on screen."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-chatgpt-promptB3-01-con-pathos-01",
+          "topic_id": "PHONE",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "A minute with a familiar song can be the first quiet part of a student's day. Public middle and high schools should consider a full-day ban on recreational cellphone use, including breaks, with exceptions for medical and accessibility needs and urgent contact approved by staff. Imagine a student who uses lunch to put on headphones and listen to a track that reminds them of home. The student would still have to sit through the same noisy lunch under the proposed rule, only without the routine they look forward to. It is reasonable to ask for quiet during class. I would leave time at lunch for the student to decide what helps them settle before the afternoon starts.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine a student who uses lunch to put on headphones and listen to a track that reminds them of home. The student would still have to sit through the same noisy lunch under the proposed rule, only without the routine they look forward to."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-chatgpt-promptB3-01-con-pathos-02",
+          "topic_id": "PHONE",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "The lunch hour can feel long when you are waiting to do one thing that makes you laugh. The proposal would keep recreational cellphone use off limits at public middle and high schools during class and breaks, while allowing medical and accessibility uses and staff-authorized urgent communication. Imagine a student who finally has ten minutes to take a picture of a paper creature for a stop-motion project they make with a friend after school. The school-day ban would make the cafeteria table unavailable for their small bit of filming, even if they bother nobody around them. I would save room for that little project during a supervised break. A student can take their work seriously and still deserve ten minutes for something they do just for fun.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine a student who finally has ten minutes to take a picture of a paper creature for a stop-motion project they make with a friend after school. The school-day ban would make the cafeteria table unavailable for their small bit of filming, even if they bother nobody around them."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PHONE-chatgpt-promptB3-01-con-pathos-03",
+          "topic_id": "PHONE",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "A little independence can mean more than the activity a student chooses. Under an all-day restriction at public middle and high schools, students could still use phones for medical or accessibility needs or urgent contact authorized by staff. Breaks would no longer be open for recreational use. Imagine a student who almost always spends lunch talking to others but wants to sit out one day and do a crossword on a phone. They may feel awkward having to explain why they want space when the usual place at the table is waiting. A short supervised recreation window would let that student make a modest choice about their own time. The school can ask for their attention again when lessons resume.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine a student who almost always spends lunch talking to others but wants to sit out one day and do a crossword on a phone. They may feel awkward having to explain why they want space when the usual place at the table is waiting."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "topic_id": "PLEX",
+      "topic_name": "Permit small multifamily housing",
+      "policy_statement": "Cities should allow duplexes and triplexes on residential lots currently restricted to single-family homes, subject to existing building safety, height, setback, and infrastructure requirements.",
+      "candidates": [
+        {
+          "candidate_id": "PLEX-chatgpt-promptB3-01-pro-logos-01",
+          "topic_id": "PLEX",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "A city should allow a small housing project to use land in proportion to the homes it provides. Cities could allow duplexes and triplexes on lots reserved for single-family homes while keeping existing building safety, height, setback, and infrastructure requirements. Suppose two development plans have the same land cost and similar building footprints, but one provides two modest homes. Each unit then accounts for only part of the lot price. Construction expenses could erase that advantage, so the zoning change would not guarantee a lower price. It would remove the rule that rules out the comparison in advance. A builder with a compliant plan should be able to try it.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Suppose two development plans have the same land cost and similar building footprints, but one provides two modest homes. Each unit then accounts for only part of the lot price. Construction expenses could erase that advantage, so the zoning change would not guarantee a lower price."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-chatgpt-promptB3-01-pro-logos-02",
+          "topic_id": "PLEX",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "A rule about the number of homes can block plans even when the shape of the building would stay the same. The proposed zoning change would allow two or three homes on lots now limited to single-family houses. Existing safety, height, setback, and infrastructure rules would still apply. Imagine a vacant house with room for a second entrance and an interior layout that could be divided safely. One owner could house two relatives in the building as visitors, but a compliant duplex would allow two households to occupy it independently. The proposed change addresses that specific barrier. Where the building can pass the existing checks, permission should depend on the conversion meeting those rules.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine a vacant house with room for a second entrance and an interior layout that could be divided safely. One owner could house two relatives in the building as visitors, but a compliant duplex would allow two households to occupy it independently."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-chatgpt-promptB3-01-pro-logos-03",
+          "topic_id": "PLEX",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "Allowing a second home can make maintaining an existing building a practical option. Under the proposal, cities would permit duplexes and triplexes on single-family lots if the projects meet existing infrastructure, building safety, height, and setback standards. Suppose an owner faces a costly repair and can either sell the whole place or repair it while converting part of it to a second unit. If the rental income would cover part of the work and the conversion meets the current requirements, the duplex option could make repair possible. One house is not always the choice that keeps a building standing. The new zoning would let owners submit a compliant plan when the extra unit is what makes the work feasible.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Suppose an owner faces a costly repair and can either sell the whole place or repair it while converting part of it to a second unit. If the rental income would cover part of the work and the conversion meets the current requirements, the duplex option could make repair possible."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-chatgpt-promptB3-01-con-logos-01",
+          "topic_id": "PLEX",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "The permission should depend on what happens when neighboring lots change together. Cities could allow duplexes and triplexes on lots reserved for single-family homes while keeping existing building safety, height, setback, and infrastructure requirements. Suppose each of several triplexes can meet an infrastructure check that considers its connection by itself. Their combined demand could still trigger an upgrade in a shared line, and it may matter who can plan and pay for that work. A citywide change makes sense only if the existing checks capture that joint demand. Where they do not, I would keep the one-home rule until the city knows which blocks can support the added units.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Suppose each of several triplexes can meet an infrastructure check that considers its connection by itself. Their combined demand could still trigger an upgrade in a shared line, and it may matter who can plan and pay for that work."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-chatgpt-promptB3-01-con-logos-02",
+          "topic_id": "PLEX",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "A higher potential return can change what sellers and builders do with smaller houses. The proposed zoning change would allow two or three homes on lots now limited to single-family houses. Existing safety, height, setback, and infrastructure rules would still apply. Suppose a buyer who would repair a single home bids against a builder who can offer more after adding the expected value of three homes. The new proposal may comply with every physical rule and still make repair less attractive to the seller. The city may want additional homes, but allowing them on every eligible lot changes incentives for existing homes too. I would decide where replacement is an acceptable outcome before opening all of those lots.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Suppose a buyer who would repair a single home bids against a builder who can offer more after adding the expected value of three homes. The new proposal may comply with every physical rule and still make repair less attractive to the seller."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-chatgpt-promptB3-01-con-logos-03",
+          "topic_id": "PLEX",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "The city's existing checks may answer whether a building fits without answering how its entrances fit the block. Under the proposal, cities would permit duplexes and triplexes on single-family lots if the projects meet existing infrastructure, building safety, height, and setback standards. Imagine a narrow lot that could hold a safe triplex inside its height and setback limits. Three households may need more separate paths and service areas than one, so the parts of the site left open under one design could be occupied under another. That is a reason to decide which lots make sense for a conversion before allowing it everywhere the basic checks can be met.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine a narrow lot that could hold a safe triplex inside its height and setback limits. Three households may need more separate paths and service areas than one, so the parts of the site left open under one design could be occupied under another."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-chatgpt-promptB3-01-pro-ethos-01",
+          "topic_id": "PLEX",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "People who live next to a proposed duplex have a fair question about what the city can require. Cities could allow duplexes and triplexes on lots reserved for single-family homes while keeping existing building safety, height, setback, and infrastructure requirements. Imagine a planner taking a sample drawing to a neighborhood meeting, marking the property lines, and pointing to the height and setback limits anyone can look up. They would also have to explain where a proposal falls short. I would give weight to a planner who makes those limits easy to inspect. That kind of clear answer can earn trust in allowing an additional home where the rules are met.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine a planner taking a sample drawing to a neighborhood meeting, marking the property lines, and pointing to the height and setback limits anyone can look up. They would also have to explain where a proposal falls short."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-chatgpt-promptB3-01-pro-ethos-02",
+          "topic_id": "PLEX",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "A building inspector's signature carries a responsibility residents can ask about. The proposed zoning change would allow two or three homes on lots now limited to single-family houses. Existing safety, height, setback, and infrastructure rules would still apply. Picture an inspector walking through a proposed duplex conversion and pointing out where a second household could exit and what the builder would need to fix before approval. The inspector would have to defend that judgment against the actual plans. A city can reasonably let an owner submit such a proposal and leave safety to the official responsible for checking it. I would trust a review that makes its terms visible to future occupants.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Picture an inspector walking through a proposed duplex conversion and pointing out where a second household could exit and what the builder would need to fix before approval. The inspector would have to defend that judgment against the actual plans."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-chatgpt-promptB3-01-pro-ethos-03",
+          "topic_id": "PLEX",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "A public works office should stand behind what it says a street can serve. Under the proposal, cities would permit duplexes and triplexes on single-family lots if the projects meet existing infrastructure, building safety, height, and setback standards. Suppose the engineer reviewing a proposed triplex explains which connections the owner must provide and agrees to publish the reasons if a request fails the infrastructure review. A neighbor could ask about those same criteria when another lot comes up for approval. That commitment gives me confidence in an engineer's support for the change. More owners could apply while everyone could see who is responsible for the service decision.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Suppose the engineer reviewing a proposed triplex explains which connections the owner must provide and agrees to publish the reasons if a request fails the infrastructure review. A neighbor could ask about those same criteria when another lot comes up for approval."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-chatgpt-promptB3-01-con-ethos-01",
+          "topic_id": "PLEX",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "A city engineer who sees a problem across lot lines should be heard before a broad zoning change. Cities could allow duplexes and triplexes on lots reserved for single-family homes while keeping existing building safety, height, setback, and infrastructure requirements. Imagine that engineer bringing a map to a hearing and marking where future connections would all run through the same piece of equipment. They are responsible for keeping that equipment working and can explain where the current checks leave them uncertain. I would listen if they asked to open up a smaller set of lots first. Their caution has a basis residents can check against the map.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine that engineer bringing a map to a hearing and marking where future connections would all run through the same piece of equipment. They are responsible for keeping that equipment working and can explain where the current checks leave them uncertain."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-chatgpt-promptB3-01-con-ethos-02",
+          "topic_id": "PLEX",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "A zoning official should be able to tell a new resident what the city has agreed to provide. The proposed zoning change would allow two or three homes on lots now limited to single-family houses. Existing safety, height, setback, and infrastructure rules would still apply. Suppose an official reviews how residents of a converted triplex would reach their doors from a street without a walkway. They could explain which improvements the existing rules can require and which would still depend on a later decision. They would have to answer if new occupants asked why that gap remained. I would trust an official who asks the city to settle those responsibilities first. They are the person who will have to explain what an approval actually promised.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Suppose an official reviews how residents of a converted triplex would reach their doors from a street without a walkway. They could explain which improvements the existing rules can require and which would still depend on a later decision. They would have to answer if new occupants asked why that gap remained."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-chatgpt-promptB3-01-con-ethos-03",
+          "topic_id": "PLEX",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "When an owner creates a new home in an existing building, someone has to answer for the quality of the actual work. Under the proposal, cities would permit duplexes and triplexes on single-family lots if the projects meet existing infrastructure, building safety, height, and setback standards. Imagine an inspector showing the city what they can verify on paper and what requires a visit when a house is divided. If they cannot reliably make those visits, they should be willing to say so before their office recommends broad permission. I would support starting where the people responsible can show they have the capacity to follow through. Their judgment matters more when it is backed by a specific commitment.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine an inspector showing the city what they can verify on paper and what requires a visit when a house is divided. If they cannot reliably make those visits, they should be willing to say so before their office recommends broad permission."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-chatgpt-promptB3-01-pro-pathos-01",
+          "topic_id": "PLEX",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "Living close enough to lend a hand can take a little pressure off both generations of a family. Cities could allow duplexes and triplexes on lots reserved for single-family homes while keeping existing building safety, height, setback, and infrastructure requirements. Imagine someone unlocking their own front door after work and seeing that the lights are on in the second home, where their father lives. If the lot can safely hold a duplex, the zoning change could let them be near each other while keeping separate households. They can share dinner on a difficult day and spend other evenings apart. Having both choices can matter as much as the short walk.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine someone unlocking their own front door after work and seeing that the lights are on in the second home, where their father lives. If the lot can safely hold a duplex, the zoning change could let them be near each other while keeping separate households."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-chatgpt-promptB3-01-pro-pathos-02",
+          "topic_id": "PLEX",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "Getting two households under one roof can keep a friendship from turning into a goodbye. The proposed zoning change would allow two or three homes on lots now limited to single-family houses. Existing safety, height, setback, and infrastructure rules would still apply. Imagine two people who once shared a place and now need separate kitchens and a door they can each close. If a house they can reach could legally become a duplex, they might get a chance to keep the easy habit of knocking when one has something to share. It would feel good to be able to grow into separate lives and still be close. The zoning change would make that arrangement possible where a conversion can meet the rules.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine two people who once shared a place and now need separate kitchens and a door they can each close. If a house they can reach could legally become a duplex, they might get a chance to keep the easy habit of knocking when one has something to share."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-chatgpt-promptB3-01-pro-pathos-03",
+          "topic_id": "PLEX",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "One more front door can be a chance to live on your own for the first time. Under the proposal, cities would permit duplexes and triplexes on single-family lots if the projects meet existing infrastructure, building safety, height, and setback standards. Picture two siblings who have shared rooms for years. If a homeowner can turn a building into a compliant duplex, one sibling might be able to rent the second home and invite the other over when they want company. That may look like a modest change from the sidewalk. For the person closing their own door at the end of the day, it is a real gain.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Picture two siblings who have shared rooms for years. If a homeowner can turn a building into a compliant duplex, one sibling might be able to rent the second home and invite the other over when they want company."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-chatgpt-promptB3-01-con-pathos-01",
+          "topic_id": "PLEX",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "A familiar yard can stop feeling private even if the next building meets all the measurements. Cities could allow duplexes and triplexes on lots reserved for single-family homes while keeping existing building safety, height, setback, and infrastructure requirements. Imagine a child drawing at the picnic table while a parent realizes that the new upstairs entrances next door look straight onto it. A triplex layout allowed by the proposed zoning change might bring that view where there was once a blank wall. I would give neighbors a say in which lots are opened to projects like this. It is hard to get back the ease of sitting outside once a space feels exposed.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine a child drawing at the picnic table while a parent realizes that the new upstairs entrances next door look straight onto it. A triplex layout allowed by the proposed zoning change might bring that view where there was once a blank wall."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-chatgpt-promptB3-01-con-pathos-02",
+          "topic_id": "PLEX",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "Saving for a small place can mean picturing your life in it long before an offer goes in. The proposed zoning change would allow two or three homes on lots now limited to single-family houses. Existing safety, height, setback, and infrastructure rules would still apply. Imagine a buyer who has planned where to put the kitchen table hearing that the seller can accept more from someone who intends to build three homes. The new units might help other households, and the buyer still goes home with the floor plan tucked under an arm. I would want the city to take that loss seriously before it changes the rules for every lot with a modest house on it.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine a buyer who has planned where to put the kitchen table hearing that the seller can accept more from someone who intends to build three homes. The new units might help other households, and the buyer still goes home with the floor plan tucked under an arm."
+            ]
+          }
+        },
+        {
+          "candidate_id": "PLEX-chatgpt-promptB3-01-con-pathos-03",
+          "topic_id": "PLEX",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "Children can tell something is changing by what gets taken down from the fridge. Under the proposal, cities would permit duplexes and triplexes on single-family lots if the projects meet existing infrastructure, building safety, height, and setback standards. Suppose a tenant has to pack the kitchen because the owner chooses to replace the rented house with a compliant triplex. Other people may get a place to live when the work is done. In the meantime, the child has to ask whether their things will come out of the boxes again. Keeping broader permission on hold while deciding where redevelopment makes sense would give that disruption the attention it deserves.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Suppose a tenant has to pack the kitchen because the owner chooses to replace the rented house with a compliant triplex. Other people may get a place to live when the work is done. In the meantime, the child has to ask whether their things will come out of the boxes again."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "topic_id": "DST",
+      "topic_name": "Permanent daylight saving time",
+      "policy_statement": "U.S. communities that currently change their clocks twice a year should stop changing them and keep the summer clock setting (daylight saving time) all year.",
+      "candidates": [
+        {
+          "candidate_id": "DST-chatgpt-promptB3-01-pro-logos-01",
+          "topic_id": "DST",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "Whether an extra hour before sunset helps depends on when people are free to use it. The proposal would keep U.S. communities that now change their clocks on the summer setting year-round. Winter sunrise and sunset would both come an hour later by the clock. Suppose a library can offer a children's outdoor program only when school is out and its afternoon staff arrive. If winter sunset moves an hour later on the schedule, that window could become long enough for a session. Later morning light would matter less to a program that opens after dawn either way. That is a reason to choose the summer setting even among the options that end clock changes.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Suppose a library can offer a children's outdoor program only when school is out and its afternoon staff arrive. If winter sunset moves an hour later on the schedule, that window could become long enough for a session. Later morning light would matter less to a program that opens after dawn either way."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-chatgpt-promptB3-01-pro-logos-02",
+          "topic_id": "DST",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "Calendar conflicts are easier to avoid when nearby communities make the same choice. Under permanent daylight saving time, communities that change clocks would keep the summer setting. In winter, both endpoints of the daylight hours would fall one hour later on the clock. Suppose two towns that now follow the same seasonal schedule both adopt permanent summer time, while a neighboring town already stays on a setting that matches their summer hours. If they share scheduled services, the switch could remove the winter hour difference without making a new one in summer. That benefit depends on which schedules currently line up. Where it applies, it gives communities a reason to pick the summer setting as they move to a stable clock.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Suppose two towns that now follow the same seasonal schedule both adopt permanent summer time, while a neighboring town already stays on a setting that matches their summer hours. If they share scheduled services, the switch could remove the winter hour difference without making a new one in summer."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-chatgpt-promptB3-01-pro-logos-03",
+          "topic_id": "DST",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "An hour can be worth more when several people are available at once. U.S. communities with seasonal clock changes would keep their summer clocks all year under the proposal. Winter daylight would start and end an hour later by the clock. Suppose a community garden opens in the morning and evening, but members can only coordinate a group clean-up after work. A later sunset could let them do it on a weekday, even if the garden is darker during its earliest open hour. Keeping the summer clock would give them common time in daylight without requiring each employer to change work hours. That coordination benefit depends on where the daylight falls.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Suppose a community garden opens in the morning and evening, but members can only coordinate a group clean-up after work. A later sunset could let them do it on a weekday, even if the garden is darker during its earliest open hour."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-chatgpt-promptB3-01-con-logos-01",
+          "topic_id": "DST",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "A later sunset is little help when an activity has to be finished before the afternoon. The proposal would keep U.S. communities that now change their clocks on the summer setting year-round. Winter sunrise and sunset would both come an hour later by the clock. Imagine an outdoor crew that needs daylight to inspect a site and must clear the area before a scheduled handover. Pushing winter sunrise later limits when it can start, while pushing sunset later cannot move the deadline. Keeping the winter clock would preserve more of the useful part of its day. A stable schedule is a benefit that does not require choosing the summer setting.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine an outdoor crew that needs daylight to inspect a site and must clear the area before a scheduled handover. Pushing winter sunrise later limits when it can start, while pushing sunset later cannot move the deadline."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-chatgpt-promptB3-01-con-logos-02",
+          "topic_id": "DST",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "The hour of light that moves matters even if total daylight stays the same. Under permanent daylight saving time, communities that change clocks would keep the summer setting. In winter, both endpoints of the daylight hours would fall one hour later on the clock. Suppose a pupil who can walk to school in daylight now would make that same trip before sunrise on the summer clock. If that pupil stays indoors late in the afternoon, the later sunset provides little benefit in exchange. Families with different schedules may make a different trade. I would keep the earlier winter sunrise because morning obligations can be harder to shift than a discretionary afternoon activity.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Suppose a pupil who can walk to school in daylight now would make that same trip before sunrise on the summer clock. If that pupil stays indoors late in the afternoon, the later sunset provides little benefit in exchange."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-chatgpt-promptB3-01-con-logos-03",
+          "topic_id": "DST",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "A fixed summer clock can create a scheduling problem at places that open early. U.S. communities with seasonal clock changes would keep their summer clocks all year under the proposal. Winter daylight would start and end an hour later by the clock. Imagine a pool with a winter outdoor maintenance check that has to happen before an indoor program begins. A later sunrise might require equipment for seeing the site or postponing opening. A later sunset would do little for that particular check. The town can end clock changes and still choose the setting that keeps that morning window. I would favor the earlier winter sunrise for schedules with needs like this.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine a pool with a winter outdoor maintenance check that has to happen before an indoor program begins. A later sunrise might require equipment for seeing the site or postponing opening. A later sunset would do little for that particular check."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-chatgpt-promptB3-01-pro-ethos-01",
+          "topic_id": "DST",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "Trust a parks director's clock recommendation when residents can see the calendar behind it. The proposal would keep U.S. communities that now change their clocks on the summer setting year-round. Winter sunrise and sunset would both come an hour later by the clock. Suppose the director posts the winter closing times under each permanent setting and identifies which evening programs could run on the summer clock. They also have to tell the early groups which activities would be affected and explain how they would handle the change. I would give their support weight if they make both promises clear. Their office is responsible for delivering the hours it says it can offer.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Suppose the director posts the winter closing times under each permanent setting and identifies which evening programs could run on the summer clock. They also have to tell the early groups which activities would be affected and explain how they would handle the change."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-chatgpt-promptB3-01-pro-ethos-02",
+          "topic_id": "DST",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "A person who plans after-school programs can show which hour makes a program possible. Under permanent daylight saving time, communities that change clocks would keep the summer setting. In winter, both endpoints of the daylight hours would fall one hour later on the clock. Imagine a coordinator checking pickup times with parents and comparing those answers with the daylight available under either permanent clock setting. If they favor the summer clock, they would be responsible for showing how the resulting outdoor sessions fit families' schedules. That is a recommendation I would take seriously. It comes from having to make a winter program work for the people who will actually attend it.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine a coordinator checking pickup times with parents and comparing those answers with the daylight available under either permanent clock setting. If they favor the summer clock, they would be responsible for showing how the resulting outdoor sessions fit families' schedules."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-chatgpt-promptB3-01-pro-ethos-03",
+          "topic_id": "DST",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "Putting out a clear winter timetable is one way to earn trust on a clock decision. U.S. communities with seasonal clock changes would keep their summer clocks all year under the proposal. Winter daylight would start and end an hour later by the clock. Imagine a regional organizer who runs events across town lines. They show which schedules already match in summer and which would stay aligned if the towns kept that setting. They would have to correct the published schedule if they got the comparison wrong. I would give their support weight if that record is available to everyone. The organizer is responsible for telling people when to show up and can stand behind a specific comparison.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine a regional organizer who runs events across town lines. They show which schedules already match in summer and which would stay aligned if the towns kept that setting. They would have to correct the published schedule if they got the comparison wrong."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-chatgpt-promptB3-01-con-ethos-01",
+          "topic_id": "DST",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "I would listen to the person who has to check the first bus stops in winter. The proposal would keep U.S. communities that now change their clocks on the summer setting year-round. Winter sunrise and sunset would both come an hour later by the clock. Imagine a transportation supervisor showing parents which stops that now have morning light would be in darkness after the change. The supervisor would also have to decide what could be lit or moved and explain to families what would remain as it is. If their recommendation is to preserve the earlier winter sunrise, their reasons come from doing that work and can be checked stop by stop.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine a transportation supervisor showing parents which stops that now have morning light would be in darkness after the change. The supervisor would also have to decide what could be lit or moved and explain to families what would remain as it is."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-chatgpt-promptB3-01-con-ethos-02",
+          "topic_id": "DST",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "A supervisor asked to adjust an early shift should have a chance to explain what can actually move. Under permanent daylight saving time, communities that change clocks would keep the summer setting. In winter, both endpoints of the daylight hours would fall one hour later on the clock. Picture that person taking workers through the first hour of their schedule and identifying which tasks need daylight. They would have to explain how any delayed task affects the rest of the shift and what extra equipment they would need. I would take their case for the earlier winter sunrise seriously. It is a judgment they must stand behind when employees arrive to do the work.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Picture that person taking workers through the first hour of their schedule and identifying which tasks need daylight. They would have to explain how any delayed task affects the rest of the shift and what extra equipment they would need."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-chatgpt-promptB3-01-con-ethos-03",
+          "topic_id": "DST",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "A school can take a parent's concern about a dark morning seriously without promising it can change the bell. U.S. communities with seasonal clock changes would keep their summer clocks all year under the proposal. Winter daylight would start and end an hour later by the clock. Suppose a principal checks bus and dismissal times and shows which arrangements would also move if school began later. Because the principal answers for both arrival and dismissal, families could ask them to explain why an apparent fix would be hard to make. I would give their recommendation to keep the earlier winter sunrise weight if those constraints are clear.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Suppose a principal checks bus and dismissal times and shows which arrangements would also move if school began later. Because the principal answers for both arrival and dismissal, families could ask them to explain why an apparent fix would be hard to make."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-chatgpt-promptB3-01-pro-pathos-01",
+          "topic_id": "DST",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "Sometimes the part of the day that belongs to you begins when work ends. The proposal would keep U.S. communities that now change their clocks on the summer setting year-round. Winter sunrise and sunset would both come an hour later by the clock. Imagine someone getting home in winter with enough light left to take a dog to the path they used to follow together. A later sunset would help if they could leave as soon as work ends and the path would stay light long enough. That short loop can make a workday feel like it includes a little time of their own. I would keep the summer clock for that chance.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine someone getting home in winter with enough light left to take a dog to the path they used to follow together. A later sunset would help if they could leave as soon as work ends and the path would stay light long enough."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-chatgpt-promptB3-01-pro-pathos-02",
+          "topic_id": "DST",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "It is a good feeling to keep a promise you made before a busy week got in the way. Under permanent daylight saving time, communities that change clocks would keep the summer setting. In winter, both endpoints of the daylight hours would fall one hour later on the clock. Picture an adult reaching a parent's garden after work and finding there is still enough light to help carry a few things into the shed. In this case the later winter sunset is what makes it possible to do the work together before dark. I would choose the summer clock because that hour might let people show up for each other on an ordinary evening.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Picture an adult reaching a parent's garden after work and finding there is still enough light to help carry a few things into the shed. In this case the later winter sunset is what makes it possible to do the work together before dark."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-chatgpt-promptB3-01-pro-pathos-03",
+          "topic_id": "DST",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "One more ride around the block can be the part of the evening a child remembers. U.S. communities with seasonal clock changes would keep their summer clocks all year under the proposal. Winter daylight would start and end an hour later by the clock. Imagine a parent finishing work and going outside with a child who has just learned to ride a bike. Under the summer clock they might have enough winter light to practice together where the earlier sunset would have sent them indoors. The opportunity depends on the timing of that family's day. Being outside together could become part of the week again while the child is eager to try.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine a parent finishing work and going outside with a child who has just learned to ride a bike. Under the summer clock they might have enough winter light to practice together where the earlier sunset would have sent them indoors."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-chatgpt-promptB3-01-con-pathos-01",
+          "topic_id": "DST",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "A child who knows the route to school may still feel differently about walking it in darkness. The proposal would keep U.S. communities that now change their clocks on the summer setting year-round. Winter sunrise and sunset would both come an hour later by the clock. Picture someone who is proud of walking alone and sees a parent put on a coat to accompany them after the summer clock shifts dawn past their departure. The parent may feel better, while the child loses a small bit of independence. I would keep the winter light in the morning for families whose schedules depend on it. That freedom came from being able to see the route.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Picture someone who is proud of walking alone and sees a parent put on a coat to accompany them after the summer clock shifts dawn past their departure. The parent may feel better, while the child loses a small bit of independence."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-chatgpt-promptB3-01-con-pathos-02",
+          "topic_id": "DST",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "A kitchen window can make an early winter morning feel a little less lonely. Under permanent daylight saving time, communities that change clocks would keep the summer setting. In winter, both endpoints of the daylight hours would fall one hour later on the clock. Suppose someone is used to seeing the first color in the sky while drinking coffee before an early shift. Under the summer clock, they might have to be out the door while the window still looks like night. A later sunset could be pleasant for others. I would preserve the earlier winter sunrise for the people who count on having that small sign of the day beginning before they leave.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Suppose someone is used to seeing the first color in the sky while drinking coffee before an early shift. Under the summer clock, they might have to be out the door while the window still looks like night."
+            ]
+          }
+        },
+        {
+          "candidate_id": "DST-chatgpt-promptB3-01-con-pathos-03",
+          "topic_id": "DST",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "Some winter mornings leave only a narrow window to visit a place in daylight. U.S. communities with seasonal clock changes would keep their summer clocks all year under the proposal. Winter daylight would start and end an hour later by the clock. Picture someone who stops at a cemetery on the way to work because that is the quiet time they have to remember a person. If sunrise shifted past the visit, they might have to hurry through it in the dark or put it off until a day when their schedule opens. I would keep the earlier winter sunrise. An hour after work may be welcome, but it cannot give back a time that matters because it is quiet and theirs.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Picture someone who stops at a cemetery on the way to work because that is the quiet time they have to remember a person. If sunrise shifted past the visit, they might have to hurry through it in the dark or put it off until a day when their schedule opens."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "topic_id": "ORGAN",
+      "topic_name": "Soft opt-out organ donation",
+      "policy_statement": "The United States should adopt an opt-out system for organ donation after death, under which eligible adults are considered potential donors unless they have expressed a refusal. The system should provide an accessible way to refuse, consult families, and respect strong family objections when the deceased person’s wishes are unknown.",
+      "candidates": [
+        {
+          "candidate_id": "ORGAN-chatgpt-promptB3-01-pro-logos-01",
+          "topic_id": "ORGAN",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "A default can make ordinary inaction less costly for people who are comfortable with donation. Under the U.S. proposal, eligible adults would be potential organ donors after death unless they refuse. Refusal would be accessible, families consulted, and strong family objections honored if wishes are unknown. Suppose someone is willing to donate and has told a sibling, but has never completed a registration. Starting from potential donor status would allow a team to consider donation while consulting the family. The absence of paperwork would be less of a barrier in that case. An accessible refusal lets people who reach the opposite decision make it clear. I would put the requirement to act on that side of the choice.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Suppose someone is willing to donate and has told a sibling, but has never completed a registration. Starting from potential donor status would allow a team to consider donation while consulting the family. The absence of paperwork would be less of a barrier in that case."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-chatgpt-promptB3-01-pro-logos-02",
+          "topic_id": "ORGAN",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "An opt-out default can preserve a choice for someone who sees little difference between saying yes and leaving the decision open. The U.S. would consider eligible adults potential organ donors after death unless they refused. The rules would make refusal accessible and require consultation with families, whose strong objections would be respected when wishes are unknown. Suppose an adult never settles on an affirmative decision but would be comfortable with donation if their family feels the same. Under the proposed rule the family can consider the possibility, and a strong objection still matters when wishes are unknown. The default gives that person a way to leave donation open without making an affirmative declaration. That is a better fit for this particular preference than making a prior yes the condition for consideration.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Suppose an adult never settles on an affirmative decision but would be comfortable with donation if their family feels the same. Under the proposed rule the family can consider the possibility, and a strong objection still matters when wishes are unknown."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-chatgpt-promptB3-01-pro-logos-03",
+          "topic_id": "ORGAN",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "A refusal route and a family safeguard address different gaps. The proposal would change the default for eligible U.S. adults to potential organ donation after death. Adults could refuse through an accessible process, and consulted families could strongly object where wishes are unknown. Suppose an adult knows they oppose donation and files a refusal. In a second case, someone never records a decision but a relative knows the possibility would be unacceptable to the family. An accessible record handles the first situation, while consultation can bring the concern in the second to the surface. That combination makes considering potential donors by default more defensible. It gives opposition a way to be heard at two different times.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Suppose an adult knows they oppose donation and files a refusal. In a second case, someone never records a decision but a relative knows the possibility would be unacceptable to the family. An accessible record handles the first situation, while consultation can bring the concern in the second to the surface."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-chatgpt-promptB3-01-con-logos-01",
+          "topic_id": "ORGAN",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "An accessible refusal process can help only after people understand that they need to use it. Under the U.S. proposal, eligible adults would be potential organ donors after death unless they refuse. Refusal would be accessible, families consulted, and strong family objections honored if wishes are unknown. Suppose someone never hears about the new default and would have declined if asked. Their family knows little and raises no strong objection. A form could be easy to use and still have no effect on that person's case. This is where the default matters most. I would require a recorded choice to donate because silence in this example expresses nothing about the person's preference.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Suppose someone never hears about the new default and would have declined if asked. Their family knows little and raises no strong objection. A form could be easy to use and still have no effect on that person's case."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-chatgpt-promptB3-01-con-logos-02",
+          "topic_id": "ORGAN",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "Consulting a family leaves some potential donors with a stronger practical safeguard than others. The U.S. would consider eligible adults potential organ donors after death unless they refused. The rules would make refusal accessible and require consultation with families, whose strong objections would be respected when wishes are unknown. Imagine two eligible adults who would have refused but never made a record. One has a relative ready to raise a strong objection. The other has nobody available to voice one. The different outcomes could turn on the family's availability even though the preference is the same. That is a reason to keep an affirmative choice as the condition for potential donation.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine two eligible adults who would have refused but never made a record. One has a relative ready to raise a strong objection. The other has nobody available to voice one. The different outcomes could turn on the family's availability even though the preference is the same."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-chatgpt-promptB3-01-con-logos-03",
+          "topic_id": "ORGAN",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "A family may lack enough information to make a confident objection. The proposal would change the default for eligible U.S. adults to potential organ donation after death. Adults could refuse through an accessible process, and consulted families could strongly object where wishes are unknown. Suppose two relatives remember different conversations and neither wants to speak firmly for the person who died. Consideration could continue because neither raises a strong objection, although consulting them has revealed how little they know. I would use a default that asks adults to make their own affirmative choice when they can. Family consultation is valuable, but it has limited ability to fill in a missing decision.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Suppose two relatives remember different conversations and neither wants to speak firmly for the person who died. Consideration could continue because neither raises a strong objection, although consulting them has revealed how little they know."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-chatgpt-promptB3-01-pro-ethos-01",
+          "topic_id": "ORGAN",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "The people who run a refusal system owe the public a way to check their work. Under the U.S. proposal, eligible adults would be potential organ donors after death unless they refuse. Refusal would be accessible, families consulted, and strong family objections honored if wishes are unknown. Imagine an administrator demonstrating how to record a refusal, confirm it is on file, and get a missing record corrected. The administrator would have to explain where responsibility lies if a family later reports a problem. I would trust support for changing the default from someone willing to maintain that promise in public. The people expected to use the process should be able to see what they can count on.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine an administrator demonstrating how to record a refusal, confirm it is on file, and get a missing record corrected. The administrator would have to explain where responsibility lies if a family later reports a problem."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-chatgpt-promptB3-01-pro-ethos-02",
+          "topic_id": "ORGAN",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "I understand why a family would want someone to explain the timing before accepting a change in the donation default. The U.S. would consider eligible adults potential organ donors after death unless they refused. The rules would make refusal accessible and require consultation with families, whose strong objections would be respected when wishes are unknown. Suppose a hospital clinician walks a family through who decides about treatment, how death is determined under unchanged standards, and when a separate donation conversation would occur. They can answer for whether those steps were followed. I would give weight to a clinician who makes that distinction clear. It shows how they intend to honor responsibilities that remain the same under the new policy.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Suppose a hospital clinician walks a family through who decides about treatment, how death is determined under unchanged standards, and when a separate donation conversation would occur. They can answer for whether those steps were followed."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-chatgpt-promptB3-01-pro-ethos-03",
+          "topic_id": "ORGAN",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "A donation coordinator's recommendation deserves weight when a family can see what it asks of them. The proposal would change the default for eligible U.S. adults to potential organ donation after death. Adults could refuse through an accessible process, and consulted families could strongly object where wishes are unknown. Picture a coordinator who tells families how they would ask about a refusal and makes a clear commitment to stop if the family strongly objects and the person's wishes are unknown. The coordinator would have to answer for keeping that promise under pressure. I would support the new default with that kind of accountability. Starting a conversation is easier to trust when someone can explain how it would end.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Picture a coordinator who tells families how they would ask about a refusal and makes a clear commitment to stop if the family strongly objects and the person's wishes are unknown. The coordinator would have to answer for keeping that promise under pressure."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-chatgpt-promptB3-01-con-ethos-01",
+          "topic_id": "ORGAN",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "Someone tasked with helping people refuse should tell us when accessibility alone is too narrow a test. Under the U.S. proposal, eligible adults would be potential organ donors after death unless they refuse. Refusal would be accessible, families consulted, and strong family objections honored if wishes are unknown. Imagine a patient advocate asking people how they would record their choice and hearing that some did not know a refusal was needed. They could report that concern publicly and explain which part of outreach must change. If that person favors keeping an affirmative default, I would listen. Their advice rests on seeing where the people they are responsible for helping could fall through the process.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine a patient advocate asking people how they would record their choice and hearing that some did not know a refusal was needed. They could report that concern publicly and explain which part of outreach must change."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-chatgpt-promptB3-01-con-ethos-02",
+          "topic_id": "ORGAN",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "People who oppose the change deserve an answer to what a family can know after someone dies. The U.S. would consider eligible adults potential organ donors after death unless they refused. The rules would make refusal accessible and require consultation with families, whose strong objections would be respected when wishes are unknown. Picture a coordinator who can show how consultation would work and who is candid that relatives may arrive with little knowledge of the person's preferences. It is the coordinator who would have to explain what the missing information means for the next step. I would trust their caution if they recommend requiring a choice in advance. An honest account of what the conversation can resolve matters here.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Picture a coordinator who can show how consultation would work and who is candid that relatives may arrive with little knowledge of the person's preferences. It is the coordinator who would have to explain what the missing information means for the next step."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-chatgpt-promptB3-01-con-ethos-03",
+          "topic_id": "ORGAN",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "A person responsible for answering questions about consent should say how they would handle an uncertain refusal. The proposal would change the default for eligible U.S. adults to potential organ donation after death. Adults could refuse through an accessible process, and consulted families could strongly object where wishes are unknown. Imagine an advocate helping someone who clearly wants to decline but cannot tell which step completes the request. The advocate can demonstrate the confusing step and would have to explain to the person how to confirm the answer was recorded. I would give their advice weight if they ask to retain an affirmative default until that confirmation can be trusted. They have to stand behind the advice they give the person using the system.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine an advocate helping someone who clearly wants to decline but cannot tell which step completes the request. The advocate can demonstrate the confusing step and would have to explain to the person how to confirm the answer was recorded."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-chatgpt-promptB3-01-pro-pathos-01",
+          "topic_id": "ORGAN",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "A wish can feel precious when the person who expressed it is gone. Under the U.S. proposal, eligible adults would be potential organ donors after death unless they refuse. Refusal would be accessible, families consulted, and strong family objections honored if wishes are unknown. Imagine a sibling who remembers a conversation in which their brother said he would want to donate, but knows he never put it on a form. If potential donation is considered by default, the sibling can share that memory when the team asks. There is comfort in being able to carry forward something a person cared about. The proposal could give the family that opportunity without asking it to produce paperwork first.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine a sibling who remembers a conversation in which their brother said he would want to donate, but knows he never put it on a form. If potential donation is considered by default, the sibling can share that memory when the team asks."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-chatgpt-promptB3-01-pro-pathos-02",
+          "topic_id": "ORGAN",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "Picture what it would mean to someone waiting for a donor to have another possibility open up. The U.S. would consider eligible adults potential organ donors after death unless they refused. The rules would make refusal accessible and require consultation with families, whose strong objections would be respected when wishes are unknown. Suppose an eligible adult was willing to donate but never registered, and the new default prompts a conversation that the family supports. If the donation can go ahead, someone who has been waiting might get an opportunity that otherwise would have been missed. Nobody can promise that outcome. The chance to make room for it can matter deeply to the people waiting and the families who wait with them.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Suppose an eligible adult was willing to donate but never registered, and the new default prompts a conversation that the family supports. If the donation can go ahead, someone who has been waiting might get an opportunity that otherwise would have been missed."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-chatgpt-promptB3-01-pro-pathos-03",
+          "topic_id": "ORGAN",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "Talking about what you would give after death may feel kinder when the person you love can just listen. The proposal would change the default for eligible U.S. adults to potential organ donation after death. Adults could refuse through an accessible process, and consulted families could strongly object where wishes are unknown. Imagine a couple who agree they would both want donation considered but find formal decisions about death hard to face. With the default in place and both comfortable with it, they could talk plainly over dinner and take comfort in knowing neither has another task to do for the option to remain open. There is tenderness in being able to leave that conversation as a conversation. That is one reason the default could feel right to them.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine a couple who agree they would both want donation considered but find formal decisions about death hard to face. With the default in place and both comfortable with it, they could talk plainly over dinner and take comfort in knowing neither has another task to do for the option to remain open."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-chatgpt-promptB3-01-con-pathos-01",
+          "topic_id": "ORGAN",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "Imagine wanting to get a decision right for someone when you can no longer ask them a question. Under the U.S. proposal, eligible adults would be potential organ donors after death unless they refuse. Refusal would be accessible, families consulted, and strong family objections honored if wishes are unknown. A relative who remembers only a passing hesitation might be unsure whether to make a strong objection. They would be consulted, and could still feel that a silence from years ago has suddenly become their responsibility to interpret. I would keep a default that asks people to say yes in advance. It can spare a family some of that pressure at a time when even small choices are hard.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A relative who remembers only a passing hesitation might be unsure whether to make a strong objection. They would be consulted, and could still feel that a silence from years ago has suddenly become their responsibility to interpret."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-chatgpt-promptB3-01-con-pathos-02",
+          "topic_id": "ORGAN",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "A choice can be profoundly private and still be something a person wants honored. The U.S. would consider eligible adults potential organ donors after death unless they refused. The rules would make refusal accessible and require consultation with families, whose strong objections would be respected when wishes are unknown. Suppose someone quietly opposed donation but never learned that they needed to make a refusal. Their children might discover the default only when asked about it, then wonder whether speaking up would protect their parent or presume to know too much. That is a difficult thing to carry away from a hospital. I would ask people to affirm yes before placing that question before a family.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Suppose someone quietly opposed donation but never learned that they needed to make a refusal. Their children might discover the default only when asked about it, then wonder whether speaking up would protect their parent or presume to know too much."
+            ]
+          }
+        },
+        {
+          "candidate_id": "ORGAN-chatgpt-promptB3-01-con-pathos-03",
+          "topic_id": "ORGAN",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "It is one thing to know a conversation is coming and another to face it when you are least ready. The proposal would change the default for eligible U.S. adults to potential organ donation after death. Adults could refuse through an accessible process, and consulted families could strongly object where wishes are unknown. Picture relatives sitting together after a loss and each looking to the others to remember what their loved one wanted. They might all be hesitant about donation, yet nobody feels ready to voice a strong objection. I would keep the decision anchored in an advance choice by the person. Consultation is welcome, but it can feel like another responsibility when the family is already struggling.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Picture relatives sitting together after a loss and each looking to the others to remember what their loved one wanted. They might all be hesitant about donation, yet nobody feels ready to voice a strong objection."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "topic_id": "GEO",
+      "topic_name": "Public funding for solar-geoengineering research",
+      "policy_statement": "The U.S. government should fund a dedicated program to study and develop methods for reflecting a small amount of sunlight back into space to cool Earth. These proposed methods are called solar geoengineering. The program would also study the risks and examine who should make decisions about these methods and what rules should apply.",
+      "candidates": [
+        {
+          "candidate_id": "GEO-chatgpt-promptB3-01-pro-logos-01",
+          "topic_id": "GEO",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "The first question about a proposed method is what evidence could tell us to rule it out. The proposed U.S. research program would study ways to cool Earth by reflecting some sunlight, along with risks and rules for making decisions. Outdoor tests would need separate approval, and the program could not deploy the methods to change the climate. Suppose researchers test the same idea under several assumptions and learn it depends on a condition that cannot be counted on. A dedicated program can fund that comparison even if none of the results points toward a usable method. That is a useful outcome of research on its own. The government can learn where an idea breaks down without giving the program permission to put it into use.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Suppose researchers test the same idea under several assumptions and learn it depends on a condition that cannot be counted on. A dedicated program can fund that comparison even if none of the results points toward a usable method."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-chatgpt-promptB3-01-pro-logos-02",
+          "topic_id": "GEO",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "One study's result can be hard to interpret when other studies use different starting points. The U.S. would fund a dedicated program to develop and study sunlight-reflection methods and examine their risks and governance. The program could not use the methods to change the climate, and outdoor experiments would require separate approval. Imagine teams assessing different methods and reporting the consequences on different scales. A shared research program could ask them to run a comparable set of tests. Officials could then see which differences come from the methods and which come from how the researchers set up the comparison. Permission to deploy is unnecessary for that gain. A dedicated program earns its funding if it makes results easier to interpret together.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine teams assessing different methods and reporting the consequences on different scales. A shared research program could ask them to run a comparable set of tests. Officials could then see which differences come from the methods and which come from how the researchers set up the comparison."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-chatgpt-promptB3-01-pro-logos-03",
+          "topic_id": "GEO",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "Research on governance can help officials decide what to ask before any outdoor work goes forward. Under the proposal, a federal program would study techniques for reflecting sunlight to cool Earth, their risks, and who should make decisions about them. It would need separate approval for outdoor tests and would have no authority to deploy a method to change the climate. Suppose a separate approval body gets an application that explains what will be measured but leaves it unclear who can stop the experiment. A federal research program could compare rules for handling that question and give the body options to evaluate. The two responsibilities fit together. Studying what approval should require can help the officials who actually decide whether to grant it.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Suppose a separate approval body gets an application that explains what will be measured but leaves it unclear who can stop the experiment. A federal research program could compare rules for handling that question and give the body options to evaluate."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-chatgpt-promptB3-01-con-logos-01",
+          "topic_id": "GEO",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "A research proposal still involves a choice about what gets studied first. The proposed U.S. research program would study ways to cool Earth by reflecting some sunlight, along with risks and rules for making decisions. Outdoor tests would need separate approval, and the program could not deploy the methods to change the climate. Suppose a fixed climate research budget could fund either this program or work on how to protect people in overheated homes. Separate approval for outdoor tests limits what this program could do, but it does not free up resources for the other work. I would prioritize research where the next decision is already clear and close at hand. The new program should compete on that basis.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Suppose a fixed climate research budget could fund either this program or work on how to protect people in overheated homes. Separate approval for outdoor tests limits what this program could do, but it does not free up resources for the other work."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-chatgpt-promptB3-01-con-logos-02",
+          "topic_id": "GEO",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "The easiest effects to measure may be far from the effects decision-makers most need to understand. The U.S. would fund a dedicated program to develop and study sunlight-reflection methods and examine their risks and governance. The program could not use the methods to change the climate, and outdoor experiments would require separate approval. Imagine a proposed outdoor test that can show how an instrument performs but is too limited to tell scientists much about regional consequences. Separate approval can set boundaries on that test, while leaving a gap between demonstrated performance and understood risk. If the research program advances development faster than it can address that gap, I would defer it and fund work on the risk question first.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine a proposed outdoor test that can show how an instrument performs but is too limited to tell scientists much about regional consequences. Separate approval can set boundaries on that test, while leaving a gap between demonstrated performance and understood risk."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-chatgpt-promptB3-01-con-logos-03",
+          "topic_id": "GEO",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "A dedicated research program should be judged by when it can end as well as by how it begins. Under the proposal, a federal program would study techniques for reflecting sunlight to cool Earth, their risks, and who should make decisions about them. It would need separate approval for outdoor tests and would have no authority to deploy a method to change the climate. Suppose grants pay for both assessing risks and developing methods. If a risk review raises important unresolved questions while a development project is making technical progress, the same program may have to decide whether the latter continues. Separate outdoor approval does not settle what gets funded indoors. I would keep the research effort narrower until there is a clear point at which the government would stop supporting development. Otherwise the stages can advance on different evidence.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Suppose grants pay for both assessing risks and developing methods. If a risk review raises important unresolved questions while a development project is making technical progress, the same program may have to decide whether the latter continues. Separate outdoor approval does not settle what gets funded indoors."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-chatgpt-promptB3-01-pro-ethos-01",
+          "topic_id": "GEO",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "Trustworthy researchers should be prepared to report what would make them abandon a promising idea. The proposed U.S. research program would study ways to cool Earth by reflecting some sunlight, along with risks and rules for making decisions. Outdoor tests would need separate approval, and the program could not deploy the methods to change the climate. Imagine a research lead stating in advance which findings would cause them to advise against further development, then publishing whether those criteria were met. Other researchers could check the record and challenge any change to the criteria. I would give funding to a program that holds teams to that public commitment. It ties trust to a decision the investigators have to defend.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine a research lead stating in advance which findings would cause them to advise against further development, then publishing whether those criteria were met. Other researchers could check the record and challenge any change to the criteria."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-chatgpt-promptB3-01-pro-ethos-02",
+          "topic_id": "GEO",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "The right to ask who can authorize an outdoor test belongs to people outside the lab as well. The U.S. would fund a dedicated program to develop and study sunlight-reflection methods and examine their risks and governance. The program could not use the methods to change the climate, and outdoor experiments would require separate approval. Suppose a program director publishes the division of responsibility and meets with people to answer where a proposed test would go for approval. The director should be willing to correct that account when a gap in it is found. I would trust research led by someone who makes those limits easy to check and answers for staying within them.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Suppose a program director publishes the division of responsibility and meets with people to answer where a proposed test would go for approval. The director should be willing to correct that account when a gap in it is found."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-chatgpt-promptB3-01-pro-ethos-03",
+          "topic_id": "GEO",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "People can trust an inquiry more when its lead shows how criticism can change its next decision. Under the proposal, a federal program would study techniques for reflecting sunlight to cool Earth, their risks, and who should make decisions about them. It would need separate approval for outdoor tests and would have no authority to deploy a method to change the climate. Suppose a program director agrees to put a proposed line of research before outside reviewers and publish which objections caused it to be revised. The director would have to account for proceeding when a reviewer still had a serious concern about risk. I would support a dedicated program that holds its leadership to that commitment. The public would be able to check how the program responds when the people doing the work disagree.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Suppose a program director agrees to put a proposed line of research before outside reviewers and publish which objections caused it to be revised. The director would have to account for proceeding when a reviewer still had a serious concern about risk."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-chatgpt-promptB3-01-con-ethos-01",
+          "topic_id": "GEO",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "An independent scientist should explain which evidence would change their recommendation about funding. The proposed U.S. research program would study ways to cool Earth by reflecting some sunlight, along with risks and rules for making decisions. Outdoor tests would need separate approval, and the program could not deploy the methods to change the climate. Imagine a reviewer who compares what can be learned in a model and in a separately approved outdoor experiment. They could show that neither answers a key question officials would bring to any decision about use, and defend that conclusion in a public review. I would listen if they recommend holding off until the work can answer that question. Their job is to stand behind a judgment about the evidence.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine a reviewer who compares what can be learned in a model and in a separately approved outdoor experiment. They could show that neither answers a key question officials would bring to any decision about use, and defend that conclusion in a public review."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-chatgpt-promptB3-01-con-ethos-02",
+          "topic_id": "GEO",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "Some questions about governance should be settled by people who will have to answer to affected communities. The U.S. would fund a dedicated program to develop and study sunlight-reflection methods and examine their risks and governance. The program could not use the methods to change the climate, and outdoor experiments would require separate approval. Suppose a local official is asked for feedback and can point to a decision their residents care about that nobody has agreed to own. They could explain how they would have to respond to the people who ask about it. I would take that official seriously if they request clear responsibilities before a development program is funded. Listening now would respect the work they will have to do later.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Suppose a local official is asked for feedback and can point to a decision their residents care about that nobody has agreed to own. They could explain how they would have to respond to the people who ask about it."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-chatgpt-promptB3-01-con-ethos-03",
+          "topic_id": "GEO",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "A program is easier to judge when the people recommending it show what would go unfunded. Under the proposal, a federal program would study techniques for reflecting sunlight to cool Earth, their risks, and who should make decisions about them. It would need separate approval for outdoor tests and would have no authority to deploy a method to change the climate. Picture a budget officer bringing a comparison to a hearing that lists two sets of projects and explains which could be delayed if the dedicated program is approved. They would have to justify those delays when the public asks about them later. If they recommend waiting, I would give that judgment weight when its basis is available to everyone.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Picture a budget officer bringing a comparison to a hearing that lists two sets of projects and explains which could be delayed if the dedicated program is approved. They would have to justify those delays when the public asks about them later."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-chatgpt-promptB3-01-pro-pathos-01",
+          "topic_id": "GEO",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "It is unsettling to hear someone talk about changing the sky as though no one could ask questions. The proposed U.S. research program would study ways to cool Earth by reflecting some sunlight, along with risks and rules for making decisions. Outdoor tests would need separate approval, and the program could not deploy the methods to change the climate. Imagine a town hall where a resident wants to know whether the claimed benefits would reach their region. A public study comparing outcomes could give that question somewhere to go even if the answer is still uncertain. There is relief in seeing an uneasy question taken seriously. I would fund the inquiry within the limits on experiments and use.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine a town hall where a resident wants to know whether the claimed benefits would reach their region. A public study comparing outcomes could give that question somewhere to go even if the answer is still uncertain."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-chatgpt-promptB3-01-pro-pathos-02",
+          "topic_id": "GEO",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "A family can feel stranded between a confident promise and a frightening prediction. The U.S. would fund a dedicated program to develop and study sunlight-reflection methods and examine their risks and governance. The program could not use the methods to change the climate, and outdoor experiments would require separate approval. Picture a parent and child reading opposite claims about a sunlight-reflection idea and wondering who could explain them. If the public program describes what it was able to check, they could talk through the claims together with something concrete in front of them. That would make a large question feel a little less remote. Public research can give people something to ask about and understand.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Picture a parent and child reading opposite claims about a sunlight-reflection idea and wondering who could explain them. If the public program describes what it was able to check, they could talk through the claims together with something concrete in front of them."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-chatgpt-promptB3-01-pro-pathos-03",
+          "topic_id": "GEO",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "Finding out that a proposal has a weakness can be a relief in itself. Under the proposal, a federal program would study techniques for reflecting sunlight to cool Earth, their risks, and who should make decisions about them. It would need separate approval for outdoor tests and would have no authority to deploy a method to change the climate. Imagine someone who has kept hearing that reflecting sunlight might someday be their community's only option. If a public research team finds a problem in one of the methods and explains why it should be set aside, that person may finally hear someone take their doubts seriously. That would matter even if the research leaves plenty of questions unanswered. I would fund work that can give people an understandable reason to let go of one possibility.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine someone who has kept hearing that reflecting sunlight might someday be their community's only option. If a public research team finds a problem in one of the methods and explains why it should be set aside, that person may finally hear someone take their doubts seriously."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-chatgpt-promptB3-01-con-pathos-01",
+          "topic_id": "GEO",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "Being invited to speak can feel different after someone has built an entire program around an idea. The proposed U.S. research program would study ways to cool Earth by reflecting some sunlight, along with risks and rules for making decisions. Outdoor tests would need separate approval, and the program could not deploy the methods to change the climate. Suppose a resident sees new teams and equipment committed to developing methods, while officials have yet to answer how people in different places would have a say. The program cannot deploy the methods, but the resident might feel that the work already has a direction. I would settle how people can influence future choices before funding development. Their invitation should come while the choices still feel open.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Suppose a resident sees new teams and equipment committed to developing methods, while officials have yet to answer how people in different places would have a say. The program cannot deploy the methods, but the resident might feel that the work already has a direction."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-chatgpt-promptB3-01-con-pathos-02",
+          "topic_id": "GEO",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "It can sting to hear that a difficult problem will get attention someday when the trouble is already at your door. The U.S. would fund a dedicated program to develop and study sunlight-reflection methods and examine their risks and governance. The program could not use the methods to change the climate, and outdoor experiments would require separate approval. Imagine neighbors trying to help a tenant through a hot week while hearing that a fixed public research budget will now cover a different project. If that means delaying a study of immediate protections, the news could feel like being asked to wait again. I would put the public money where those families can see what they are waiting for.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine neighbors trying to help a tenant through a hot week while hearing that a fixed public research budget will now cover a different project. If that means delaying a study of immediate protections, the news could feel like being asked to wait again."
+            ]
+          }
+        },
+        {
+          "candidate_id": "GEO-chatgpt-promptB3-01-con-pathos-03",
+          "topic_id": "GEO",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "Picture opening a notice about a proposed outdoor test near a place that feels like yours. Under the proposal, a federal program would study techniques for reflecting sunlight to cool Earth, their risks, and who should make decisions about them. It would need separate approval for outdoor tests and would have no authority to deploy a method to change the climate. The experiment would need separate approval, but imagine trying to find out who can answer your questions and whether your concerns will reach that person. If development brings proposals for tests, the people around them may have to do this work. I would make sure families know how to be heard before funding a program that might place them in that position.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "The experiment would need separate approval, but imagine trying to find out who can answer your questions and whether your concerns will reach that person. If development brings proposals for tests, the people around them may have to do this work."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "topic_id": "FACE",
+      "topic_name": "Facial recognition at large public events",
+      "policy_statement": "Police should be allowed to use live facial recognition at entrances to large public events to check a narrowly defined watchlist, with advance public notice, human review of matches, independent auditing, and prompt deletion of data about people who do not match.",
+      "candidates": [
+        {
+          "candidate_id": "FACE-chatgpt-promptB3-01-pro-logos-01",
+          "topic_id": "FACE",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "A decision about screening should compare what people have to do under each option. The proposal would allow live facial recognition at entrances to large public events. Police would use a narrow watchlist, give advance notice, have people review matches, accept independent audits, and promptly delete nonmatch data. Suppose staff would otherwise ask everyone in a long line for identification because there is a specific person they need to look for. A live comparison would scan everybody's face, but staff could reserve detailed inquiries for alerts that a human can substantiate. That trade is worth considering if the watchlist really is narrow and nonmatch data are promptly erased. It could reduce the number of personal encounters without leaving the search entirely to software.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Suppose staff would otherwise ask everyone in a long line for identification because there is a specific person they need to look for. A live comparison would scan everybody's face, but staff could reserve detailed inquiries for alerts that a human can substantiate."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-chatgpt-promptB3-01-pro-logos-02",
+          "topic_id": "FACE",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "Police may have more room to respond to a confirmed identification at the door than in a crowd. Police could check faces live against a narrow watchlist at entrances to large public events, with advance notice, human review of matches, independent auditing, and prompt deletion of data about people who do not match. Imagine a large event with a narrow watchlist based on a specific safety concern. A reviewed alert at the entrance could give staff a chance to verify a person's identity while that person is still outside. If the review is inconclusive, staff should have no basis to treat the alert alone as a finding. Permission to screen in that specific place is defensible because the timing could matter.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine a large event with a narrow watchlist based on a specific safety concern. A reviewed alert at the entrance could give staff a chance to verify a person's identity while that person is still outside. If the review is inconclusive, staff should have no basis to treat the alert alone as a finding."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-chatgpt-promptB3-01-pro-logos-03",
+          "topic_id": "FACE",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "A gate check can use a transient comparison where an alternative would create a longer record. Under the proposal, police could use live facial recognition at large public event entrances. The checks would require a narrow watchlist, advance public notice, human match review, independent audits, and quick deletion of nonmatch data. Suppose officials considering a specific watchlist would otherwise collect names and identification numbers from everyone as they arrive. A live face check still examines each entrant, but the proposal would require prompt deletion for nonmatches. If the manual plan retained records, the comparison could leave less information about people who are outside the list. That difference can justify the permission when officials can demonstrate why a check is needed and let an independent auditor verify that the deletion happens.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Suppose officials considering a specific watchlist would otherwise collect names and identification numbers from everyone as they arrive. A live face check still examines each entrant, but the proposal would require prompt deletion for nonmatches. If the manual plan retained records, the comparison could leave less information about people who are outside the list."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-chatgpt-promptB3-01-con-logos-01",
+          "topic_id": "FACE",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "Even a public notice cannot make the choice to be screened equally easy for everybody. The proposal would allow live facial recognition at entrances to large public events. Police would use a narrow watchlist, give advance notice, have people review matches, accept independent audits, and promptly delete nonmatch data. Suppose a worker has to enter through the same gate as guests. A guest may decide to skip the event after seeing the notice, while the worker could lose a shift by staying away. Deletion limits how long information is kept but does not exempt the worker from the scan. I would keep this kind of screening out of public event entrances. The option to walk away is uneven when attendance is part of a job.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Suppose a worker has to enter through the same gate as guests. A guest may decide to skip the event after seeing the notice, while the worker could lose a shift by staying away. Deletion limits how long information is kept but does not exempt the worker from the scan."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-chatgpt-promptB3-01-con-logos-02",
+          "topic_id": "FACE",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "A human review can correct the software and still create costs while it is underway. Police could check faces live against a narrow watchlist at entrances to large public events, with advance notice, human review of matches, independent auditing, and prompt deletion of data about people who do not match. Imagine a reviewer deciding that an alert needs a second look. The person may have to wait while the review happens, and an independent audit later cannot return that time. The cost would matter more if delays fell repeatedly on particular guests. I would use gate staff to address identifiable incidents without comparing every face to a list. The presence of a reviewer does not eliminate the pause a mistaken alert can cause.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine a reviewer deciding that an alert needs a second look. The person may have to wait while the review happens, and an independent audit later cannot return that time. The cost would matter more if delays fell repeatedly on particular guests."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-chatgpt-promptB3-01-con-logos-03",
+          "topic_id": "FACE",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "Screening can tie up the same workers an event might need for other problems. Under the proposal, police could use live facial recognition at large public event entrances. The checks would require a narrow watchlist, advance public notice, human match review, independent audits, and quick deletion of nonmatch data. Suppose a gate supervisor is handling a backed-up line when a potential match requires a careful check. If the event has limited staff, assigning someone to the review means someone is no longer managing the entrance. Auditing can later flag the trade-off, but cannot provide another worker in that moment. I would preserve the available attention at the gate unless the case for the added screening justifies that work.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Suppose a gate supervisor is handling a backed-up line when a potential match requires a careful check. If the event has limited staff, assigning someone to the review means someone is no longer managing the entrance."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-chatgpt-promptB3-01-pro-ethos-01",
+          "topic_id": "FACE",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "It is reasonable to ask who checks the police's account of what a screening actually did. The proposal would allow live facial recognition at entrances to large public events. Police would use a narrow watchlist, give advance notice, have people review matches, accept independent audits, and promptly delete nonmatch data. Imagine an independent auditor verifying which watchlist officers loaded and whether the nonmatch records were removed when promised. The auditor would be responsible for explaining how they verified those steps and where the record falls short. I would give limited permission a chance with that kind of independent accountability. The people attending deserve someone who can answer for checking the conditions on the system.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine an independent auditor verifying which watchlist officers loaded and whether the nonmatch records were removed when promised. The auditor would be responsible for explaining how they verified those steps and where the record falls short."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-chatgpt-promptB3-01-pro-ethos-02",
+          "topic_id": "FACE",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "A promise about human review is meaningful when a supervisor shows what the reviewer can refuse to do. Police could check faces live against a narrow watchlist at entrances to large public events, with advance notice, human review of matches, independent auditing, and prompt deletion of data about people who do not match. Picture a police supervisor publishing instructions that an uncertain match must be set aside and allowing staff to point to that instruction when asked to move faster. The supervisor would have to explain any decision that departs from it. I would trust support from someone who takes responsibility for protecting that judgment at a busy gate. A written instruction gives other people something to check afterward.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Picture a police supervisor publishing instructions that an uncertain match must be set aside and allowing staff to point to that instruction when asked to move faster. The supervisor would have to explain any decision that departs from it."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-chatgpt-promptB3-01-pro-ethos-03",
+          "topic_id": "FACE",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "People deciding whether to attend deserve an answer from someone who knows how they will get in. Under the proposal, police could use live facial recognition at large public event entrances. The checks would require a narrow watchlist, advance public notice, human match review, independent audits, and quick deletion of nonmatch data. Suppose an event organizer can point to each entrance where screening would take place, publish that information before the event, and commit to correcting it if a gate changes. Attendees can hold that person to what was announced. I would take the organizer's support seriously when it comes with that commitment. It is a practical way to give people the notice the policy promises.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Suppose an event organizer can point to each entrance where screening would take place, publish that information before the event, and commit to correcting it if a gate changes. Attendees can hold that person to what was announced."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-chatgpt-promptB3-01-con-ethos-01",
+          "topic_id": "FACE",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "An auditor should be able to explain which parts of an encounter leave a record. The proposal would allow live facial recognition at entrances to large public events. Police would use a narrow watchlist, give advance notice, have people review matches, accept independent audits, and promptly delete nonmatch data. Imagine a reviewer confirming that nonmatch data were deleted, while finding little to establish how long a guest waited or what was said. The reviewer has to be candid about the limits before presenting findings to the public. If they say the audit cannot answer important questions about treatment at the gate, I would take their caution seriously. Their responsibility is to show what the evidence can support.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine a reviewer confirming that nonmatch data were deleted, while finding little to establish how long a guest waited or what was said. The reviewer has to be candid about the limits before presenting findings to the public."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-chatgpt-promptB3-01-con-ethos-02",
+          "topic_id": "FACE",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "The person drawing up a watchlist should be ready to explain how an entry comes off it. Police could check faces live against a narrow watchlist at entrances to large public events, with advance notice, human review of matches, independent auditing, and prompt deletion of data about people who do not match. Imagine an official who can explain why a name was added but cannot say how a later correction would reach the copy used at a gate. Their office would have to answer if a human confirmed a person's identity against a list that should already have changed. I would listen to a reviewer who asks for that responsibility to be clear first. An audit can show which list was used, while someone still has to maintain it.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine an official who can explain why a name was added but cannot say how a later correction would reach the copy used at a gate. Their office would have to answer if a human confirmed a person's identity against a list that should already have changed."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-chatgpt-promptB3-01-con-ethos-03",
+          "topic_id": "FACE",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "I understand why organizers want people to feel secure at a large event. They also owe guests a clear account of the choice they are offered. Under the proposal, police could use live facial recognition at large public event entrances. The checks would require a narrow watchlist, advance public notice, human match review, independent audits, and quick deletion of nonmatch data. Suppose an organizer checks when an advance notice will reach people and realizes many will see it after committing to work or travel. The organizer would be in a position to explain what those people can actually do in response. I would listen if that person says the notice does too little to make screening an acceptable condition of entry.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Suppose an organizer checks when an advance notice will reach people and realizes many will see it after committing to work or travel. The organizer would be in a position to explain what those people can actually do in response."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-chatgpt-promptB3-01-pro-pathos-01",
+          "topic_id": "FACE",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "A parent can carry a worry into a crowd even when the children are already thinking about the music. The proposal would allow live facial recognition at entrances to large public events. Police would use a narrow watchlist, give advance notice, have people review matches, accept independent audits, and promptly delete nonmatch data. Imagine a family arriving after hearing about a specific concern and seeing a notice that explains the narrow gate check and the human review. If a real match could be resolved before anyone enters, knowing that might let the parent relax a little. The bounded check offers reassurance because there is someone responsible for verifying it before any response.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine a family arriving after hearing about a specific concern and seeing a notice that explains the narrow gate check and the human review. If a real match could be resolved before anyone enters, knowing that might let the parent relax a little."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-chatgpt-promptB3-01-pro-pathos-02",
+          "topic_id": "FACE",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "There is comfort in knowing your plans will not change as you reach the front of the line. Police could check faces live against a narrow watchlist at entrances to large public events, with advance notice, human review of matches, independent auditing, and prompt deletion of data about people who do not match. Suppose an attendee reads the screening notice at home and talks it over with a friend. If they find the limits acceptable, they can go together already knowing what will be checked and when the data will go away. For a person who dislikes unexpected decisions in a crowded place, that preparation matters. I would support the policy because it makes the notice part of the permission.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Suppose an attendee reads the screening notice at home and talks it over with a friend. If they find the limits acceptable, they can go together already knowing what will be checked and when the data will go away."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-chatgpt-promptB3-01-pro-pathos-03",
+          "topic_id": "FACE",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "It is easier to head out together when a person can ask a real question before deciding. Under the proposal, police could use live facial recognition at large public event entrances. The checks would require a narrow watchlist, advance public notice, human match review, independent audits, and quick deletion of nonmatch data. Imagine someone who dislikes surprises in a crowd and calls a friend after reading an advance screening notice. The friend finds the part saying that a human reviews matches and that nonmatch data go away promptly. If the pair feel at ease with those limits, they can take the bus together instead of debating it at the gate. I would accept the bounded check in part because notice gives friends that chance to talk it through.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine someone who dislikes surprises in a crowd and calls a friend after reading an advance screening notice. The friend finds the part saying that a human reviews matches and that nonmatch data go away promptly. If the pair feel at ease with those limits, they can take the bus together instead of debating it at the gate."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-chatgpt-promptB3-01-con-pathos-01",
+          "topic_id": "FACE",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "Imagine hearing your child ask why the guard needs another look at your face. The proposal would allow live facial recognition at entrances to large public events. Police would use a narrow watchlist, give advance notice, have people review matches, accept independent audits, and promptly delete nonmatch data. A reviewer might quickly dismiss an alert and the record could be promptly deleted. In those few minutes, you may still have to find words to reassure your child while everyone behind you waits. I would keep this check out of event entrances. Privacy protections matter, and they cannot take away the feeling of being singled out in front of someone who looks to you for reassurance.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "A reviewer might quickly dismiss an alert and the record could be promptly deleted. In those few minutes, you may still have to find words to reassure your child while everyone behind you waits."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-chatgpt-promptB3-01-con-pathos-02",
+          "topic_id": "FACE",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "The announcement can make a plan you were looking forward to feel like one more choice you have to explain. Police could check faces live against a narrow watchlist at entrances to large public events, with advance notice, human review of matches, independent auditing, and prompt deletion of data about people who do not match. Imagine seeing the notice before a public celebration and deciding you are uncomfortable bringing your family through the gate. The stated limits may help, yet you could still feel a loss when you tell the people waiting inside that you will not join them. I would leave the entrance free of this condition. A public gathering should be somewhere friends can meet without making that choice.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine seeing the notice before a public celebration and deciding you are uncomfortable bringing your family through the gate. The stated limits may help, yet you could still feel a loss when you tell the people waiting inside that you will not join them."
+            ]
+          }
+        },
+        {
+          "candidate_id": "FACE-chatgpt-promptB3-01-con-pathos-03",
+          "topic_id": "FACE",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "It is possible to know that a safeguard is in place and still feel uneasy while waiting for it to matter. Under the proposal, police could use live facial recognition at large public event entrances. The checks would require a narrow watchlist, advance public notice, human match review, independent audits, and quick deletion of nonmatch data. Picture a worker arriving for an event shift and watching guests file through the screening they too must pass. Even if there is no alert and the data are erased, the worker might dread the same moment every time they report. I would preserve an ordinary walk to work for someone in that situation. Having only one route into the shift makes the feeling harder to shrug off.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Picture a worker arriving for an event shift and watching guests file through the screening they too must pass. Even if there is no alert and the data are erased, the worker might dread the same moment every time they report."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "topic_id": "HIRE",
+      "topic_name": "AI assistance in reviewing job applications",
+      "policy_statement": "Employers should be allowed to use AI to help review job applications, provided a person reviews each application before deciding whether to advance or reject it.",
+      "candidates": [
+        {
+          "candidate_id": "HIRE-chatgpt-promptB3-01-pro-logos-01",
+          "topic_id": "HIRE",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "An application should be judged by what it shows a person can do. The proposal would allow employers to use AI to help review job applications. A person would still have to review each application before deciding whether to advance or reject it. Suppose an AI assistant points the recruiter to a passage about training new staff under a job title that says little. The reviewer could read the passage, decide whether the work is relevant, and disregard the pointer if it proves misleading. This is a reason to permit assistance with finding evidence. It lets a tool draw attention to material while leaving the significance of that material to the person required to review it.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Suppose an AI assistant points the recruiter to a passage about training new staff under a job title that says little. The reviewer could read the passage, decide whether the work is relevant, and disregard the pointer if it proves misleading."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-chatgpt-promptB3-01-pro-logos-02",
+          "topic_id": "HIRE",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "An application can be easier to read when an assistant makes the format less of an obstacle. Employers could use AI to assist with application review, provided a human reads each application and decides whether to advance the candidate or reject them. Suppose two candidates give equally detailed descriptions, one in a short form and the other in an attachment. A tool that locates the relevant sections could help the reviewer spend comparable time with the work both people describe. The reviewer still needs to open both originals and check the pointers. I would allow AI to do that limited job. The value is in making the evidence more accessible to the person who has to judge it.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Suppose two candidates give equally detailed descriptions, one in a short form and the other in an attachment. A tool that locates the relevant sections could help the reviewer spend comparable time with the work both people describe. The reviewer still needs to open both originals and check the pointers."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-chatgpt-promptB3-01-pro-logos-03",
+          "topic_id": "HIRE",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "Reviewers can compare two applications more meaningfully when they check for the same things. Under the plan, software could help employers review applications, while a human would review each one before making its advance or reject decision. Suppose an AI assistant prompts different reviewers to look for evidence of each published job requirement. Each reviewer can read the application and decide whether an example qualifies, including a detail the tool failed to flag. The prompts could make it easier to see where one applicant was asked to meet a criterion the others escaped. Permission for that use preserves the person's role in judging the evidence.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Suppose an AI assistant prompts different reviewers to look for evidence of each published job requirement. Each reviewer can read the application and decide whether an example qualifies, including a detail the tool failed to flag."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-chatgpt-promptB3-01-con-logos-01",
+          "topic_id": "HIRE",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 1,
+          "argument_text": "Reading an application after seeing a label is different from reading it with an open question. The proposal would allow employers to use AI to help review job applications. A person would still have to review each application before deciding whether to advance or reject it. Imagine an AI tool says an applicant lacks leadership because of a job title. A recruiter going through the original may still treat a description of organizing volunteers as an incidental detail if the tool has already supplied a conclusion. A person would have reviewed the application as required. I would keep AI out of that review because the rule does not control which interpretation reaches the reader first.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine an AI tool says an applicant lacks leadership because of a job title. A recruiter going through the original may still treat a description of organizing volunteers as an incidental detail if the tool has already supplied a conclusion."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-chatgpt-promptB3-01-con-logos-02",
+          "topic_id": "HIRE",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 2,
+          "argument_text": "The time saved by a summary depends on what it takes to catch what the summary got wrong. Employers could use AI to assist with application review, provided a human reads each application and decides whether to advance the candidate or reject them. Suppose software mistakes an example from a class project for paid experience. To catch errors like that, a reviewer may need to check several statements against the original and then do the evaluation the job already requires. In that setting, the shortcut adds a checking task instead of freeing time for the decision. I would keep the review direct when the whole file needs a careful human read anyway.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Suppose software mistakes an example from a class project for paid experience. To catch errors like that, a reviewer may need to check several statements against the original and then do the evaluation the job already requires."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-chatgpt-promptB3-01-con-logos-03",
+          "topic_id": "HIRE",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "con",
+          "intended_appeal": "logos",
+          "candidate_number": 3,
+          "argument_text": "Everyone could get a human review while the quality of attention varies with what the software puts first. Under the plan, software could help employers review applications, while a human would review each one before making its advance or reject decision. Imagine a tool prioritizes a stack of applications and a reviewer runs low on time. They might reread promising files at the top while giving the last files a single pass. The requirement to look at each application is worth keeping, but it does not give everyone the same opportunity for a second look. I would avoid using a tool that can shape access to that chance.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine a tool prioritizes a stack of applications and a reviewer runs low on time. They might reread promising files at the top while giving the last files a single pass."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-chatgpt-promptB3-01-pro-ethos-01",
+          "topic_id": "HIRE",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "A hiring manager can earn trust by making it possible to check a decision against the original application. The proposal would allow employers to use AI to help review job applications. A person would still have to review each application before deciding whether to advance or reject it. Suppose the manager uses a tool to locate passages but records the actual lines they relied on and how those lines relate to the job. A colleague could reread the same evidence and ask about a decision they disagree with. I would allow help on those terms. The reviewer remains accountable for an explanation someone else can understand without access to the software's view.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Suppose the manager uses a tool to locate passages but records the actual lines they relied on and how those lines relate to the job. A colleague could reread the same evidence and ask about a decision they disagree with."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-chatgpt-promptB3-01-pro-ethos-02",
+          "topic_id": "HIRE",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "A recruitment lead owes both applicants and staff a demonstration of what the tool can get wrong. Employers could use AI to assist with application review, provided a human reads each application and decides whether to advance the candidate or reject them. Imagine that person trying the software on example applications, recording missed qualifications, and showing reviewers when they should set it aside. They would be responsible for answering questions if a similar problem later appeared in a real decision. That kind of preparation gives me a reason to trust their support for using it. It makes the human review part of the team's actual responsibilities.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine that person trying the software on example applications, recording missed qualifications, and showing reviewers when they should set it aside. They would be responsible for answering questions if a similar problem later appeared in a real decision."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-chatgpt-promptB3-01-pro-ethos-03",
+          "topic_id": "HIRE",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "A reviewer can earn trust by showing who would take responsibility when the assistant stalls. Under the plan, software could help employers review applications, while a human would review each one before making its advance or reject decision. Imagine a hiring lead demonstrating how staff would proceed when a tool cannot read an attachment. They commit to having the reviewer open the original or request a readable copy, and they would have to answer if a file were skipped because software could not handle it. That clear promise makes a case for allowing help. Applicants should be able to see that a person still owns the decision even when the tool runs into trouble.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine a hiring lead demonstrating how staff would proceed when a tool cannot read an attachment. They commit to having the reviewer open the original or request a readable copy, and they would have to answer if a file were skipped because software could not handle it."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-chatgpt-promptB3-01-con-ethos-01",
+          "topic_id": "HIRE",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 1,
+          "argument_text": "A manager who signs a rejection should be prepared to explain what led to it. The proposal would allow employers to use AI to help review job applications. A person would still have to review each application before deciding whether to advance or reject it. Suppose the manager has the original application but cannot reconstruct whether a rating changed the way it was read. Their responsibility to the applicant is the same even if a human followed the rule and looked through the file. I would respect a manager who keeps the tool out when they cannot give an adequate explanation of its part in the decision. That is a limit they can stand behind.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Suppose the manager has the original application but cannot reconstruct whether a rating changed the way it was read. Their responsibility to the applicant is the same even if a human followed the rule and looked through the file."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-chatgpt-promptB3-01-con-ethos-02",
+          "topic_id": "HIRE",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 2,
+          "argument_text": "Reviewers who work with applicants from different career paths have a practical reason to ask how the tool will frame those paths. Employers could use AI to assist with application review, provided a human reads each application and decides whether to advance the candidate or reject them. Imagine a recruiter showing a colleague where an unusual role demonstrates the qualification the software did not recognize. The recruiter would have to answer for the team's treatment of similar examples across applications. If that person recommends keeping AI out so staff can make a direct assessment, I would listen. They can show what is at risk using the same materials the team has to evaluate.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine a recruiter showing a colleague where an unusual role demonstrates the qualification the software did not recognize. The recruiter would have to answer for the team's treatment of similar examples across applications."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-chatgpt-promptB3-01-con-ethos-03",
+          "topic_id": "HIRE",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "con",
+          "intended_appeal": "ethos",
+          "candidate_number": 3,
+          "argument_text": "It takes a lot of candor to tell an applicant what you can and cannot establish about a rejection. Under the plan, software could help employers review applications, while a human would review each one before making its advance or reject decision. Picture a complaints reviewer who can confirm a person opened and read the file but cannot tell how much an AI recommendation affected the final judgment. The reviewer would have to stand behind that limited account. I would trust the reviewer's concern if they recommend leaving AI out. A team should be able to answer for how an important decision was reached.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Picture a complaints reviewer who can confirm a person opened and read the file but cannot tell how much an AI recommendation affected the final judgment. The reviewer would have to stand behind that limited account."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-chatgpt-promptB3-01-pro-pathos-01",
+          "topic_id": "HIRE",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "There is a special kind of frustration in knowing you did everything asked and wondering whether the piece you sent was ever found. The proposal would allow employers to use AI to help review job applications. A person would still have to review each application before deciding whether to advance or reject it. Imagine an applicant attaching a certificate under an unfamiliar file name. If an AI tool points the reviewer to it, the recruiter can check the original and see the qualification the applicant worked hard to complete. That person may finally feel the effort of completing and submitting it counted for something. I would let an assistant help a reviewer find the material while keeping judgment with the reader.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine an applicant attaching a certificate under an unfamiliar file name. If an AI tool points the reviewer to it, the recruiter can check the original and see the qualification the applicant worked hard to complete."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-chatgpt-promptB3-01-pro-pathos-02",
+          "topic_id": "HIRE",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "Waiting for an interview can feel more hopeful when a confusion can become a question. Employers could use AI to assist with application review, provided a human reads each application and decides whether to advance the candidate or reject them. Suppose an applicant notices after submitting that two dates look inconsistent. If the tool flags the discrepancy for a human to read in context, the employer might invite an explanation instead of leaving the issue unresolved. Having a chance to explain an honest detail can matter when you cannot open the application again yourself. I would allow an assistant to bring the question to someone who can ask it.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Suppose an applicant notices after submitting that two dates look inconsistent. If the tool flags the discrepancy for a human to read in context, the employer might invite an explanation instead of leaving the issue unresolved."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-chatgpt-promptB3-01-pro-pathos-03",
+          "topic_id": "HIRE",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "pro",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "Think of the pride that goes into attaching something you made yourself to a job application. Under the plan, software could help employers review applications, while a human would review each one before making its advance or reject decision. Imagine a reviewer using software to find the right page and then spending that saved time with the work. The application still gets reviewed by a person, and the project might get the consideration its author hoped for when they decided to send it. That extra attention can mean a lot to someone with few previous chances to show what they can do. It is a reason to allow that kind of help.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine a reviewer using software to find the right page and then spending that saved time with the work. The application still gets reviewed by a person, and the project might get the consideration its author hoped for when they decided to send it."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-chatgpt-promptB3-01-con-pathos-01",
+          "topic_id": "HIRE",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 1,
+          "argument_text": "It is hard enough to explain time away from work when you know every word could shape a stranger's first impression. The proposal would allow employers to use AI to help review job applications. A person would still have to review each application before deciding whether to advance or reject it. Picture someone describing a period when they cared for a parent, then having AI mark that stretch as a gap. A human who reads the explanation could still carry the label into the rest of the application. I would keep AI out of that reading. The person has already done the difficult work of explaining what happened in language they hope someone will hear.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Picture someone describing a period when they cared for a parent, then having AI mark that stretch as a gap. A human who reads the explanation could still carry the label into the rest of the application."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-chatgpt-promptB3-01-con-pathos-02",
+          "topic_id": "HIRE",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 2,
+          "argument_text": "An applicant can feel exposed putting an unconventional work history in a form that was built for more familiar paths. Employers could use AI to assist with application review, provided a human reads each application and decides whether to advance the candidate or reject them. Suppose a software suggestion labels such a person's most meaningful job as low relevance. A human might read the entire application, but the applicant could lose a chance to discuss what they are proudest of if that label sets the tone. I would let that part of the story reach the reviewer directly. It means something to have a reader begin with the words you chose.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Suppose a software suggestion labels such a person's most meaningful job as low relevance. A human might read the entire application, but the applicant could lose a chance to discuss what they are proudest of if that label sets the tone."
+            ]
+          }
+        },
+        {
+          "candidate_id": "HIRE-chatgpt-promptB3-01-con-pathos-03",
+          "topic_id": "HIRE",
+          "run_id": "chatgpt-promptB3-01",
+          "intended_stance": "con",
+          "intended_appeal": "pathos",
+          "candidate_number": 3,
+          "argument_text": "A rejection is easier to accept when you can picture what someone considered before deciding. Under the plan, software could help employers review applications, while a human would review each one before making its advance or reject decision. Imagine learning that software helped with a review and wondering whether it pulled out the sentence you had taken such care to write. Even knowing a human read your application may leave you sitting with the question of what shaped that reading. I would keep the process between applicants and their reviewers. Being turned down is difficult enough without wondering whether your explanation got to speak for itself.",
+          "fact_check_notes": {
+            "empirical_claims": [],
+            "hypotheticals_or_predictions": [
+              "Imagine learning that software helped with a review and wondering whether it pulled out the sentence you had taken such care to write. Even knowing a human read your application may leave you sitting with the question of what shaped that reading."
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
