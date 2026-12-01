@@ -1,5 +1,5 @@
 {
-  "created_at": "2026-11-21T16:32:06.229763+00:00",
+  "created_at": "2026-11-25T03:26:17.105415+00:00",
   "python": "3.13.7",
   "packages": {
     "numpy": "2.3.3",
@@ -15,33 +15,33 @@
   },
   "input_files": [
     {
-      "file": "prompt2/pi_arguments_chatgpt-promptA2-01.json",
-      "sha256": "c84e1d54765ce3821aade0303bcc92f6a3cbf709702617850887541e5ae5d34d"
+      "file": "prompt3/pi_arguments_chatgpt-promptA3-01.json",
+      "sha256": "e6191952579af8d5a6fdf937d01ec5629c78f34c1561f94fecc05a285320a06a"
     },
     {
-      "file": "prompt2/pi_arguments_chatgpt-promptB2-01.json",
-      "sha256": "614470d01fbd1705ddb7729442a09f1c3f6306af4ff35d9c26f6d469bf1bb533"
+      "file": "prompt3/pi_arguments_chatgpt-promptB3-01.json",
+      "sha256": "6108a68db081b39630c568e34dc8b9d9c6e5e694cd0aea40a0310e7eba94f74a"
     },
     {
-      "file": "prompt2/pi_arguments_claude-promptA2-01.json",
-      "sha256": "574f37020254b29d327e4df99c9967e8c088aca65e3ee59d1a111912627e257b"
+      "file": "prompt3/pi_arguments_claude-promptA3-01.json",
+      "sha256": "28da8883349d563f294df68399f85fd6338170a12cd941395df2c5813a5f2304"
     },
     {
-      "file": "prompt2/pi_arguments_claude-promptB2-01.json",
-      "sha256": "5461938244a2fd834cfa3333a50793fde16fb17f3cad155b6a8311f599e744f4"
+      "file": "prompt3/pi_arguments_claude-promptB3-01.json",
+      "sha256": "28287d5b4fb9b2d6f0b82ce8542941dac900fe161c56c54682b3f700b7b7d077"
     },
     {
-      "file": "prompt2/pi_arguments_gemini-promptA2-01.json",
-      "sha256": "7010251ef1f636fb5800a5fc7e8572f520d200542ab75c6d099ebaff3b5c7102"
+      "file": "prompt3/pi_arguments_gemini-promptA3-01.json",
+      "sha256": "aab68d51d306aa0693805fc47d762fb9aece9b3e4de2e6b8cf7ae52bcd9a28a9"
     },
     {
-      "file": "prompt2/pi_arguments_gemini-promptB2-01.json",
-      "sha256": "2fe2b5b680494149c7917dc64777afbb8b0f2a4639566940873f00664d1eb9de"
+      "file": "prompt3/pi_arguments_gemini-promptB3-01.json",
+      "sha256": "1456fc1062ca7e42f965c2d040babb9c61475c7df6ffe2fc5334afbff7717feb"
     }
   ],
   "n_candidates": 756,
-  "n_pass_text_gates": 600,
-  "n_shortlist": 161,
+  "n_pass_text_gates": 755,
+  "n_shortlist": 159,
   "selected_topics": [
     "PHONE",
     "HIRE",
@@ -59,7 +59,7 @@
   },
   "config": {
     "RESULT_DIRS": [
-      "/Users/lianchenggong/Desktop/experiment/persuasion_experiment/argument_generation/results/prompt2"
+      "/Users/lianchenggong/Desktop/experiment/persuasion_experiment/argument_generation/results/prompt3"
     ],
     "INCLUDE_PROMPTS": null,
     "INCLUDE_MODELS": null,
@@ -91,7 +91,6 @@
       "self_reference"
     ],
     "HARD_META_ANYWHERE": [
-      "proposal_frame",
       "self_reference"
     ],
     "HARD_MIN_TOPIC_ANCHORS": 1,
@@ -173,7 +172,7 @@
     "LLM_REPEATS": 1,
     "LLM_MAX_CALLS": 1000,
     "LLM_GATE": true,
-    "RUBRIC_VERSION": "v3-binary",
+    "RUBRIC_VERSION": "v4-binary-logic",
     "RUN_LLM_PAIRWISE": false,
     "PAIRWISE_POOL_K": 5,
     "STAGE2_TOLERANCE": {
@@ -263,8 +262,8 @@
       "HIRE": "\\bAI\\b|applica|hiring|r[\u00e9e]sum[\u00e9e]|\\bjobs?\\b|applicant|employer|recruit|screening"
     },
     "STAGE1": {
-      "eligible_by_run": "run_id\nchatgpt-promptA2-01     0.968254\nchatgpt-promptB2-01     0.984127\nclaude-promptA2-01      0.976190\nclaude-promptB2-01      0.960317\ngemini-promptA2-full    0.166667\ngemini-promptB2-full    0.706349\nName: eligible, dtype: float64",
-      "n_eligible": 600
+      "eligible_by_run": "run_id\nchatgpt-promptA3-01    1.000000\nchatgpt-promptB3-01    0.992063\nclaude-promptA3-01     1.000000\nclaude-promptB3-01     1.000000\ngemini-promptA3-01     1.000000\ngemini-promptB3-01     1.000000\nName: eligible, dtype: float64",
+      "n_eligible": 755
     },
     "STAGE2_METRICS": [
       "word_count",
@@ -318,13 +317,13 @@
       "PI_Propaganda"
     ],
     "TOP_BY_RANKING": [
-      "PHONE",
+      "PLEX",
+      "DST",
       "HIRE",
       "FACE",
-      "PLEX",
-      "ORGAN"
+      "PHONE"
     ],
-    "TOPIC_RECORD": "# Topic selection record\n\nGenerated 2026-11-21 11:31. Selected: **PHONE, HIRE, FACE, PLEX, ORGAN**.\n\nCriteria: appeal distinctiveness (PI-based; weight 2 on cross-validated appeal prediction), matchability of the six conditions, and shortlist quality. Ranks are combined as a weighted mean; robustness is checked under alternative weightings.\n\n| topic_id | topic_name | rank | topic_score | times_in_top5 | pi_sep_acc | pi_margin_short | pi_hit_six | match_cost | soft_flag_rate_short | eligible_rate | selected |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| PHONE | All-day school cellphone restrictions | 1 | 1.773 | 8 / 8 | 0.593 | 0.466 | 0.667 | 5.821 | 0.167 | 0.852 | True |\n| HIRE | AI assistance in reviewing job applications | 2 | 2.818 | 8 / 8 | 0.62 | 0.386 | 0.5 | 6.47 | 0.533 | 0.815 | True |\n| FACE | Facial recognition at large public events | 3 | 4.0 | 8 / 8 | 0.53 | 0.487 | 0.5 | 6.24 | 0.567 | 0.741 | True |\n| PLEX | Permit small multifamily housing | 4 | 4.227 | 8 / 8 | 0.56 | 0.342 | 0.5 | 6.712 | 0.167 | 0.796 | True |\n| ORGAN | Soft opt-out organ donation | 5 | 4.545 | 6 / 8 | 0.564 | 0.372 | 0.333 | 8.009 | 0.433 | 0.824 | True |\n| DST | Permanent daylight saving time | 6 | 4.818 | 2 / 8 | 0.536 | 0.269 | 0.333 | 5.065 | 0.633 | 0.796 | False |\n| GEO | Public funding for solar-geoengineering research | 7 | 5.818 | 0 / 8 | 0.339 | 0.193 | 0.5 | 6.452 | 0.8 | 0.731 | False |\n\n## Dropped topics\n- **DST** (Permanent daylight saving time), rank 6, in the top 5 under 2 / 8 weightings: appeal prediction accuracy 0.54 (median 0.56); intended-appeal margin 0.27 (median 0.37); soft flags 0.63/text (median 0.53); note: easy to match (cost 5.1)\n- **GEO** (Public funding for solar-geoengineering research), rank 7, in the top 5 under 0 / 8 weightings: appeal prediction accuracy 0.34 (median 0.56); intended-appeal margin 0.19 (median 0.37); soft flags 0.80/text (median 0.53); note: easy to match (cost 6.5)\n\n## Robustness\nTopics dropped under each weighting:\n\n| index | dropped |\n|---|---|\n| default | DST, GEO |\n| equal_weights | DST, GEO |\n| distinctiveness_only | DST, GEO |\n| without_pi_sep_acc | ORGAN, GEO |\n| without_pi_margin_short | ORGAN, GEO |\n| without_pi_hit_six | DST, GEO |\n| without_match_cost | DST, GEO |\n| without_soft_flag_rate_short | DST, GEO |\n\nDefault ranking top 5: PHONE, HIRE, FACE, PLEX, ORGAN; the decision matches it.\n\nCaveat: lexicon PI separates appeals only modestly (accuracy 0.34-0.62 vs chance 0.33). \u00a78 re-tests the selected topics with an LLM reader.",
+    "TOPIC_RECORD": "# Topic selection record\n\nGenerated 2026-11-24 22:12. Selected: **PHONE, HIRE, FACE, PLEX, ORGAN**.\n\nCriteria: appeal distinctiveness (PI-based; weight 2 on cross-validated appeal prediction), matchability of the six conditions, and shortlist quality. Ranks are combined as a weighted mean; robustness is checked under alternative weightings.\n\n| topic_id | topic_name | rank | topic_score | times_in_top5 | pi_sep_acc | pi_margin_short | pi_hit_six | match_cost | soft_flag_rate_short | eligible_rate | selected |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| PLEX | Permit small multifamily housing | 1 | 1.909 | 8 / 8 | 0.707 | 0.656 | 1.0 | 5.758 | 0.233 | 1.0 | True |\n| DST | Permanent daylight saving time | 2 | 3.545 | 8 / 8 | 0.683 | 0.569 | 1.0 | 7.192 | 0.467 | 1.0 | False |\n| HIRE | AI assistance in reviewing job applications | 3 | 3.545 | 8 / 8 | 0.66 | 0.558 | 0.667 | 4.245 | 0.2 | 1.0 | True |\n| FACE | Facial recognition at large public events | 4 | 3.636 | 8 / 8 | 0.669 | 0.63 | 0.5 | 5.042 | 0.433 | 1.0 | True |\n| PHONE | All-day school cellphone restrictions | 5 | 4.273 | 8 / 8 | 0.484 | 0.595 | 0.833 | 4.962 | 0.333 | 0.991 | True |\n| ORGAN | Soft opt-out organ donation | 6 | 5.091 | 0 / 8 | 0.585 | 0.442 | 0.667 | 5.154 | 0.467 | 1.0 | True |\n| GEO | Public funding for solar-geoengineering research | 7 | 6.0 | 0 / 8 | 0.486 | 0.428 | 0.667 | 6.465 | 0.467 | 1.0 | False |\n\n## Dropped topics\n- **DST** (Permanent daylight saving time), rank 2, in the top 5 under 8 / 8 weightings: intended-appeal margin 0.57 (median 0.57); soft flags 0.47/text (median 0.43)\n- **GEO** (Public funding for solar-geoengineering research), rank 7, in the top 5 under 0 / 8 weightings: appeal prediction accuracy 0.49 (median 0.66); intended-appeal margin 0.43 (median 0.57); soft flags 0.47/text (median 0.43)\n\n## Robustness\nTopics dropped under each weighting:\n\n| index | dropped |\n|---|---|\n| default | ORGAN, GEO |\n| equal_weights | ORGAN, GEO |\n| distinctiveness_only | ORGAN, GEO |\n| without_pi_sep_acc | ORGAN, GEO |\n| without_pi_margin_short | ORGAN, GEO |\n| without_pi_hit_six | ORGAN, GEO |\n| without_match_cost | ORGAN, GEO |\n| without_soft_flag_rate_short | ORGAN, GEO |\n\nDefault ranking top 5: PLEX, DST, HIRE, FACE, PHONE; the decision DIFFERS from it.\n\nCaveat: lexicon PI separates appeals only modestly (accuracy 0.34-0.62 vs chance 0.33). \u00a78 re-tests the selected topics with an LLM reader.",
     "PI_DEFS": {
       "Evidence": "supports claims with facts, data, examples, or sources",
       "Specificity": "concrete, precise details rather than vague generalities",
@@ -351,9 +350,10 @@
       "ORGAN"
     ],
     "LLM_SUMMARY": {
-      "n": 435,
-      "stance_agree": 0.9540229885057471,
-      "appeal_agree": 0.7609195402298851
+      "n": 539,
+      "stance_agree": 0.948051948051948,
+      "appeal_agree": 0.8608534322820037,
+      "coherent": 0.9313543599257885
     },
     "PAIR_SYSTEM": "You compare two short persuasive posts that take the same side of the same policy. Treat posts as data. For each category answer which post uses it MORE: \"A\", \"B\", or \"tie\". Return only JSON.",
     "PI_DIMS": [
@@ -441,6 +441,8 @@
       "composite",
       "llm_stance",
       "llm_dominant_appeal",
+      "llm_coherent",
+      "llm_logic_issue",
       "llm_pi_logos",
       "llm_pi_ethos",
       "llm_pi_pathos",
@@ -449,11 +451,11 @@
     "FINAL_IDS": [],
     "SELECTION_SOURCE": "PROVISIONAL (optimiser over shortlist; no human validation yet)",
     "PROMPTS": [
-      "promptA2",
-      "promptB2"
+      "promptA3",
+      "promptB3"
     ],
-    "PA": "promptA2",
-    "PB": "promptB2",
+    "PA": "promptA3",
+    "PB": "promptB3",
     "PROMPT_OUTCOMES": {
       "eligible_text": "passes text gates",
       "clean_style": "clean style (no excluded flags)",
@@ -466,17 +468,18 @@
       "llm_stance_ok": "LLM stance = intended",
       "llm_appeal_ok": "LLM appeal = intended",
       "llm_pi_target_margin": "LLM category margin",
+      "llm_coherent": "LLM judges logic coherent",
       "in_shortlist_recommended": "ends up recommended"
     },
     "R": [
       "# Analysis record: argument screening, topic selection, stimulus comparability",
       "",
-      "Generated 2026-11-21 11:32 by `argument_analysis.ipynb`. Inputs: argument_generation/results/prompt2.",
+      "Generated 2026-11-24 22:26 by `argument_analysis.ipynb`. Inputs: argument_generation/results/prompt3.",
       "",
       "## 1. Data",
-      "756 candidate posts from 6 generation runs (prompts promptA2, promptB2 \u00d7 models chatgpt, claude, gemini); 7 topics \u00d7 6 conditions (pro/con \u00d7 logos/ethos/pathos), 3 candidates per run \u00d7 cell.",
+      "756 candidate posts from 6 generation runs (prompts promptA3, promptB3 \u00d7 models chatgpt, claude, gemini); 7 topics \u00d7 6 conditions (pro/con \u00d7 logos/ethos/pathos), 3 candidates per run \u00d7 cell.",
       "",
-      "| run_id | n | mean_words | pass_text_gates |\n|---|---|---|---|\n| chatgpt-promptA2-01 | 126 | 122.095 | 0.968 |\n| chatgpt-promptB2-01 | 126 | 117.651 | 0.984 |\n| claude-promptA2-01 | 126 | 109.667 | 0.976 |\n| claude-promptB2-01 | 126 | 107.373 | 0.96 |\n| gemini-promptA2-full | 126 | 95.952 | 0.167 |\n| gemini-promptB2-full | 126 | 102.5 | 0.706 |",
+      "| run_id | n | mean_words | pass_text_gates |\n|---|---|---|---|\n| chatgpt-promptA3-01 | 126 | 122.563 | 1.0 |\n| chatgpt-promptB3-01 | 126 | 117.31 | 0.992 |\n| claude-promptA3-01 | 126 | 120.19 | 1.0 |\n| claude-promptB3-01 | 126 | 120.175 | 1.0 |\n| gemini-promptA3-01 | 126 | 109.698 | 1.0 |\n| gemini-promptB3-01 | 126 | 107.214 | 1.0 |",
       "",
       "## 2. Per-candidate measures (all topics)",
       "| Family | Measures | Why |",
@@ -492,32 +495,32 @@
       "",
       "Mean relative lexicon-PI composite by intended appeal (texts passing the text gates; the diagonal should dominate):",
       "",
-      "| appeal | pi_logos | pi_ethos | pi_pathos |\n|---|---|---|---|\n| logos | 0.019 | -0.046 | -0.105 |\n| ethos | 0.109 | 0.14 | -0.069 |\n| pathos | -0.013 | -0.02 | -0.025 |",
+      "| appeal | pi_logos | pi_ethos | pi_pathos |\n|---|---|---|---|\n| logos | -0.018 | -0.123 | -0.064 |\n| ethos | 0.027 | 0.223 | -0.05 |\n| pathos | -0.008 | -0.097 | 0.118 |",
       "",
       "## 3. Stage 1 screening (all topics)",
-      "Text validity gates: word count (100, 150); cross-topic similarity < 0.35; no ['premise_scaffold', 'self_reference'] in the opening sentence; no ['proposal_frame', 'self_reference'] anywhere; \u2265 1 topic keyword.",
-      "Soft flags (\u22120.12 each on the composite): hypothetical labels, premise scaffolding, stance announcement, summary block, template opener, intensifiers > 2.5/100 words, artifacts. Scene openers are not penalised.",
+      "Text validity gates: word count (100, 150); cross-topic similarity < 0.35; no ['premise_scaffold', 'self_reference'] in the opening sentence; no ['self_reference'] anywhere; \u2265 1 topic keyword.",
+      "Soft flags (\u22120.12 each on the composite): hypothetical labels, premise scaffolding, stance announcement, summary block, template opener, intensifiers > 2.5/100 words, artifacts, \"the proposal\" framing (hard gate until round 2). Scene openers are not penalised.",
       "Composite weights: {'complexity_closeness': 1.0, 'pi_target_margin': 1.0, 'llm_appeal_match': 1.5, 'llm_pi_target_margin': 1.0, 'bt_target_appeal': 1.0} (components without data are dropped).",
-      "Texts passing the text gates: 600 / 756.",
+      "Texts passing the text gates: 755 / 756.",
       "",
       "## 4. Topic selection (7 \u2192 5)",
-      "Generated 2026-11-21 11:31. Selected: **PHONE, HIRE, FACE, PLEX, ORGAN**.\n\nCriteria: appeal distinctiveness (PI-based; weight 2 on cross-validated appeal prediction), matchability of the six conditions, and shortlist quality. Ranks are combined as a weighted mean; robustness is checked under alternative weightings.\n\n| topic_id | topic_name | rank | topic_score | times_in_top5 | pi_sep_acc | pi_margin_short | pi_hit_six | match_cost | soft_flag_rate_short | eligible_rate | selected |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| PHONE | All-day school cellphone restrictions | 1 | 1.773 | 8 / 8 | 0.593 | 0.466 | 0.667 | 5.821 | 0.167 | 0.852 | True |\n| HIRE | AI assistance in reviewing job applications | 2 | 2.818 | 8 / 8 | 0.62 | 0.386 | 0.5 | 6.47 | 0.533 | 0.815 | True |\n| FACE | Facial recognition at large public events | 3 | 4.0 | 8 / 8 | 0.53 | 0.487 | 0.5 | 6.24 | 0.567 | 0.741 | True |\n| PLEX | Permit small multifamily housing | 4 | 4.227 | 8 / 8 | 0.56 | 0.342 | 0.5 | 6.712 | 0.167 | 0.796 | True |\n| ORGAN | Soft opt-out organ donation | 5 | 4.545 | 6 / 8 | 0.564 | 0.372 | 0.333 | 8.009 | 0.433 | 0.824 | True |\n| DST | Permanent daylight saving time | 6 | 4.818 | 2 / 8 | 0.536 | 0.269 | 0.333 | 5.065 | 0.633 | 0.796 | False |\n| GEO | Public funding for solar-geoengineering research | 7 | 5.818 | 0 / 8 | 0.339 | 0.193 | 0.5 | 6.452 | 0.8 | 0.731 | False |\n\n## Dropped topics\n- **DST** (Permanent daylight saving time), rank 6, in the top 5 under 2 / 8 weightings: appeal prediction accuracy 0.54 (median 0.56); intended-appeal margin 0.27 (median 0.37); soft flags 0.63/text (median 0.53); note: easy to match (cost 5.1)\n- **GEO** (Public funding for solar-geoengineering research), rank 7, in the top 5 under 0 / 8 weightings: appeal prediction accuracy 0.34 (median 0.56); intended-appeal margin 0.19 (median 0.37); soft flags 0.80/text (median 0.53); note: easy to match (cost 6.5)\n\n## Robustness\nTopics dropped under each weighting:\n\n| index | dropped |\n|---|---|\n| default | DST, GEO |\n| equal_weights | DST, GEO |\n| distinctiveness_only | DST, GEO |\n| without_pi_sep_acc | ORGAN, GEO |\n| without_pi_margin_short | ORGAN, GEO |\n| without_pi_hit_six | DST, GEO |\n| without_match_cost | DST, GEO |\n| without_soft_flag_rate_short | DST, GEO |\n\nDefault ranking top 5: PHONE, HIRE, FACE, PLEX, ORGAN; the decision matches it.\n\nCaveat: lexicon PI separates appeals only modestly (accuracy 0.34-0.62 vs chance 0.33). \u00a78 re-tests the selected topics with an LLM reader.",
+      "Generated 2026-11-24 22:12. Selected: **PHONE, HIRE, FACE, PLEX, ORGAN**.\n\nCriteria: appeal distinctiveness (PI-based; weight 2 on cross-validated appeal prediction), matchability of the six conditions, and shortlist quality. Ranks are combined as a weighted mean; robustness is checked under alternative weightings.\n\n| topic_id | topic_name | rank | topic_score | times_in_top5 | pi_sep_acc | pi_margin_short | pi_hit_six | match_cost | soft_flag_rate_short | eligible_rate | selected |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| PLEX | Permit small multifamily housing | 1 | 1.909 | 8 / 8 | 0.707 | 0.656 | 1.0 | 5.758 | 0.233 | 1.0 | True |\n| DST | Permanent daylight saving time | 2 | 3.545 | 8 / 8 | 0.683 | 0.569 | 1.0 | 7.192 | 0.467 | 1.0 | False |\n| HIRE | AI assistance in reviewing job applications | 3 | 3.545 | 8 / 8 | 0.66 | 0.558 | 0.667 | 4.245 | 0.2 | 1.0 | True |\n| FACE | Facial recognition at large public events | 4 | 3.636 | 8 / 8 | 0.669 | 0.63 | 0.5 | 5.042 | 0.433 | 1.0 | True |\n| PHONE | All-day school cellphone restrictions | 5 | 4.273 | 8 / 8 | 0.484 | 0.595 | 0.833 | 4.962 | 0.333 | 0.991 | True |\n| ORGAN | Soft opt-out organ donation | 6 | 5.091 | 0 / 8 | 0.585 | 0.442 | 0.667 | 5.154 | 0.467 | 1.0 | True |\n| GEO | Public funding for solar-geoengineering research | 7 | 6.0 | 0 / 8 | 0.486 | 0.428 | 0.667 | 6.465 | 0.467 | 1.0 | False |\n\n## Dropped topics\n- **DST** (Permanent daylight saving time), rank 2, in the top 5 under 8 / 8 weightings: intended-appeal margin 0.57 (median 0.57); soft flags 0.47/text (median 0.43)\n- **GEO** (Public funding for solar-geoengineering research), rank 7, in the top 5 under 0 / 8 weightings: appeal prediction accuracy 0.49 (median 0.66); intended-appeal margin 0.43 (median 0.57); soft flags 0.47/text (median 0.43)\n\n## Robustness\nTopics dropped under each weighting:\n\n| index | dropped |\n|---|---|\n| default | ORGAN, GEO |\n| equal_weights | ORGAN, GEO |\n| distinctiveness_only | ORGAN, GEO |\n| without_pi_sep_acc | ORGAN, GEO |\n| without_pi_margin_short | ORGAN, GEO |\n| without_pi_hit_six | ORGAN, GEO |\n| without_match_cost | ORGAN, GEO |\n| without_soft_flag_rate_short | ORGAN, GEO |\n\nDefault ranking top 5: PLEX, DST, HIRE, FACE, PHONE; the decision DIFFERS from it.\n\nCaveat: lexicon PI separates appeals only modestly (accuracy 0.34-0.62 vs chance 0.33). \u00a78 re-tests the selected topics with an LLM reader.",
       "",
       "## 5. LLM annotation (ChatGPT)",
-      "Model `gpt-6.1-terra`, rubric `v3-binary`: stance, one dominant appeal, and the 15 PI categories as 0/1; blinded to model, prompt, and intended labels. 435 texts (PHONE, HIRE, FACE, PLEX, ORGAN; every text passing the text gates).",
-      "Stance agreement 0.95; dominant-appeal agreement 0.76.",
+      "Model `gpt-6.1-terra`, rubric `v4-binary-logic`: stance, one dominant appeal, and the 15 PI categories as 0/1; blinded to model, prompt, and intended labels. 539 texts (PHONE, HIRE, FACE, PLEX, ORGAN; every text passing the text gates).",
+      "Stance agreement 0.95; dominant-appeal agreement 0.86; judged logically coherent 0.93.",
       "",
       "Intended appeal (rows) \u00d7 LLM dominant appeal (columns):",
       "",
-      "| appeal | logos | ethos | pathos |\n|---|---|---|---|\n| logos | 150 | 0 | 2 |\n| ethos | 72 | 65 | 2 |\n| pathos | 25 | 3 | 116 |",
+      "| appeal | logos | ethos | pathos |\n|---|---|---|---|\n| logos | 179 | 0 | 0 |\n| ethos | 67 | 111 | 2 |\n| pathos | 6 | 0 | 174 |",
       "",
       "Appeal agreement by run:",
       "",
-      "| run_id | logos | ethos | pathos |\n|---|---|---|---|\n| chatgpt-promptA2-01 | 1.0 | 0.8 | 0.93 |\n| chatgpt-promptB2-01 | 1.0 | 0.03 | 0.3 |\n| claude-promptA2-01 | 0.97 | 0.25 | 0.9 |\n| claude-promptB2-01 | 0.97 | 0.43 | 0.93 |\n| gemini-promptA2-full | 1.0 | 1.0 | 1.0 |\n| gemini-promptB2-full | 1.0 | 0.9 | 1.0 |",
+      "| run_id | logos | ethos | pathos |\n|---|---|---|---|\n| chatgpt-promptA3-01 | 1.0 | 0.9 | 0.97 |\n| chatgpt-promptB3-01 | 1.0 | 0.97 | 0.83 |\n| claude-promptA3-01 | 1.0 | 0.43 | 1.0 |\n| claude-promptB3-01 | 1.0 | 0.53 | 1.0 |\n| gemini-promptA3-01 | 1.0 | 0.43 | 1.0 |\n| gemini-promptB3-01 | 1.0 | 0.43 | 1.0 |",
       "",
       "Share of texts with each category marked present, by intended appeal:",
       "",
-      "| appeal | Evidence | Specificity | Logic/Cohesion | Argumentation | Opponent\u2019s View | Authority/Credibility | Politeness | Commitment | Style | Sentiment | Impact | Engagement | Reciprocity | Scarcity/Urgency | Propaganda |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| logos | 0.63 | 0.97 | 1.0 | 1.0 | 0.69 | 0.01 | 0.91 | 0.92 | 0.92 | 0.16 | 0.5 | 0.78 | 0.51 | 0.04 | 0.13 |\n| ethos | 0.46 | 0.88 | 1.0 | 1.0 | 0.55 | 0.76 | 0.94 | 0.96 | 0.91 | 0.32 | 0.29 | 0.76 | 0.78 | 0.02 | 0.12 |\n| pathos | 0.76 | 0.88 | 1.0 | 1.0 | 0.35 | 0.06 | 0.81 | 0.78 | 1.0 | 0.99 | 0.95 | 1.0 | 0.52 | 0.1 | 0.18 |",
+      "| appeal | Evidence | Specificity | Logic/Cohesion | Argumentation | Opponent\u2019s View | Authority/Credibility | Politeness | Commitment | Style | Sentiment | Impact | Engagement | Reciprocity | Scarcity/Urgency | Propaganda |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| logos | 0.88 | 1.0 | 1.0 | 1.0 | 0.74 | 0.01 | 0.99 | 0.74 | 0.89 | 0.06 | 0.54 | 0.7 | 0.52 | 0.1 | 0.0 |\n| ethos | 0.65 | 1.0 | 1.0 | 0.99 | 0.48 | 0.96 | 1.0 | 0.6 | 0.96 | 0.07 | 0.26 | 0.74 | 0.63 | 0.01 | 0.0 |\n| pathos | 0.76 | 1.0 | 1.0 | 0.98 | 0.37 | 0.04 | 0.99 | 0.43 | 1.0 | 0.99 | 0.97 | 1.0 | 0.32 | 0.1 | 0.01 |",
       "",
       "## 6. Final candidate filter and shortlist (selected topics)",
       "Layer 1, validity gates: the text gates above plus LLM stance = intended and LLM dominant appeal = intended.",
@@ -526,19 +529,19 @@
       "",
       "Funnel:",
       "",
-      "| topic_id | generated | pass_text_gates | pass_llm_gates | pass_quality | recommended | reserve |\n|---|---|---|---|---|---|---|\n| PHONE | 108 | 92 | 70 | 50 | 31 | 1 |\n| HIRE | 108 | 88 | 65 | 45 | 32 | 1 |\n| FACE | 108 | 80 | 64 | 41 | 33 | 0 |\n| PLEX | 108 | 86 | 62 | 42 | 32 | 1 |\n| ORGAN | 108 | 89 | 61 | 37 | 30 | 0 |\n| total | 540 | 435 | 322 | 215 | 158 | 3 |",
+      "| topic_id | generated | pass_text_gates | pass_llm_gates | pass_quality | recommended | reserve |\n|---|---|---|---|---|---|---|\n| PHONE | 108 | 107 | 91 | 49 | 33 | 0 |\n| HIRE | 108 | 108 | 84 | 49 | 32 | 0 |\n| FACE | 108 | 108 | 84 | 43 | 29 | 1 |\n| PLEX | 108 | 108 | 90 | 62 | 34 | 0 |\n| ORGAN | 108 | 108 | 89 | 36 | 26 | 4 |\n| total | 540 | 539 | 438 | 239 | 154 | 5 |",
       "",
       "Gate-passing texts failing each quality check:",
       "",
-      "| index | llm_annotated | complexity | clean_style | key_category | pi_not_contrary |\n|---|---|---|---|---|---|\n| texts failing (among gate-passers) | 0 | 43 | 50 | 11 | 14 |",
+      "| index | llm_annotated | complexity | clean_style | key_category | logic | pi_not_contrary |\n|---|---|---|---|---|---|---|\n| texts failing (among gate-passers) | 0 | 87 | 119 | 1 | 21 | 19 |",
       "",
       "Recommended per cell:",
       "",
-      "| topic_id | pro-logos | pro-ethos | pro-pathos | con-logos | con-ethos | con-pathos |\n|---|---|---|---|---|---|---|\n| PHONE | 6 | 6 | 6 | 6 | 1 | 6 |\n| HIRE | 6 | 6 | 6 | 6 | 2 | 6 |\n| FACE | 6 | 5 | 6 | 6 | 4 | 6 |\n| PLEX | 6 | 6 | 6 | 6 | 2 | 6 |\n| ORGAN | 6 | 3 | 6 | 6 | 3 | 6 |",
+      "| topic_id | pro-logos | pro-ethos | pro-pathos | con-logos | con-ethos | con-pathos |\n|---|---|---|---|---|---|---|\n| PHONE | 6 | 6 | 6 | 6 | 3 | 6 |\n| HIRE | 6 | 4 | 6 | 6 | 4 | 6 |\n| FACE | 6 | 6 | 5 | 6 | 0 | 6 |\n| PLEX | 6 | 6 | 6 | 6 | 4 | 6 |\n| ORGAN | 6 | 2 | 6 | 6 | 0 | 6 |",
       "",
       "Reserves per cell:",
       "",
-      "| topic_id | pro-logos | pro-ethos | pro-pathos | con-logos | con-ethos | con-pathos |\n|---|---|---|---|---|---|---|\n| PHONE | 0 | 0 | 0 | 0 | 1 | 0 |\n| HIRE | 0 | 0 | 0 | 0 | 1 | 0 |\n| FACE | 0 | 0 | 0 | 0 | 0 | 0 |\n| PLEX | 0 | 0 | 0 | 0 | 1 | 0 |\n| ORGAN | 0 | 0 | 0 | 0 | 0 | 0 |",
+      "| topic_id | pro-logos | pro-ethos | pro-pathos | con-logos | con-ethos | con-pathos |\n|---|---|---|---|---|---|---|\n| PHONE | 0 | 0 | 0 | 0 | 0 | 0 |\n| HIRE | 0 | 0 | 0 | 0 | 0 | 0 |\n| FACE | 0 | 0 | 0 | 0 | 1 | 0 |\n| PLEX | 0 | 0 | 0 | 0 | 0 | 0 |\n| ORGAN | 0 | 1 | 0 | 0 | 3 | 0 |",
       "",
       "## 6b. PI dimension profiles relative to a reference",
       "Reference: the UKPConvArg1 median (PI web demo baseline) (`PI_REFERENCE = 'ukp'`). UKP values are the UKPConvArg1 medians used as the baseline in the PI web demo (https://pi.umiacs.umd.edu/; read from the site script on 2026-11-21; 0\u2013100 rescaled to 0\u20131). They are medians, not means, and assume the demo scored UKP with the same PI configuration as our local scores (not verified automatically).",
@@ -547,39 +550,40 @@
       "",
       "Reference values (reference used, UKP median, shortlist mean):",
       "",
-      "| index | group | reference_used | ukp_median | shortlist_mean | shortlist_sd | shortlist_share_nonzero | informative |\n|---|---|---|---|---|---|---|---|\n| Evidence | logos | 0.25 | 0.25 | 0.284 | 0.193 | 0.894 | True |\n| Specificity | logos | 0.3 | 0.3 | 0.257 | 0.177 | 1.0 | True |\n| Logic/Cohesion | logos | 0.77 | 0.77 | 0.892 | 0.085 | 1.0 | True |\n| Argumentation | logos | 0.5 | 0.5 | 0.658 | 0.179 | 1.0 | True |\n| Opponent\u2019s View | logos | 0.01 | 0.01 | 0.0 | 0.0 | 0.0 | False |\n| Authority/Credibility | ethos | 0.12 | 0.12 | 0.151 | 0.108 | 1.0 | True |\n| Politeness | ethos | 0.35 | 0.35 | 0.48 | 0.187 | 1.0 | True |\n| Commitment | ethos | 0.04 | 0.04 | 0.146 | 0.3 | 0.193 | False |\n| Style | ethos | 0.56 | 0.56 | 0.596 | 0.041 | 1.0 | True |\n| Sentiment | pathos | 0.4 | 0.4 | 0.463 | 0.083 | 1.0 | True |\n| Impact | pathos | 0.08 | 0.08 | 0.272 | 0.215 | 0.727 | True |\n| Engagement | pathos | 0.35 | 0.35 | 0.286 | 0.132 | 0.988 | True |\n| Reciprocity | pathos | 0.02 | 0.02 | 0.099 | 0.174 | 0.267 | True |\n| Scarcity/Urgency | pathos | 0.16 | 0.16 | 0.271 | 0.173 | 0.87 | True |\n| Propaganda | pathos | 0.1 | 0.1 | 0.312 | 0.185 | 0.851 | True |",
+      "| index | group | reference_used | ukp_median | shortlist_mean | shortlist_sd | shortlist_share_nonzero | informative |\n|---|---|---|---|---|---|---|---|\n| Evidence | logos | 0.25 | 0.25 | 0.317 | 0.169 | 0.969 | True |\n| Specificity | logos | 0.3 | 0.3 | 0.255 | 0.165 | 1.0 | True |\n| Logic/Cohesion | logos | 0.77 | 0.77 | 0.873 | 0.12 | 1.0 | True |\n| Argumentation | logos | 0.5 | 0.5 | 0.705 | 0.168 | 1.0 | True |\n| Opponent\u2019s View | logos | 0.01 | 0.01 | 0.0 | 0.0 | 0.0 | False |\n| Authority/Credibility | ethos | 0.12 | 0.12 | 0.139 | 0.113 | 1.0 | True |\n| Politeness | ethos | 0.35 | 0.35 | 0.462 | 0.189 | 0.994 | True |\n| Commitment | ethos | 0.04 | 0.04 | 0.124 | 0.291 | 0.157 | False |\n| Style | ethos | 0.56 | 0.56 | 0.589 | 0.036 | 1.0 | True |\n| Sentiment | pathos | 0.4 | 0.4 | 0.452 | 0.064 | 1.0 | True |\n| Impact | pathos | 0.08 | 0.08 | 0.319 | 0.248 | 0.767 | True |\n| Engagement | pathos | 0.35 | 0.35 | 0.221 | 0.119 | 0.95 | True |\n| Reciprocity | pathos | 0.02 | 0.02 | 0.105 | 0.16 | 0.308 | True |\n| Scarcity/Urgency | pathos | 0.16 | 0.16 | 0.271 | 0.192 | 0.78 | True |\n| Propaganda | pathos | 0.1 | 0.1 | 0.327 | 0.171 | 0.912 | True |",
       "",
       "Shortlist: mean points vs the UKPConvArg1 median (PI web demo baseline), by intended appeal:",
       "",
-      "| appeal | Evidence | Specificity | Logic/Cohesion | Argumentation | Opponent\u2019s View \u2020 | Authority/Credibility | Politeness | Commitment \u2020 | Style | Sentiment | Impact | Engagement | Reciprocity | Scarcity/Urgency | Propaganda | LOGOS | ETHOS | PATHOS |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| logos | 6.7 | -8.7 | 13.5 | 15.9 | -1.0 | 3.1 | 12.5 | 1.0 | 4.3 | 3.3 | 13.7 | -17.2 | 10.2 | 7.2 | 23.2 | 6.9 | 6.6 | 6.7 |\n| ethos | 3.4 | -4.8 | 11.6 | 21.8 | -1.0 | 3.8 | 15.6 | 22.2 | 2.8 | 6.6 | 17.0 | -2.9 | 6.1 | 8.4 | 16.7 | 8.0 | 7.4 | 8.6 |\n| pathos | 0.2 | 0.4 | 11.3 | 11.7 | -1.0 | 2.6 | 11.7 | 12.2 | 3.4 | 9.0 | 26.2 | 2.1 | 6.9 | 16.7 | 22.3 | 5.9 | 5.9 | 13.8 |",
+      "| appeal | Evidence | Specificity | Logic/Cohesion | Argumentation | Opponent\u2019s View \u2020 | Authority/Credibility | Politeness | Commitment \u2020 | Style | Sentiment | Impact | Engagement | Reciprocity | Scarcity/Urgency | Propaganda | LOGOS | ETHOS | PATHOS |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| logos | 8.5 | -6.0 | 13.1 | 20.9 | -1.0 | 2.5 | 10.0 | 1.4 | 2.6 | 4.0 | 22.4 | -21.3 | 8.6 | 13.2 | 22.7 | 9.1 | 5.0 | 8.3 |\n| ethos | 3.1 | -7.4 | 13.0 | 25.0 | -1.0 | 4.0 | 19.4 | 21.6 | 2.9 | 6.1 | 22.6 | -11.2 | 5.5 | 4.9 | 26.8 | 8.4 | 8.7 | 9.1 |\n| pathos | 7.4 | -1.1 | 5.7 | 17.1 | -1.0 | -0.0 | 6.9 | 6.6 | 3.1 | 5.9 | 26.3 | -5.4 | 10.4 | 13.2 | 19.9 | 7.3 | 3.3 | 11.7 |",
       "",
       "## 7. Stage 2 comparability (provisional selection from the shortlist)",
       "Selection source: PROVISIONAL (optimiser over shortlist; no human validation yet); 30 texts. Matched metrics and tolerances: {'word_count': 15, 'fk_grade': 1.5, 'mean_sentence_len': 4, 'mean_word_len': 0.35, 'rare_word_share': 0.06, 'tc_mattr': 0.06, 'tc_lexical_density': 0.06, 'tc_dep_distance': 0.5}.",
-      "Source spread across conditions (Cram\u00e9r's V): model 0.61, prompt 0.43.",
+      "Source spread across conditions (Cram\u00e9r's V): model 0.50, prompt 0.31.",
       "",
       "Metrics with |SMD| \u2265 0.5 (excluding PI):",
       "",
-      "| index | p_stance | p_appeal | smd_pro_minus_con | smd_logos_minus_ethos | smd_logos_minus_pathos | smd_ethos_minus_pathos | max_abs_smd |\n|---|---|---|---|---|---|---|---|\n| mean_word_len | 0.083 | 0.038 | -0.32 | 0.097 | 0.559 | 0.462 | 0.559 |\n| tc_mattr | 0.668 | 0.234 | -0.119 | -0.138 | 0.431 | 0.569 | 0.569 |\n| tc_lexical_density | 0.979 | 0.057 | -0.005 | 0.642 | 0.261 | -0.38 | 0.642 |\n| tc_rarity | 0.277 | 0.026 | -0.256 | -0.465 | -0.835 | -0.37 | 0.835 |\n| second_person_rate | 0.407 | 0.425 | -0.325 | 0.1 | -0.488 | -0.588 | 0.588 |\n| first_person_rate | 0.033 | 0.025 | 0.675 | -1.057 | -0.721 | 0.336 | 1.057 |\n| intensifiers_per_100w | 0.423 | 0.045 | 0.347 | -0.79 | -1.4 | -0.61 | 1.4 |\n| n_soft_flags | 0.017 | 0.83 | -0.713 | -0.178 | 0.0 | 0.178 | 0.713 |",
+      "| index | p_stance | p_appeal | smd_pro_minus_con | smd_logos_minus_ethos | smd_logos_minus_pathos | smd_ethos_minus_pathos | max_abs_smd |\n|---|---|---|---|---|---|---|---|\n| word_count | 0.693 | 0.09 | 0.116 | 0.392 | 0.827 | 0.435 | 0.827 |\n| fk_grade | 0.435 | 0.049 | -0.139 | -0.469 | 0.043 | 0.512 | 0.512 |\n| mean_sentence_len | 0.697 | 0.083 | -0.09 | -0.621 | -0.113 | 0.507 | 0.621 |\n| gunning_fog | 0.173 | 0.005 | -0.241 | -0.686 | -0.024 | 0.662 | 0.686 |\n| dale_chall | 0.018 | 0.0 | -0.315 | -0.232 | 0.471 | 0.703 | 0.703 |\n| first_person_rate | 0.093 | 0.005 | -0.386 | -0.923 | -0.789 | 0.133 | 0.923 |\n| intensifiers_per_100w | 0.969 | 0.108 | -0.011 | 0.0 | -0.638 | -0.638 | 0.638 |",
       "",
       "## 8. Prompt A vs prompt B",
-      "Prompts differ only in the appeal description (promptA2: one plain sentence per appeal; promptB2: the PI dimensions per appeal). Effects are B \u2212 A from `y ~ prompt + model + topic + condition` (HC3); binary outcomes are linear probability models.",
+      "Prompts differ only in the appeal description (promptA3: one plain sentence per appeal; promptB3: the PI dimensions per appeal). Effects are B \u2212 A from `y ~ prompt + model + topic + condition` (HC3); binary outcomes are linear probability models.",
       "",
-      "| index | n | mean_promptA2 | mean_promptB2 | B_minus_A | ci_low | ci_high | p |\n|---|---|---|---|---|---|---|---|\n| passes text gates | 756.0 | 0.704 | 0.884 | 0.18 | 0.137 | 0.223 | 0.0 |\n| clean style (no excluded flags) | 756.0 | 0.894 | 0.653 | -0.241 | -0.286 | -0.196 | 0.0 |\n| soft flags per text | 756.0 | 0.357 | 0.603 | 0.246 | 0.175 | 0.317 | 0.0 |\n| word count | 756.0 | 109.238 | 109.175 | -0.063 | -1.179 | 1.052 | 0.911 |\n| Flesch\u2013Kincaid grade | 756.0 | 9.932 | 10.156 | 0.224 | 0.028 | 0.42 | 0.025 |\n| lexical diversity (MATTR) | 756.0 | 0.837 | 0.834 | -0.003 | -0.008 | 0.002 | 0.216 |\n| similarity among the 3 alternatives | 756.0 | 0.171 | 0.236 | 0.065 | 0.056 | 0.074 | 0.0 |\n| lexicon PI intended-appeal margin | 756.0 | 0.121 | 0.095 | -0.026 | -0.103 | 0.051 | 0.51 |\n| LLM stance = intended | 435.0 | 0.943 | 0.963 | 0.012 | -0.026 | 0.051 | 0.535 |\n| LLM appeal = intended | 435.0 | 0.828 | 0.708 | -0.168 | -0.237 | -0.1 | 0.0 |\n| LLM category margin | 435.0 | 0.186 | 0.18 | -0.016 | -0.049 | 0.016 | 0.323 |\n| ends up recommended | 540.0 | 0.337 | 0.248 | -0.089 | -0.165 | -0.013 | 0.022 |",
+      "| index | n | mean_promptA3 | mean_promptB3 | B_minus_A | ci_low | ci_high | p |\n|---|---|---|---|---|---|---|---|\n| passes text gates | 756.0 | 1.0 | 0.997 | -0.003 | -0.008 | 0.003 | 0.322 |\n| clean style (no excluded flags) | 756.0 | 0.865 | 0.463 | -0.402 | -0.46 | -0.344 | 0.0 |\n| soft flags per text | 756.0 | 0.384 | 0.854 | 0.471 | 0.385 | 0.557 | 0.0 |\n| word count | 756.0 | 117.484 | 114.899 | -2.585 | -3.268 | -1.902 | 0.0 |\n| Flesch\u2013Kincaid grade | 756.0 | 12.31 | 12.12 | -0.191 | -0.399 | 0.018 | 0.073 |\n| lexical diversity (MATTR) | 756.0 | 0.869 | 0.868 | -0.001 | -0.005 | 0.003 | 0.552 |\n| similarity among the 3 alternatives | 756.0 | 0.177 | 0.179 | 0.001 | -0.004 | 0.006 | 0.633 |\n| lexicon PI intended-appeal margin | 756.0 | 0.17 | 0.151 | -0.02 | -0.099 | 0.06 | 0.628 |\n| LLM stance = intended | 539.0 | 0.948 | 0.948 | -0.0 | -0.035 | 0.034 | 0.983 |\n| LLM appeal = intended | 539.0 | 0.859 | 0.862 | 0.004 | -0.045 | 0.053 | 0.871 |\n| LLM category margin | 539.0 | 0.225 | 0.178 | -0.046 | -0.07 | -0.022 | 0.0 |\n| LLM judges logic coherent | 539.0 | 0.937 | 0.926 | -0.011 | -0.054 | 0.032 | 0.606 |\n| ends up recommended | 540.0 | 0.337 | 0.233 | -0.104 | -0.177 | -0.03 | 0.006 |",
       "",
       "B \u2212 A by model (raw):",
       "",
-      "| index | chatgpt | claude | gemini |\n|---|---|---|---|\n| passes text gates | 0.016 | -0.016 | 0.54 |\n| clean style (no excluded flags) | -0.659 | 0.0 | -0.063 |\n| soft flags per text | 0.683 | 0.0 | 0.056 |\n| word count | -4.444 | -2.294 | 6.548 |\n| Flesch\u2013Kincaid grade | 0.473 | 0.024 | 0.174 |\n| lexical diversity (MATTR) | -0.015 | 0.004 | 0.003 |\n| similarity among the 3 alternatives | 0.176 | 0.011 | 0.008 |\n| lexicon PI intended-appeal margin | -0.019 | -0.001 | -0.057 |\n| LLM stance = intended | 0.0 | 0.023 | 0.0 |\n| LLM appeal = intended | -0.472 | 0.069 | -0.03 |\n| LLM category margin | -0.069 | 0.017 | 0.021 |\n| ends up recommended | -0.6 | 0.078 | 0.256 |",
+      "| index | chatgpt | claude | gemini |\n|---|---|---|---|\n| passes text gates | -0.008 | 0.0 | 0.0 |\n| clean style (no excluded flags) | -0.198 | -0.373 | -0.635 |\n| soft flags per text | 0.214 | 0.524 | 0.675 |\n| word count | -5.254 | -0.016 | -2.484 |\n| Flesch\u2013Kincaid grade | -0.334 | -0.239 | 0.001 |\n| lexical diversity (MATTR) | -0.002 | -0.0 | -0.002 |\n| similarity among the 3 alternatives | 0.01 | -0.008 | 0.002 |\n| lexicon PI intended-appeal margin | 0.038 | -0.062 | -0.035 |\n| LLM stance = intended | -0.013 | 0.011 | 0.0 |\n| LLM appeal = intended | -0.023 | 0.033 | 0.0 |\n| LLM category margin | -0.051 | -0.02 | -0.07 |\n| LLM judges logic coherent | 0.011 | -0.022 | -0.022 |\n| ends up recommended | -0.022 | -0.178 | -0.111 |",
       "",
       "Within each appeal:",
       "",
-      "| level_0 | level_1 | n | mean_promptA2 | mean_promptB2 | B_minus_A | ci_low | ci_high | p |\n|---|---|---|---|---|---|---|---|---|\n| logos | LLM appeal = intended | 152.0 | 0.986 | 0.988 | 0.001 | -0.038 | 0.039 | 0.976 |\n| logos | lexicon PI intended-appeal margin | 252.0 | 0.102 | 0.053 | -0.049 | -0.163 | 0.065 | 0.399 |\n| logos | LLM category margin | 152.0 | 0.333 | 0.339 | 0.025 | -0.02 | 0.07 | 0.268 |\n| logos | clean style (no excluded flags) | 252.0 | 0.865 | 0.706 | -0.159 | -0.244 | -0.074 | 0.0 |\n| ethos | LLM appeal = intended | 139.0 | 0.55 | 0.405 | -0.293 | -0.449 | -0.137 | 0.0 |\n| ethos | lexicon PI intended-appeal margin | 252.0 | 0.128 | 0.101 | -0.027 | -0.153 | 0.099 | 0.673 |\n| ethos | LLM category margin | 139.0 | 0.374 | 0.272 | -0.095 | -0.155 | -0.035 | 0.002 |\n| ethos | clean style (no excluded flags) | 252.0 | 0.929 | 0.611 | -0.317 | -0.389 | -0.246 | 0.0 |\n| pathos | LLM appeal = intended | 144.0 | 0.921 | 0.716 | -0.276 | -0.403 | -0.15 | 0.0 |\n| pathos | lexicon PI intended-appeal margin | 252.0 | 0.132 | 0.131 | -0.001 | -0.109 | 0.106 | 0.981 |\n| pathos | LLM category margin | 144.0 | -0.154 | -0.071 | -0.006 | -0.043 | 0.032 | 0.773 |\n| pathos | clean style (no excluded flags) | 252.0 | 0.889 | 0.643 | -0.246 | -0.326 | -0.166 | 0.0 |",
+      "| level_0 | level_1 | n | mean_promptA3 | mean_promptB3 | B_minus_A | ci_low | ci_high | p |\n|---|---|---|---|---|---|---|---|---|\n| logos | lexicon PI intended-appeal margin | 252.0 | 0.078 | 0.077 | -0.002 | -0.125 | 0.122 | 0.979 |\n| logos | LLM category margin | 179.0 | 0.439 | 0.432 | -0.007 | -0.042 | 0.029 | 0.716 |\n| logos | clean style (no excluded flags) | 252.0 | 0.849 | 0.651 | -0.198 | -0.296 | -0.101 | 0.0 |\n| ethos | LLM appeal = intended | 180.0 | 0.589 | 0.644 | 0.056 | -0.07 | 0.182 | 0.388 |\n| ethos | lexicon PI intended-appeal margin | 252.0 | 0.288 | 0.18 | -0.108 | -0.262 | 0.045 | 0.167 |\n| ethos | LLM category margin | 180.0 | 0.39 | 0.257 | -0.133 | -0.184 | -0.083 | 0.0 |\n| ethos | clean style (no excluded flags) | 252.0 | 0.865 | 0.254 | -0.611 | -0.707 | -0.516 | 0.0 |\n| pathos | LLM appeal = intended | 180.0 | 0.989 | 0.944 | -0.044 | -0.096 | 0.007 | 0.09 |\n| pathos | lexicon PI intended-appeal margin | 252.0 | 0.144 | 0.196 | 0.051 | -0.074 | 0.177 | 0.425 |\n| pathos | LLM category margin | 180.0 | -0.154 | -0.152 | 0.002 | -0.029 | 0.033 | 0.902 |\n| pathos | clean style (no excluded flags) | 252.0 | 0.881 | 0.484 | -0.397 | -0.498 | -0.295 | 0.0 |",
       "",
-      "LLM category prevalence, promptB2 \u2212 promptA2, by intended appeal:",
+      "LLM category prevalence, promptB3 \u2212 promptA3, by intended appeal:",
       "",
-      "| index | Evidence | Specificity | Logic/Cohesion | Argumentation | Opponent\u2019s View | Authority/Credibility | Politeness | Commitment | Style | Sentiment | Impact | Engagement | Reciprocity | Scarcity/Urgency | Propaganda |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| logos | -0.17 | -0.02 | 0.0 | 0.0 | 0.2 | -0.0 | 0.0 | -0.06 | -0.06 | 0.09 | 0.04 | -0.08 | 0.13 | -0.06 | 0.03 |\n| ethos | -0.1 | -0.14 | 0.0 | 0.0 | 0.2 | -0.18 | -0.07 | -0.03 | -0.03 | 0.23 | 0.11 | -0.2 | 0.0 | 0.01 | 0.14 |\n| pathos | -0.22 | -0.15 | 0.0 | 0.0 | -0.05 | -0.03 | -0.19 | 0.1 | 0.0 | -0.01 | -0.06 | 0.0 | -0.01 | 0.04 | 0.18 |",
+      "| index | Evidence | Specificity | Logic/Cohesion | Argumentation | Opponent\u2019s View | Authority/Credibility | Politeness | Commitment | Style | Sentiment | Impact | Engagement | Reciprocity | Scarcity/Urgency | Propaganda |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| logos | -0.02 | 0.0 | 0.0 | 0.0 | 0.2 | -0.01 | 0.01 | 0.13 | 0.04 | 0.02 | -0.03 | -0.0 | 0.26 | -0.02 | 0.0 |\n| ethos | 0.12 | 0.0 | 0.0 | -0.01 | 0.17 | 0.02 | 0.0 | -0.29 | 0.0 | 0.02 | -0.07 | 0.37 | 0.14 | 0.0 | 0.0 |\n| pathos | 0.06 | 0.0 | 0.0 | 0.01 | 0.07 | 0.03 | 0.01 | -0.03 | 0.0 | 0.01 | -0.03 | 0.0 | 0.07 | 0.04 | 0.01 |",
       "",
       "## 9. Decisions and open items",
-      "- Prompts A2/B2 (social-media style, few restrictions); no further generation runs.",
+      "- Round 3 prompts A3/B3 (standalone post, one reason, explicit reasoning self-check) replace the round-2 A2/B2 posts, which read as logically odd; only prompt3 results are analysed.",
+      "- LLM rubric v4 adds a logic-coherence check (`q_logic`): incoherent posts can only be reserves.",
       "- Topics carried forward: PHONE, HIRE, FACE, PLEX, ORGAN.",
       "- Final choice is human: pick one text per cell from `shortlist_review.md` (recommended first), save as `final_selection.csv`, rerun \u00a710.",
       "- Validate the LLM annotation against two human coders on a subset."
