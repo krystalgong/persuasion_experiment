@@ -1,7 +1,0 @@
-topic_id,generated,pass_text_gates,pass_llm_gates,pass_quality,recommended,reserve
-PHONE,108,107,91,49,33,0
-HIRE,108,108,84,49,32,0
-FACE,108,108,84,43,29,1
-PLEX,108,108,90,62,34,0
-ORGAN,108,108,89,36,26,4
-total,540,539,438,239,154,5

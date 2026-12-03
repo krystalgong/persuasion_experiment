@@ -13,4 +13,5 @@ spacy>=3.7
 wordfreq>=3.0
 persuasion-index>=0.3.0rc1,<0.4
 ipykernel>=6.0
-# Optional LLM judge (off by default): openai>=1.0  anthropic>=0.40
+openai>=1.0                 # ChatGPT judge (key in the git-ignored .env)
+reportlab>=4.0              # PDF report (final_argument_analysis.ipynb, section 8)
