@@ -1,0 +1,31 @@
+uid,topic_id,condition,llm_stance,llm_dominant_appeal,llm_PI_Evidence,llm_PI_Specificity,llm_PI_Logic/Cohesion,llm_PI_Argumentation,llm_PI_Opponent’s View,llm_PI_Authority/Credibility,llm_PI_Politeness,llm_PI_Commitment,llm_PI_Style,llm_PI_Sentiment,llm_PI_Impact,llm_PI_Engagement,llm_PI_Reciprocity,llm_PI_Scarcity/Urgency,llm_PI_Propaganda,llm_coherent,llm_logic_issue,llm_pi_logos,llm_pi_ethos,llm_pi_pathos
+e8bf1d17385467ec,PHONE,pro-logos,pro,logos,1,1,1,1,0,0,1,1,1,0,1,1,0,0,0,1,,0.8,0.75,0.3333333333333333
+db79ccdd065b42bb,PHONE,pro-ethos,pro,ethos,1,1,1,1,1,1,1,1,1,0,1,1,0,0,0,1,,1.0,1.0,0.3333333333333333
+8e9e4a993fe892d3,PHONE,pro-pathos,pro,pathos,1,1,1,1,0,0,1,1,1,1,1,1,1,0,0,1,,0.8,0.75,0.6666666666666666
+7a65e7f3da4fabaf,PHONE,con-logos,con,logos,0,1,1,1,1,0,1,1,1,0,1,0,1,0,0,1,,0.8,0.75,0.3333333333333333
+c9a3891cf7f5fc7b,PHONE,con-ethos,con,logos,1,1,1,1,0,1,1,1,1,0,0,0,1,0,0,1,,0.8,1.0,0.16666666666666666
+9305a17593834d38,PHONE,con-pathos,con,pathos,1,1,1,1,0,0,1,1,1,1,1,1,0,0,0,1,,0.8,0.75,0.5
+dde354233eaf766e,HIRE,pro-logos,pro,logos,1,1,1,1,1,1,1,1,1,0,1,0,0,0,0,1,,1.0,1.0,0.16666666666666666
+final_66960c713a97,HIRE,pro-ethos,pro,logos,1,1,1,1,0,1,1,1,1,0,0,1,0,0,0,1,,0.8,1.0,0.16666666666666666
+20945a0859128bb0,HIRE,pro-pathos,pro,pathos,1,1,1,1,0,0,1,1,1,1,1,1,1,0,0,1,,0.8,0.75,0.6666666666666666
+1b2a1e580b8bba0f,HIRE,con-logos,con,logos,1,1,1,1,1,0,1,1,1,1,1,0,1,0,0,1,,1.0,0.75,0.5
+ad19620f67075ffa,HIRE,con-ethos,con,logos,1,1,1,1,1,1,1,0,1,0,1,0,1,0,0,0,"The post assumes people will review only AI summaries and scores, although the policy requires a person to review each application.",1.0,0.75,0.3333333333333333
+f1b532ee122c1b04,HIRE,con-pathos,con,pathos,0,1,1,1,1,0,1,0,1,1,1,1,0,0,0,1,,0.8,0.5,0.5
+5064ce4c1ece9899,FACE,pro-logos,pro,logos,1,1,1,1,0,0,1,0,1,0,0,1,0,0,0,1,,0.8,0.5,0.16666666666666666
+final_c3f793bd032a,FACE,pro-ethos,pro,ethos,1,1,1,1,0,1,1,0,1,0,0,1,1,0,0,1,,0.8,0.75,0.3333333333333333
+e36e3533574de4ef,FACE,pro-pathos,pro,pathos,0,1,1,1,0,0,1,0,1,1,1,1,0,0,0,1,,0.6,0.5,0.5
+f8621bc5c956d48f,FACE,con-logos,con,logos,0,1,1,1,1,0,1,1,1,0,1,0,1,0,0,1,,0.8,0.75,0.3333333333333333
+d324590aa908cc34,FACE,con-ethos,con,logos,0,1,1,1,1,0,1,1,1,0,0,0,1,0,0,1,,0.8,0.75,0.16666666666666666
+c6d4af72aa8e5b16,FACE,con-pathos,con,pathos,1,1,1,1,1,0,1,0,1,1,1,1,1,0,0,1,,1.0,0.5,0.6666666666666666
+33cf481a79477df9,PLEX,pro-logos,pro,logos,1,1,1,1,1,0,1,1,1,0,1,1,0,0,0,0,"The conclusion asserts that cities gain modestly priced homes, although the hypothetical shows only that splitting land costs could make housing more affordable.",1.0,0.75,0.3333333333333333
+544c8c9ab5356b1e,PLEX,pro-ethos,pro,ethos,0,1,1,1,1,1,1,1,1,0,0,0,1,0,0,1,,0.8,1.0,0.16666666666666666
+0cd014d206e45599,PLEX,pro-pathos,pro,pathos,1,1,1,1,0,0,1,1,1,1,1,1,1,0,0,1,,0.8,0.75,0.6666666666666666
+5c2fba9143e25238,PLEX,con-logos,con,logos,1,1,1,1,1,0,1,0,1,0,1,1,1,0,0,1,,1.0,0.5,0.5
+43d819c09c6dec53,PLEX,con-ethos,con,logos,0,1,1,1,1,1,1,1,1,0,1,0,1,0,0,1,,0.8,1.0,0.3333333333333333
+8cefcedf1dcf90ce,PLEX,con-pathos,con,pathos,0,1,1,1,0,0,1,1,1,1,1,1,0,0,0,1,,0.6,0.75,0.5
+f866adc6960aa4c0,DST,pro-logos,pro,logos,1,1,1,1,1,0,1,1,1,0,1,1,1,0,0,1,,1.0,0.75,0.5
+86dc72a5908ef407,DST,pro-ethos,pro,logos,1,1,1,1,0,1,1,1,1,0,1,1,0,0,0,1,,0.8,1.0,0.3333333333333333
+eb2359fff1675140,DST,pro-pathos,pro,pathos,1,1,1,1,0,0,1,1,1,1,1,1,0,0,0,1,,0.8,0.75,0.5
+5ed6fb11cb12ccfa,DST,con-logos,con,logos,1,1,1,1,1,0,1,1,1,1,1,1,1,0,0,1,,1.0,0.75,0.6666666666666666
+bba9789c0aba646f,DST,con-ethos,con,ethos,1,1,1,1,1,1,1,1,1,0,0,1,1,0,0,1,,1.0,1.0,0.3333333333333333
+ab1215e886ea9ad2,DST,con-pathos,con,pathos,1,1,1,1,0,0,1,1,1,1,1,1,0,0,0,1,,0.8,0.75,0.5
