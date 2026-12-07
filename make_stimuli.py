@@ -5,21 +5,24 @@ For every row (one argument per topic x condition) this script
   2. renders the `updated arguments` text as a social-media post card -> post_urls/<argument_id>.png
      (fictional platform "Relay", a random fictional author, no like/repost/view counts),
   3. scores the text with the Persuasion Index and draws a bar chart comparing each dimension with a typical argument
-     -> PI_urls/<argument_id>.png (same x-axis for all charts, so they can be compared),
+     -> PI_urls/<argument_id>.png (x-axis fitted to each chart, symmetric around 0),
   4. writes `argument_url` and `PI_url` (GitHub URLs of those files) back into arguments.csv.
 
-Run from the project root:  python make_stimuli.py
+Run from the project root:  python make_stimuli.py   (add --charts-only to redraw just the PI charts)
 Needs: pandas, matplotlib, pillow, persuasion-index (+ PI_helper resources), Google Chrome (headless, for the post cards).
 Authors, times and avatar colours are drawn with a fixed seed, so reruns give the same posts.
 """
 from pathlib import Path
-import html, os, random, subprocess, tempfile
+import html, os, random, subprocess, sys, tempfile
 
 import numpy as np
 import pandas as pd
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
+import matplotlib.colors as mcolors
+import matplotlib.patches as mpatches
+plt.rcParams['hatch.linewidth'] = .9
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parent
@@ -112,7 +115,16 @@ PI_GROUPS = {'logos': ['Evidence', 'Specificity', 'Logic/Cohesion', 'Argumentati
              'ethos': ['Authority/Credibility', 'Politeness', 'Commitment', 'Style'],
              'pathos': ['Sentiment', 'Impact', 'Engagement', 'Reciprocity', 'Scarcity/Urgency', 'Propaganda']}
 GROUP_LABEL = {'logos': 'Logos (reasoning)', 'ethos': 'Ethos (credibility)', 'pathos': 'Pathos (emotion)'}
-GROUP_COLORS = {'logos': '#3B6EA5', 'ethos': '#4E9A68', 'pathos': '#C8553D'}
+# Colour-blind-safe (Okabe-Ito blue and orange + a dark red; no red/green pair), and each group also has its own fill pattern
+# so the groups stay distinct without colour: pathos solid, logos dots, ethos diagonal lines.
+GROUP_COLORS = {'logos': '#0072B2', 'ethos': '#E69F00', 'pathos': '#B2182B'}
+GROUP_HATCH = {'logos': '...', 'ethos': '////', 'pathos': None}
+
+def bar_style(g):
+    c = GROUP_COLORS[g]
+    if GROUP_HATCH[g] is None: return dict(facecolor=c, edgecolor=c, hatch=None, linewidth=.8)
+    tint = mcolors.to_hex([1 - .22 * (1 - x) for x in mcolors.to_rgb(c)])          # light tint behind the pattern
+    return dict(facecolor=tint, edgecolor=c, hatch=GROUP_HATCH[g], linewidth=.8)
 # Reference "typical argument": median of each dimension in the UKPConvArg1 argument corpus, as used by the PI web demo
 # (https://pi.umiacs.umd.edu/), on the 0-100 scale. The chart itself only says "a typical argument".
 TYPICAL = {'Evidence': 25, 'Specificity': 30, 'Logic/Cohesion': 77, 'Argumentation': 50, 'Opponent’s View': 1,
@@ -134,12 +146,17 @@ def pi_scores(texts):
     dims.columns = dims.columns.str.removesuffix('.mean')
     return 100 * dims[DIMS]
 
-def pi_chart(diff, lim, out_png):
+def axis_limit(diff):
+    # each chart gets its own symmetric x-range (zero stays centred), fitted to its largest bar with room for the labels
+    return max(30, 10 * np.ceil(np.abs(diff.to_numpy()).max() * 1.2 / 10))
+
+def pi_chart(diff, out_png):
+    lim = axis_limit(diff)
     fig, ax = plt.subplots(figsize=(6.4, 5.4))
     y = np.arange(len(DIMS))[::-1]
     for yi, d in zip(y, DIMS):
         v = diff[d]
-        ax.barh(yi, v, height=.66, color=GROUP_COLORS[DIM_GROUP[d]], edgecolor='none', zorder=3)
+        ax.barh(yi, v, height=.66, zorder=3, **bar_style(DIM_GROUP[d]))
         lab = '0' if round(v) == 0 else f'{v:+.0f}'
         ax.text(v + (.012 * 2 * lim if v >= 0 else -.012 * 2 * lim), yi, lab, va='center',
                 ha='left' if v >= 0 else 'right', fontsize=8, color='#333333', zorder=4)
@@ -155,17 +172,22 @@ def pi_chart(diff, lim, out_png):
     ax.set_title('How this argument compares with a typical argument', fontsize=11, color='#222222', loc='left', pad=10)
     ax.set_xlabel('← less than a typical argument          more than a typical argument →\n(difference in points on a 0–100 scale)',
                   fontsize=8.5, color='#444444')
-    handles = [plt.matplotlib.patches.Patch(color=GROUP_COLORS[g], label=GROUP_LABEL[g]) for g in PI_GROUPS]
-    ax.legend(handles=handles, loc='upper center', bbox_to_anchor=(.42, -.16), ncol=3, fontsize=8, frameon=False, handlelength=1.2)
+    handles = [mpatches.Patch(label=GROUP_LABEL[g], **bar_style(g)) for g in PI_GROUPS]
+    ax.legend(handles=handles, loc='upper center', bbox_to_anchor=(.42, -.16), ncol=3, fontsize=8, frameon=False, handlelength=2.2, handleheight=1.2)
     fig.tight_layout(); fig.savefig(out_png, dpi=200, bbox_inches='tight', facecolor='white'); plt.close(fig)
 
 # ---------------------------------------------------------------- main
-def main():
+def main(charts_only=False):
     df = pd.read_csv(CSV, dtype=str, keep_default_na=False, encoding='utf-8-sig')
     assert TEXT_COL in df and df[TEXT_COL].str.strip().all(), f'every row needs text in "{TEXT_COL}"'
     df['argument_id'] = [aid.strip() or f'{t}-{c}' for aid, t, c in zip(df.argument_id, df.topic_id, df.condition)]
     assert df.argument_id.is_unique, 'argument_id must be unique'
     POST_DIR.mkdir(exist_ok=True); PI_DIR.mkdir(exist_ok=True)
+
+    if charts_only:                                      # redraw PI_urls/ only; post cards and the CSV are left untouched
+        scores = pi_scores(df[TEXT_COL].str.strip()); diff = scores - pd.Series(TYPICAL)[DIMS]
+        for i, r in df.iterrows(): pi_chart(diff.iloc[i], PI_DIR / f'{r.argument_id}.png')
+        print(f'wrote {len(df)} PI charts to {PI_DIR.name}/ (x-range fitted per chart); CSV not changed'); return
 
     rng = random.Random(SEED)
     authors = make_authors(len(df), rng)
@@ -176,14 +198,13 @@ def main():
 
     scores = pi_scores(df[TEXT_COL].str.strip())
     diff = scores - pd.Series(TYPICAL)[DIMS]
-    lim = 10 * np.ceil(diff.abs().to_numpy().max() * 1.15 / 10)           # one shared x-range for every chart
     for i, r in df.iterrows():
-        pi_chart(diff.iloc[i], lim, PI_DIR / f'{r.argument_id}.png')
+        pi_chart(diff.iloc[i], PI_DIR / f'{r.argument_id}.png')
         df.at[i, 'PI_url'] = f'{URL_BASE}/PI_urls/{r.argument_id}.png'
-    print(f'wrote {len(df)} PI charts to {PI_DIR.name}/ (shared x-range ±{lim:.0f})')
+    print(f'wrote {len(df)} PI charts to {PI_DIR.name}/ (x-range fitted per chart)')
 
     df.to_csv(CSV, index=False, encoding='utf-8')
     print('updated', CSV.name)
 
 if __name__ == '__main__':
-    main()
+    main(charts_only='--charts-only' in sys.argv)
